@@ -14,6 +14,7 @@ import { startPanel } from './panel.js';
 const $ = s => document.querySelector(s), app = $('#app'), view = $('#view'), root = document.documentElement, D = Math.PI / 180, V3 = THREE.Vector3, clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, big = Math.min(screen.width, screen.height) > 700;
 export const SITE = window.SITE || null;   // set by the public website's own page; empty inside Claude
+const WEB = SITE?.url || 'https://malikmohamedgamer-bit.github.io/3d-pc-designer/app/';   // where shared links open
 export const store = { get(k) { try { return JSON.parse(localStorage.getItem('deskplan.' + k)); } catch { return null; } }, set(k, v) { try { localStorage.setItem('deskplan.' + k, JSON.stringify(v)); return true; } catch { return false; } } };
 
 /* ---------- the design and its history ---------- */
@@ -49,7 +50,7 @@ try {
   for (const [k, src] of Object.entries(store.get('pics') || {})) { const i = new Image(); i.src = src; await i.decode().then(() => own.set(k, i)).catch(() => {}); }
   S = createStudio(view, { hi: big, dpr: Math.min(devicePixelRatio || 1, 2) }); rgb.uPal.value.forEach((c, i) => c.copy(pal[i])); world = A.world = new World(S, makeMaterials(big), big); root.dataset.light = A.d.room.light;
   let n = 0; const total = A.d.items.length + 2; await world.sync(A.d, () => new Promise(r => setTimeout(r)), t => step(t === 'PC' ? 'Building the PC' : 'Placing the ' + t.toLowerCase(), ++n / total)); world.paint();
-} catch (e) { console.error(e); $('#load').innerHTML = '<img src="still.jpg" alt="A white desk with a glass-sided PC, a monitor and pink and blue lights"><p>This browser can’t show live 3D, so the designer can’t run here. Try a newer phone or computer.</p>'; throw e; }
+} catch (e) { console.error(e); $('#load').innerHTML = '<img src="still.jpg" alt="A white desk with a glass-sided PC, a monitor and pink and blue lights"><p><span data-nosnippet>This browser can’t show live 3D, so the designer can’t run here. Try a newer phone or computer.</span></p>'; throw e; }
 camera = S.camera; controls = new OrbitControls(camera, view); Object.assign(controls, { enableDamping: true, dampingFactor: .08, minDistance: 1, maxDistance: 70, maxPolarAngle: 97 * D, rotateSpeed: .7, zoomSpeed: .9, panSpeed: .8 });
 
 /* ---------- camera ---------- */
@@ -139,11 +140,12 @@ window.claude?.use?.('downloads').then(dl => { if (!dl) return; A.file = (name, 
 A.say = m => { $('#live').textContent = m; };
 let gone; A.toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(gone); gone = setTimeout(() => t.classList.remove('on'), 2600); A.say(m); };
 const touch = matchMedia('(pointer:coarse)').matches;
+// a link that opens this exact design on the website
+A.link = async () => { const s = JSON.stringify(A.d); if (A.code?.[0] !== s) A.code = [s, await pack(A.d)]; return WEB + '#' + A.code[1]; };
 if (SITE) {
-  // a link that opens this exact design, ready before it's asked for so the phone's share sheet can open straight away
-  A.link = async () => { const s = JSON.stringify(A.d); if (A.code?.[0] !== s) A.code = [s, await pack(A.d)]; return SITE.url + '#' + A.code[1]; };
+  // the link is ready before it's asked for, so the phone's share sheet can open straight away
   A.copyLink = async () => { const u = await A.link(); try { await navigator.clipboard.writeText(u); A.toast('Link copied. It opens this exact setup.'); return ''; } catch { return u; } };
-  A.share = async () => { const ready = A.code?.[0] === JSON.stringify(A.d) ? SITE.url + '#' + A.code[1] : await A.link(); if (touch && navigator.share) { try { await navigator.share({ title: `${A.d.name}, on 3D PC Designer`, url: ready }); return; } catch (e) { if (e?.name === 'AbortError') return; } } const u = await A.copyLink(); if (u) A.panel.saved(u); };
+  A.share = async () => { const ready = A.code?.[0] === JSON.stringify(A.d) ? WEB + '#' + A.code[1] : await A.link(); if (touch && navigator.share) { try { await navigator.share({ title: `${A.d.name}, on 3D PC Designer`, url: ready }); return; } catch (e) { if (e?.name === 'AbortError') return; } } const u = await A.copyLink(); if (u) A.panel.saved(u); };
   // files go to the share sheet on phones and to Downloads everywhere else
   A.file = async (name, data) => { const b = data instanceof Blob ? data : new Blob([data]), f = new File([b], name, { type: b.type }); if (touch && navigator.canShare?.({ files: [f] })) { try { await navigator.share({ files: [f] }); return; } catch (e) { if (e?.name === 'AbortError') throw { code: 'declined' }; } } const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); };
   $('#share').hidden = false; $('#share').addEventListener('click', A.share);
