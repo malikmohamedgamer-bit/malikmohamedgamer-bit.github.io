@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://malikmohamedgamer-bit.github.io/3d-pc-designer/sitemap.xml

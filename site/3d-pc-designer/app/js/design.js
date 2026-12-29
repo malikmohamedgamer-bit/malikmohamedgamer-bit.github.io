@@ -1,0 +1,31 @@
+// The saved design: turns anything loaded, pasted or written by Claude into a complete, safe one.
+import { START } from './presets.js';
+import { TYPES, PCF, cleanAll, text, link, pieces } from './fields.js';
+import { PC, SRC, find } from './catalog.js';
+import { defaults } from './things.js';
+
+const HEX = /^#[0-9a-f]{6}$/i, n = (v, d, a, b) => Number.isFinite(Number(v)) && v !== null && v !== '' ? Math.min(b, Math.max(a, Number(v))) : d, hex = (v, d) => HEX.test(v) ? v.toLowerCase() : d, one = (v, l, d) => l.includes(v) ? v : d;
+export const uid = () => Math.random().toString(36).slice(2, 9);
+const price = p => Array.isArray(p) && Number(p[0]) > 0 && Number(p[0]) < 1e5 ? [Number(p[0]), typeof p[1] === 'string' && SRC[p[1]] ? p[1] : p[1] && typeof p[1] === 'object' ? { n: text(p[1].n, 40) || 'Your price', u: link(p[1].u), d: text(p[1].d, 20) } : { n: 'Your price', u: '', d: '' }, ...(p[2] === 'from' ? ['from'] : [])] : undefined;
+const NUM = ['w', 'psu', 'gb', 'peak', 'cores', 'threads', 'score', 'slots', 'speed', 'gen', 'per', 'est'], facts = s => { if (!s || typeof s !== 'object') return undefined; const r = {}; for (const k of NUM) if (Number.isFinite(s[k])) r[k] = s[k]; for (const k of ['socket', 'ddr']) if (typeof s[k] === 'string') r[k] = text(s[k], 10); if (Number.isFinite(s.max)) r.max = s.max; else if (s.max && typeof s.max === 'object') { r.max = {}; for (const k of ['gpu', 'air', 'top', 'side', 'front', 'psu']) if (Number.isFinite(s.max[k])) r.max[k] = s.max[k]; if (['itx', 'matx', 'atx'].includes(s.max.form)) r.max.form = s.max.form; } if (/^[a-z0-9]{1,12}$/.test(s.chip || '')) r.chip = s.chip; if (s.fps === null) r.fps = null; if (s.score === null) r.score = null; return r; };
+const specs = s => Array.isArray(s) ? s.slice(0, 8).filter(q => Array.isArray(q) && q.length > 1).map(q => [text(String(q[0]), 40), text(String(q[1]), 90)]) : undefined;
+const asin = v => /^[A-Z0-9]{10}$/.test(v || '') ? v : undefined;
+const trim = o => { for (const k of Object.keys(o)) if (o[k] === undefined) delete o[k]; return o; };
+
+export function tidy(o, base = START) {
+  if (!o || typeof o !== 'object' || !(o.pc || o.items || o.desk)) return null; const r = structuredClone(base); for (const k of ['name', 'price', 'specs', 'asin', 'sure']) { delete r.desk[k]; delete r.pc.fans[k]; } delete r.pc.fans.spec; r.name = text(o.name, 60) || 'My setup';
+  const m = o.room || {}; r.room = { wall: hex(m.wall, r.room.wall), floor: hex(m.floor, r.room.floor), floorKind: one(m.floorKind, ['wood', 'carpet', 'plain'], r.room.floorKind), light: one(m.light, ['bright', 'dim', 'dark'], r.room.light) };
+  const c = o.rgb || {}; if (Array.isArray(c.colors)) { const l = c.colors.filter(v => HEX.test(v)).slice(0, 5); r.rgb.off = !l.length || c.off === true; if (l.length) r.rgb.colors = Array.from({ length: 5 }, (_, i) => l[i % l.length].toLowerCase()); } r.rgb.bright = n(c.bright, 1, 0, 2); r.rgb.speed = n(c.speed, 1, 0, 4); r.rgb.fx = one(c.fx, ['wave', 'cycle', 'breathe', 'still'], 'wave');
+  delete r.rgb.own; if (c.own && typeof c.own === 'object') { const own = {}; for (const [k, l] of Object.entries(c.own).slice(0, 60)) if (/^(pc:(fans|cooler|gpu|ram|board)|[a-z0-9]{1,12})$/i.test(k) && Array.isArray(l)) { const f = l.filter(v => HEX.test(v)).slice(0, 5); if (f.length) own[k] = Array.from({ length: 5 }, (_, i) => f[i % f.length].toLowerCase()); } if (Object.keys(own).length) r.rgb.own = own; }
+  delete r.solo; if (o.solo === true) r.solo = true;
+  r.desk = { ...defaults('desk'), ...r.desk, ...cleanAll(TYPES.desk.f, o.desk) }; if (o.desk?.name) r.desk.name = text(o.desk.name); if (o.desk?.price) r.desk.price = price(o.desk.price); if (asin(o.desk?.asin)) r.desk.asin = o.desk.asin; if (o.desk?.specs) r.desk.specs = specs(o.desk.specs);
+  const q = o.pc || {}; r.pc.on = q.on !== false || r.solo === true; r.pc.stand = one(q.stand, ['desk', 'floor'], 'desk'); r.pc.x = n(q.x, r.pc.x, -3000, 3000); r.pc.z = n(q.z, r.pc.z, -1500, 3000); r.pc.rot = n(q.rot, r.pc.rot, -360, 360);
+  for (const cat of Object.keys(PC)) { const s = q[cat]; if (!s || typeof s !== 'object') continue; const e = find(cat, s.id); r.pc[cat] = trim({ ...r.pc[cat], ...(e ? { ...e.look, id: e.id } : s.id === 'mine' ? { id: 'mine' } : {}), ...cleanAll(PCF[cat], s), name: text(s.name) || undefined, spec: facts(s.spec), specs: specs(s.specs), price: price(s.price), asin: asin(s.asin) }); if (cat === 'ssd') r.pc.ssd.size = text(s.size, 8) || r.pc.ssd.size; for (const k of ['rad', 'sticks', 'fans']) if (r.pc[cat][k] !== undefined) r.pc[cat][k] = Number(r.pc[cat][k]); }
+  if (Array.isArray(o.items)) { const seen = new Set(); r.items = o.items.slice(0, 60).filter(i => i && TYPES[i.type] && i.type !== 'desk').map(i => { let id = /^[a-z0-9]{1,12}$/i.test(i.id || '') && !['pc', 'desk'].includes(i.id) && !seen.has(i.id) ? i.id : uid(); seen.add(id); const p = i.type === 'custom' ? { parts: pieces(i.p?.parts), ...(HEX.test(i.p?.body) ? { body: i.p.body } : {}) } : { ...defaults(i.type), ...cleanAll(TYPES[i.type].f, i.p || i) }; return trim({ id, type: i.type, x: n(i.x, 0, -4000, 4000), y: i.y === undefined ? undefined : n(i.y, 1300, 0, 3000), z: n(i.z, 0, -2000, 4000), rot: n(i.rot, 0, -360, 360), on: one(i.on, ['desk', 'floor', 'wall'], undefined), name: text(i.name) || undefined, price: price(i.price), specs: specs(i.specs), asin: asin(i.asin), sure: one(i.sure, ['exact', 'close', 'guess'], undefined), p }); }); }
+  return r;
+}
+// short codes that carry a whole design
+const b64 = u => btoa(Array.from(u, v => String.fromCharCode(v)).join('')).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const through = async (data, s) => new Uint8Array(await new Response(new Blob([data]).stream().pipeThrough(s)).arrayBuffer());
+export async function pack(d) { return 'setup1.' + b64(await through(new TextEncoder().encode(JSON.stringify(d)), new CompressionStream('deflate-raw'))); }
+export async function unpack(s) { const m = String(s).match(/setup1\.([\w-]+)/); if (!m) return null; try { const raw = atob(m[1].replace(/-/g, '+').replace(/_/g, '/')); return tidy(JSON.parse(new TextDecoder().decode(await through(Uint8Array.from(raw, c => c.charCodeAt(0)), new DecompressionStream('deflate-raw'))))); } catch { return null; } }

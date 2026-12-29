@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3D PC Designer: plan a gaming PC and desk setup in 3D</title>
+<meta name="description" content="Design a gaming PC or a whole desk setup in 3D before you buy. Real parts, every RGB light, fit checks and Australian prices. Free, in your browser.">
+<link rel="canonical" href="https://malikmohamedgamer-bit.github.io/3d-pc-designer/">
+<meta name="theme-color" content="#010206">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml"><link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website"><meta property="og:site_name" content="3D PC Designer"><meta property="og:title" content="3D PC Designer: plan a gaming PC and desk setup in 3D"><meta property="og:description" content="Design a gaming PC or a whole desk setup in 3D before you buy. Real parts, every RGB light, fit checks and Australian prices. Free, in your browser."><meta property="og:url" content="https://malikmohamedgamer-bit.github.io/3d-pc-designer/"><meta property="og:image" content="https://malikmohamedgamer-bit.github.io/3d-pc-designer/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A white gaming PC with a glass side and pink and blue lights"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "3D PC Designer", "alternateName": ["3D PC Designer Australia"], "url": "https://malikmohamedgamer-bit.github.io/3d-pc-designer/"}, {"@type": "WebApplication", "name": "3D PC Designer", "url": "https://malikmohamedgamer-bit.github.io/3d-pc-designer/app/", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript and WebGL 2", "inLanguage": "en-AU", "isAccessibleForFree": true, "description": "Design a gaming PC or a whole desk setup in 3D before you buy. Real parts, every RGB light, fit checks and Australian prices. Free, in your browser.", "image": "https://malikmohamedgamer-bit.github.io/3d-pc-designer/img/og.jpg", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AUD"}}]}</script>
+<link rel="preload" as="image" href="img/hero-pink.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@75..125,400..650&display=swap">
+<style>
+:root{color-scheme:dark;--night:#010206;--graphite:#1b1e23;--case:#e9ebee;--ink:#14181e;--grey:#4c5663;--pale:#f3f5f8;--mist:#b7bfca;--go:#8db4ff;--deep:#1c54c9;--gut:max(16px,calc((100vw - 1240px)/2))}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}body{margin:0;background:var(--night);color:var(--pale);font:400 18px/1.5 Saira,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,table{margin:0;padding:0}h1,h2{font-stretch:114%;font-weight:600;text-wrap:balance;letter-spacing:-.012em}h1{font-size:clamp(39px,4.4vw,70px);line-height:1.02}h2{font-size:clamp(30px,3.7vw,50px);line-height:1.08}
+a{color:inherit;text-underline-offset:3px}:focus-visible{outline:3px solid var(--go);outline-offset:3px}img{display:block;max-width:100%}
+.go{display:inline-flex;align-items:center;min-height:56px;padding:0 26px;border-radius:12px;background:var(--go);color:#0b1a35;font-size:19px;font-weight:600;text-decoration:none}.go:hover{background:#a9c7ff}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{position:relative;min-height:min(900px,100svh);display:grid;grid-template-rows:auto 1fr auto;padding:0 var(--gut) max(28px,env(safe-area-inset-bottom));overflow:hidden}
+.hero header{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px;font-weight:600;font-size:18px;font-stretch:112%;z-index:1}.hero header a{font-weight:500;font-size:16px;font-stretch:100%;display:inline-flex;align-items:center;min-height:44px}
+.stage{position:absolute;inset:0}.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:92% 50%;opacity:0;transition:opacity .7s}.stage img.on{opacity:1}
+.pitch,.lights{z-index:1}.pitch{position:relative;align-self:center;max-width:620px;padding:24px 0}.pitch p{margin:18px 0 28px;font-size:clamp(18px,1.6vw,21px);max-width:23em;color:#d5dbe4}
+.lights{position:relative;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.lights span{font-size:16px;color:var(--mist);margin-right:2px}.lights button{width:44px;height:44px;padding:0;border:0;border-radius:50%;background:var(--g);cursor:pointer;box-shadow:0 0 0 3px var(--night),0 0 0 4px #5a6472}.lights button[aria-pressed=true]{box-shadow:0 0 0 3px var(--night),0 0 0 6px var(--pale)}
+@media (max-width:760px),(max-aspect-ratio:3/2){.hero{min-height:0;grid-template-rows:auto auto auto}.pitch{padding:8px 0 0}.stage{position:relative;inset:auto;height:min(92vw,max(430px,54svh));margin:4px calc(var(--gut)*-1) 0;order:2}.stage img{object-position:81.5% 50%}h1{font-size:clamp(39px,6vw,64px)}.lights{order:3;justify-content:center;padding-top:10px;gap:12px}.lights span{width:100%;text-align:center;margin:0}}
+</style>
+<section class="hero">
+  <header><span>3D PC Designer</span><a href="app/">Open the designer</a></header>
+  <div class="pitch"><h1>Design your PC in 3D before you buy it</h1><p>Pick real parts, set every light, and see whether it all fits and what it costs in Australia.</p><a class="go" id="go" href="app/">Start designing</a></div>
+  <div class="stage"><img class="on" data-l="pink" src="img/hero-pink.webp" width="1800" height="1012" alt="A white gaming PC with a glass side, lit up inside, standing in a dark room" fetchpriority="high"></div>
+  <div class="lights" role="group" aria-label="Light colours"><span>Try its lights</span><button type="button" data-l="pink" aria-pressed="true" aria-label="Pink and blue lights" style="--g:linear-gradient(135deg,#ff2fa8,#3a6bff)"></button><button type="button" data-l="ice" aria-pressed="false" aria-label="Ice lights" style="--g:linear-gradient(135deg,#35c8ff,#a9f3ff)"></button><button type="button" data-l="rainbow" aria-pressed="false" aria-label="Rainbow lights" style="--g:conic-gradient(#ff2a4f,#ff9d1f,#38f07f,#2696ff,#b13bff,#ff2a4f)"></button><button type="button" data-l="red" aria-pressed="false" aria-label="Red lights" style="--g:linear-gradient(135deg,#ff1f2e,#d8102a)"></button><button type="button" data-l="green" aria-pressed="false" aria-label="Green lights" style="--g:linear-gradient(135deg,#2dff8a,#7dff5a)"></button></div>
+</section>
+
+<style>
+.parts{background:#a9aaac;color:var(--ink);display:grid;grid-template-columns:1.02fr 1fr;align-items:stretch}.parts img{width:100%;height:100%;object-fit:cover;object-position:41% 50%}
+.parts .say{background:var(--case);padding:clamp(48px,7vw,104px) var(--gut) clamp(48px,7vw,104px) clamp(24px,5vw,72px)}.parts p{margin:18px 0 26px;color:var(--grey);max-width:34em}
+table{width:100%;border-collapse:collapse;font-size:17px;line-height:1.3}th,td{text-align:left;vertical-align:top;padding:9px 0;border-bottom:1px solid #cbd0d7;font-weight:400}th{color:var(--grey);padding-right:16px;width:7.6em}td:last-child{text-align:right;padding-left:14px;font-variant-numeric:tabular-nums;font-weight:500}tfoot td,tfoot th{border:0;font-weight:600;font-size:22px;color:var(--ink);padding-top:16px}.parts small{display:block;margin-top:10px;font-size:15px;color:var(--grey)}
+@media (max-width:900px){.parts{grid-template-columns:1fr}.parts .say{padding:44px 16px 52px}.parts img{aspect-ratio:16/12}}
+@media (max-width:560px){.parts tr{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid #cbd0d7;padding:8px 0}.parts th,.parts td{border:0;padding:0}.parts tbody th{width:auto;font-size:15px}.parts td:nth-child(2){grid-area:2/1;font-weight:500}.parts td:last-child{grid-area:1/2/3/3;align-self:center}.parts tfoot tr{border:0;padding-top:14px}.parts tfoot td:nth-child(2){display:none}}
+</style>
+<section class="parts">
+  <img src="img/apart.webp" width="1200" height="975" loading="lazy" alt="The same PC taken apart in the air: glass panels, liquid cooler, graphics card and fans pulled away from the case">
+  <div class="say"><h2>Every part is a real product</h2><p>Search about 21,500 cases, cards, coolers, screens and desks, or type a budget and let it pick parts that fit together. This is the PC in the pictures.</p>
+  <table><tbody><tr><th scope="row">Case</th><td>Gamdias Aura GC10M V2</td><td>$69</td></tr><tr><th scope="row">Processor</th><td>Ryzen 7 7800X3D</td><td>$479</td></tr><tr><th scope="row">Motherboard</th><td>Gigabyte B850M Aorus Elite WiFi6E Ice</td><td>$289</td></tr><tr><th scope="row">Cooler</th><td>Thermalright Aqua Elite 360 V3</td><td>$79</td></tr><tr><th scope="row">Memory</th><td>KLEVV Bolt V 32 GB</td><td>$799</td></tr><tr><th scope="row">Graphics card</th><td>Radeon RX 9070 XT</td><td>$1,399</td></tr><tr><th scope="row">Storage</th><td>Lexar NM990 2 TB</td><td>$449</td></tr><tr><th scope="row">Power supply</th><td>ASUS Prime 850W Gold</td><td>$169</td></tr><tr><th scope="row">Fans</th><td>Montech GF120 V2 ARGB, 2 packs</td><td>$30</td></tr></tbody><tfoot><tr><th scope="row">PC total</th><td></td><td>$3,762</td></tr></tfoot></table><small>Prices read from Australian stores between 18 and 29 December 2026, without delivery.</small></div>
+</section>
+
+<style>
+.fits{background:var(--graphite);display:grid;grid-template-columns:1fr 1.02fr;align-items:stretch}.fits>div{padding:clamp(48px,7vw,104px) clamp(24px,5vw,72px) clamp(48px,7vw,104px) var(--gut);align-self:center}.fits p{margin:18px 0 26px;color:var(--mist);max-width:34em}.fits img{width:100%;height:100%;object-fit:cover}
+.fits ul{list-style:none;display:grid;gap:18px}.fits li{display:grid;grid-template-columns:30px 1fr;column-gap:12px;line-height:1.35}.fits svg{width:26px;height:26px;fill:none;stroke:#5fcf9b;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;grid-row:span 2}.fits b{font-weight:600}.fits li span{color:var(--mist)}
+@media (max-width:900px){.fits{grid-template-columns:1fr}.fits>div{padding:48px 16px 40px}.fits img{aspect-ratio:16/11}}
+</style>
+<section class="fits">
+  <div><h2>It tells you when something won’t fit</h2><p>Sizes, sockets and power are checked against each other as you build. If a card is too long or a cooler is too tall, it says so and offers a fix.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.500 4.500L19 7.500"/></svg><b>Graphics card length</b><span>325 mm card, 400 mm of room.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.500 4.500L19 7.500"/></svg><b>Radiator</b><span>360 mm fits at the top.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.500 4.500L19 7.500"/></svg><b>Power supply</b><span>850 W. This build wants 750 W or more.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.500 4.500L19 7.500"/></svg><b>Processor and motherboard</b><span>Both use socket AM5.</span></li></ul></div>
+  <img src="img/inside.webp" width="1200" height="825" loading="lazy" alt="Inside the PC: a glowing pump, memory, graphics card and pink and purple fans">
+</section>
+
+<style>
+.desk{position:relative;background:#4a4048}.desk img{width:100%;height:auto}.desk div{position:absolute;right:var(--gut);top:clamp(28px,5vw,80px);width:min(430px,36vw);text-shadow:0 1px 18px #2c2329}.desk p{margin:14px 0 20px}.desk a{font-weight:600}
+@media (max-width:900px){.desk div{position:static;width:auto;padding:44px 16px 22px;text-shadow:none}.desk{display:flex;flex-direction:column-reverse}.desk img{aspect-ratio:16/12;object-fit:cover;object-position:62% 60%}}
+</style>
+<section class="desk">
+  <img src="img/setup.webp" width="1800" height="1012" loading="lazy" alt="A white desk with the PC, a monitor, a pink keyboard and mat, a headset, a plant and hexagon wall lights">
+  <div><h2>Then build the desk around it</h2><p>Add the screen, keyboard, chair and lights, drag them where you want, and give each light its own colour. This whole setup comes to $5,381.</p></div>
+</section>
+
+<style>
+.ask{background:var(--pale);color:var(--ink);padding:clamp(48px,7vw,104px) var(--gut)}.qs{display:grid;grid-template-columns:repeat(2,1fr);gap:30px 64px;margin-top:36px}.qs h3{font-size:20px;font-weight:600;margin-bottom:4px}.qs p{color:var(--grey)}
+.last{padding:clamp(56px,8vw,112px) var(--gut);display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}.last h2{max-width:17em}
+footer{padding:26px var(--gut) max(30px,env(safe-area-inset-bottom));border-top:1px solid #2a2f37;font-size:15px;line-height:1.5;color:var(--mist)}footer p{max-width:70em}footer p+p{margin-top:8px}
+@media (max-width:760px){.qs{grid-template-columns:1fr;gap:26px}}
+</style>
+<section class="ask"><h2>Good to know</h2><div class="qs"><div><h3>Is it free?</h3><p>Yes. There’s no account to make and there are no ads.</p></div><div><h3>Where do the prices come from?</h3><p>From Australian stores, mostly PLE Computers and IKEA. Every price shows the store and the date it was read. Prices move, so tap a part to open the store’s page before you buy.</p></div><div><h3>Does it work on a phone?</h3><p>Yes. Drag to look around, pinch to zoom and tap a part to change it. It works on computers too.</p></div><div><h3>Can I send my design to a friend?</h3><p>Yes. Tap Share and send the link. It opens your exact design, and they don’t need an account.</p></div><div><h3>Are the sizes right?</h3><p>Most come from product specs, and some are worked out or estimated. Check the maker’s page before you order a part that only just fits.</p></div><div><h3>Where is my design kept?</h3><p>In your browser, on your own device. It isn’t uploaded anywhere.</p></div></div></section>
+<section class="last"><h2>Start with this PC, an empty desk or a budget</h2><a class="go" href="app/">Start designing</a></section>
+<footer><p>Product sizes and specs come from the <a href="https://github.com/buildcores/buildcores-open-db">BuildCores OpenDB</a>, shortened and joined to store listings, shared under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Frame rates and power use are estimates.</p><p>3D PC Designer isn’t connected to the brands or stores it mentions, and it doesn’t sell anything. The 3D models are drawn from sizes and photos, so small details can differ from the real thing.</p></footer>
+<script>
+{
+  const codes = {"pink": "setup2.NcmxCsIwFEDRX5HrmrEN8taOLm7OkcQ2-JonMdKh5N9FwfWcnYbslLAmhOuSWzpcJhzVbP3OFlQRjqMfg_c47mpWf3Ib4nD6yzmXiPDUkAsOzfPSEGKoD7rjZWpIq-_U-wc", "ice": "setup2.NcyxDoIwFIXhVzGHtYMRaLCro4ubg3G40F5oLFxTahxI390gun35T3IWJJgFE40OBtfBJ7e7nKAQRcZ1eVMIMChqXZPWUOAgEr-lrWzV_MvZTxYGz0B-gkLw_ZBgYCk-kBVi365vnQSJM8wNRVl3DTMUCs1Obzo4-omOXG6qGrtnxj0rzBIEJsWXy_kD", "rainbow": "setup2.Ncy9DoIwGIXhWzGHtYP8Vejq6OLmYBxayweNhc-UGgfSezc0cXvynuRsiFAbFj0PULhNLg6H6xkCgXnel6_2HgpFK1stJQTIM4dcTGOb7l8ubrFQeHvtFgh4N04RClaHF5JAGM3-9mTPYYW6oyCqdEMQu3pbZtUdHU9ZlewlZZmyNkR4JIGVPUPF8BlS-gE", "red": "setup2.NcyxDoIwFIXhVzGHtYOUQkhXRxc3B-NQaAuNV64pNQ6k724qcfvzneRsSNAbFvN00LjOIbnD5QSByPwsy8cQQaNqu9Z0HQQ8McefDMqq_i_nsFhovMiEBQIUpjlBw5r4QBaI01DeRiaOK_QNlfe1lw6ilFJNU8r29VGa3aRR417NICXuWWBlYugU3y7nLw", "green": "setup2.Ncw9D4IwFIXhv2IOawc_CmJXRxc3B-Nwsb3QWLim1DiQ_ndTErcn70nOggSzYKLRweA2-OQ21zMUoshYli-FAIOqbmpqGihwEIlr6bTV7b9c_GRh8A7kJygE3w8JBpbiC1kh9l15e0qQOMPcUe0tc0tQqI6WuV61O9kTbYsOlrlxRaSZNeGRFWYJApPix-X8Aw"}, stage = document.querySelector('.stage'), go = document.querySelector('#go'), dots = [...document.querySelectorAll('.lights button')];
+  let mine = false; try { mine = !!localStorage.getItem('deskplan.now'); } catch {} if (mine) go.textContent = 'Carry on designing';
+  // each light has its own picture, fetched the first time it's wanted
+  const show = async k => {
+    let i = stage.querySelector(`[data-l="${k}"]`); if (!i) { i = new Image(); i.dataset.l = k; i.alt = ''; i.src = `img/hero-${k}.webp`; await i.decode().catch(() => {}); stage.append(i); i.offsetWidth; }
+    if (dots.find(b => b.dataset.l === k).getAttribute('aria-pressed') !== 'true') return; for (const q of stage.children) q.classList.toggle('on', q === i);
+  };
+  for (const b of dots) b.addEventListener('click', () => { for (const q of dots) q.setAttribute('aria-pressed', String(q === b)); go.href = 'app/#' + codes[b.dataset.l]; go.textContent = 'Design this PC'; show(b.dataset.l); });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1392 @@
+// Product facts: BuildCores OpenDB, CC BY-NC-SA 4.0 (https://github.com/buildcores/buildcores-open-db), shortened and joined to shop listings. This file is shared under the same licence.
+export const cols = ["rad", "h", "lcd", "rgb", "kind"], seen = '2026-12-27';
+export default `Antec Skeleton 360 ARGB (Black)|K|99|L|679777|B0FND8XGV1|360|0|0|1
+ARCTIC Freezer 36|KG|45|M|684579|B09VG6NBSJ|0|159|0|0|s
+ARCTIC Freezer 36 (Black)|K|49|M|667487|B09VH14935|0|159|0|0|s
+ARCTIC Freezer 36 ARGB (Black)|K|59|L|667488|B09VH22MT1|0|159|0|1|s
+ARCTIC Freezer 36 ARGB (White)|W|59|L|667489|B09VH4YDS9|0|159|0|1|s
+ARCTIC Liquid Freezer III Pro 240mm (Black)|K|119|M|678669|B0DLWFBHSL|240|0|0|0
+ARCTIC Liquid Freezer III Pro 240mm ARGB (Black)|K|179|L|678670|B0DLWGL38S|240|0|0|1
+ARCTIC Liquid Freezer III Pro 240mm ARGB (White)|W|179|L|678916|B0CKXCFLPN|240|0|0|1
+ARCTIC Liquid Freezer III Pro 280mm (Black)|K|189|L|678671|B0DPHRVNGL|280|0|0|0
+ARCTIC Liquid Freezer III Pro 280mm ARGB (Black)|K|199|L|678672|B0DPHRRN65|280|0|0|1
+ARCTIC Liquid Freezer III Pro 280mm ARGB (White)|W|199|L|678917|B0DPHPY8SG|280|0|0|1
+ARCTIC Liquid Freezer III Pro 360mm (Black)|K|139|M|678673|B0DLWGG85P|360|0|0|0
+ARCTIC Liquid Freezer III Pro 360mm ARGB (Black)|K|149|L|678674|B0DLWFCVSD|360|0|0|1
+ARCTIC Liquid Freezer III Pro 360mm ARGB (White)|W|155|L|678675|B0DLWDJS8S|360|0|0|1
+ARCTIC Liquid Freezer III Pro 420mm (Black)|K|149|L|678676|B0DPHQ1353|420|0|0|0
+ARCTIC Liquid Freezer III Pro 420mm ARGB (Black)|K|249|L|678677|B0DPHSLXSS|420|0|0|1
+ARCTIC Liquid Freezer III Pro 420mm ARGB (White)|W|139|L|678678|B0DPHS13XW|420|0|0|1
+ASUS ProArt LC 360 360mm|K|389|L|668178|B0DJS2CLLL|360|0|0|0
+ASUS ROG Ryuo IV 360 ARGB 360mm (Black)|K|539|M|681962|B0GKRBSYZG|360|0|0|1
+ASUS ROG Ryuo IV SLC 360 ARGB 360mm|K|499|M|676090|B0FP48R8QG|360|0|0|1
+ASUS ROG Ryuo IV SLC 360 ARGB 360mm (White)|W|539|M|680190|B0H353PQKG|360|0|0|1
+be quiet! DARK ROCK 6 Performance|K|145|L|681167|B0GXFDP6DN|0|162|0|0|s
+be quiet! DARK ROCK ELITE|K|149|L|662236|B0CJY2QS2W|0|168|0|0|d
+be quiet! DARK ROCK PRO 6 High-Performance Dual-Tower|K|179|L|681168|B0GXFKVHC6|0|169|0|0|d
+be quiet! LIGHT LOOP 240mm ARGB (Black)|K|179|L|667982|B0DDRFL9PZ|240|0|0|1
+be quiet! LIGHT LOOP 240mm ARGB (White)|W|189|L|667983|B0DDRD3DD1|240|0|0|1
+be quiet! LIGHT LOOP 360mm ARGB (Black)|K|215|M|667984|B0DDR3VT16|360|0|0|1
+be quiet! LIGHT LOOP 360mm ARGB (White)|W|189|L|667985|B0DDR5NNFP|360|0|0|1
+be quiet! PURE ROCK 3 (Black)|K|49|M|672017|B0DWZ2JPTF|0|154|0|0|s
+be quiet! PURE ROCK 3 LX ARGB (Black)|K|59|L|672018|B0DWZF6VVQ|0|154|0|1|s
+be quiet! PURE ROCK PRO 3|KG|59|M|672019|B0DX153LT5|0|155|0|0|d
+be quiet! PURE ROCK PRO 3 (Black)|K|75|M|672020|B0DWZF7K1Y|0|155|0|0|d
+be quiet! PURE ROCK PRO 3 LX ARGB (Black)|K|89|M|672021|B0DWZBNGQW|0|155|0|1|d
+be quiet! PURE ROCK SLIM 3|K|29|M|676857|B0FVW7FHW3|0|127|0|0|s
+be quiet! SILENT LOOP 3 240mm ARGB|K|139|L|673617|B0DWZQ7LKT|240|0|0|1
+be quiet! SILENT LOOP 3 360mm ARGB|K|239|L|673618|B0DWZJNH28|360|0|0|1
+be quiet! SILENT LOOP 3 420mm ARGB|K|189|L|673619|B0DWZX4SSK|420|0|0|1
+Corsair iCUE LINK TITAN 240 RX LCD - 240mm (White)|W|249|L|669369|B0DF79QWJW|240|0|1|1
+Corsair iCUE LINK TITAN 280 RX RGB - 280mm (Black)|K|229|M|669363|B0D6BGGXQS|280|0|0|1
+Corsair iCUE LINK TITAN 360 RX LCD - 360mm (Black)|K|229|L|669368|B0DF7CZ9D8|360|0|1|1
+Corsair iCUE LINK TITAN 360 RX LCD - 360mm (White)|W|229|L|669370|B0DF79SWMJ|360|0|1|1
+Corsair iCUE LINK TITAN 360 RX RGB - 360mm (Black)|K|299|L|669364|B0D6BFBLTK|360|0|0|1
+Corsair iCUE LINK TITAN 360 RX RGB - 360mm (White)|W|299|L|669366|B0D6BCSFNC|360|0|0|1
+Corsair NAUTILUS 240 RS ARGB - 240mm (White)|W|129|M|669375|B0DF79W2TS|240|0|0|1
+Corsair NAUTILUS 360 RS - 360mm (Black)|K|149|L|669372|B0DF7B7324|360|0|0|0
+Corsair NAUTILUS 360 RS ARGB - 360mm (Black)|K|169|L|669374|B0DF7C4YPQ|360|0|0|1
+Geometric Future Eskimo Pro 360mm ARGB (Black)|K|119|M|685294|B0DHX99JLW|360|0|0|1
+Geometric Future Eskimo Pro 360mm ARGB (White)|W|119|L|685295|B0DHXBW5GW|360|0|0|1
+Geometric Future Eskimo Pro 420mm ARGB (Black)|K|159|L|674463|B0DHXCYKR6|420|0|0|1
+Geometric Future Eskimo Pro 420mm ARGB (White)|W|159|L|674464|B0DHXG3QPM|420|0|0|1
+Gigabyte Gaming 360 360mm (White)|W|49|M|674531|B0DXVSJWQV|360|0|0|0
+ID-COOLING DX360 MAX 360mm ARGB (Black)|K|79|M|672429|B0D97NQJQS|360|0|0|1
+ID-COOLING FROZN A410 (Black)|K|29|M|662918|B0CFQ7P8PB|0|152|0|0|s
+ID-COOLING FROZN A410 ARGB (Black)|K|49|L|662915|B0CMZTN43F|0|152|0|1|s
+ID-COOLING FROZN A410 ARGB (White)|W|52|L|662913|B0CMZTVQLT|0|152|0|1|s
+ID-COOLING FROZN A410 D (Black)|K|49|M|664632|B0CYL6KJB7|0|152|0|0|s
+ID-COOLING FROZN A410 D (Black/Gold)|KD|49|M|672435|B0DPM3QF3N|0|152|0|0|s
+ID-COOLING FROZN A410 SE (Black)|K|35|M|668487|B0D1C4B2YH|0|152|0|0|s
+ID-COOLING FROZN A610 (Black)|K|39|L|662911|B0CKN5DFS8|0|155|0|0|s
+ID-COOLING FROZN A620 ARGB Dual-Tower (White)|W|69|L|662902|B0CMZSKVNY|0|154|0|1|d
+ID-COOLING FROZN A620 Dual-Tower (Black)|K|69|M|662906|B0CFQC6LCD|0|154|0|0|d
+ID-COOLING FROZN A620 PRO SE ARGB Dual-Tower (Black)|K|59|M|672432|B0DJSTZRL4|0|157|0|1|d
+ID-COOLING FROZN A620 PRO SE Dual-Tower (Black)|K|49|M|672431|B0D1CGL7D1|0|157|0|0|d
+ID-COOLING FROZN A620 SLK Compact Dual-Tower|K|79|M|685178|B0GKF2R7X1|0|160|0|0|d
+ID-COOLING FROZN A720 Dual-Tower (Black)|K|99|M|662900|B0CNR1YGH5|0|163|0|0|d
+ID-COOLING FX240 INF 240mm ARGB (Pink/White)|PW|139|L|672425|B0DPWXPJQ7|240|0|0|1
+ID-COOLING FX240 INF 240mm ARGB (White)|W|89|L|667287|B0DPM2453Y|240|0|0|1
+ID-COOLING FX360 INF 360mm ARGB (Black)|K|105|L|667284|B0D97Q33GW|360|0|0|1
+ID-COOLING FX360 INF 360mm ARGB (White)|W|109|L|667285|B0DPM26ZVG|360|0|0|1
+ID-COOLING FX360 PRO 360mm (White)|W|95|L|676187|B0DPM1TYBD|360|0|0|0
+ID-COOLING IS-40-XT 47mm Low Profile (Black)|K|29|M|679541|B0CY274JWV|0|47|0|0|l
+ID-COOLING IS-67-XT Low Profile (Black)|K|49|L|665352|B0CFPY9CKZ|0|67|0|0|l
+ID-COOLING SE-224-XTS|KG|39|M|668644|B0BC132JDH|0|151|0|0|s
+ID-COOLING SL240 Space LCD 240mm ARGB (White)|W|139|L|662834|B0CBRF7N3L|240|0|1|1
+ID-COOLING SL360 Space LCD 360mm ARGB (White)|W|99|M|662835|B0CBRPSQHQ|360|0|1|1
+Lian Li Galahad II LCD 360mm ARGB (Black)|K|149|L|661619|B0CLB7LMCW|360|0|1|1
+Lian Li Galahad II Trinity SL Infinity - 360mm RGB (Black)|K|289|L|659771|B0CD76FC46|360|0|0|1
+Lian Li HydroShift II LCD-S 360CL - 360mm ARGB (White)|W|309|L|684022|B0FPCVCTS5|360|0|1|1
+Lian Li HydroShift II OLED Curved 360 Fanless (Black)|K|479|L|684006|B0H2VMKYH7|360|0|1|1
+Lian Li HydroShift II OLED Curved 360P28 - 360mm (Black)|K|469|L|684008|B0H2VP2NV2|360|0|1|1
+Master Hyper 212 (Black)|K|45|M|663616|B07H25DYM3|0|152|0|0|s
+Master Hyper 212 Pro ARGB (Black)|K|44|L|673494|B07H22TC1N|0|152|0|1|s
+Master Hyper 612 APEX (Black)|K|99|M|673495|B0DWF7SX2J|0|159|0|0|s
+Master ML240L Core II - 240mm ARGB (Black)|K|109|M|673488|B0DQ2NBJ99|240|0|0|1
+Master ML360L Core II - 360mm ARGB (Black)|K|119|L|673490|B0DQ2LJ9VH|360|0|0|1
+Montech HyperFlow ARGB 360mm (White)|W|79|L|678275|B0D4PTC4RH|360|0|0|1
+MSI CoreLiquid A17 360mm - MLG Edition|KR|99|M|680431|B0FWTK88NB|360|0|0|1
+MSI MAG CoreLiquid A13 240mm|K|99|L|670536|B0DLP34ZJX|240|0|0|1
+MSI MAG CoreLiquid A13 240mm (White)|W|99|M|670537|B0DLNZY23J|240|0|0|1
+MSI MAG CoreLiquid A13 360mm|K|109|L|670538|B0BSLK8VYH|360|0|0|1
+MSI MAG CoreLiquid A13 360mm (White)|W|109|L|670539|B0DM4SRF7K|360|0|0|1
+MSI MPG CoreLiquid P13 360mm (Black)|K|99|L|677601|B0FBRQ2D76|360|0|0|1
+MSI MPG CoreLiquid P13 360mm (White)|W|99|L|677602|B0FKWTNKQS|360|0|0|1
+Noctua L9a-AM5 - 37mm Low Profile AM5|MG|95|L|657822|B0BNL8ZM1T|0|37|0|0|l
+Noctua NH-C14S - Low Profile Multi-Socket||154|L|624016|B00XUV3JTK|0|142|0|0|s
+Noctua NH-D12L - Compact Multi-Socket|M|169|L|652356|B09TB5KJ5V|0|145|0|0|d
+Noctua NH-D12L Chromax Black - Compact Multi-Socket|K|205|L|666333|B0CVKZ9T3Q|0|145|0|1|d
+Noctua NH-D15 - Performance Multi-Socket PWM|GM|169|L|614934|B00L7UZMAK|0|165|0|0|d
+Noctua NH-D15 Chromax Black - Performance Multi-Socket PWM|K|195|L|638267|B07Y87YHRH|0|165|0|1|d
+Noctua NH-D15 G2 - High Performance Multi-Socket PWM|MG|269|L|667751|B0D5B6MXJF|0|168|0|0|d
+Noctua NH-D15 G2 HBC - High Performance Multi-Socket PWM (Intel Optimised)|MG|279|L|667752|B0D5B4KWMD|0|168|0|0|d
+Noctua NH-D15 G2 LBC - High Performance Multi-Socket PWM (AMD Optimised)|MG|289|L|667753|B0D5B5B821|0|168|0|0|d
+Noctua NH-D15S Chromax Black Multi Socket|K|189|L|653350|B08HM1T6RL|0|160|0|1|d
+Noctua NH-D15S Multi Socket||169|L|652677|B00XUVGLEU|0|160|0|0|d
+Noctua NH-D9L Dual Tower||119|L|619341|B00QCEWTAW|0|110|0|0|d
+Noctua NH-L12S - 70mm Low Profile Multi Socket|DG|135|L|648851|B075SF5QQ8|0|70|0|0|l
+Noctua NH-L12Sx77 - 77mm Advanced Low Profile Multi-Socket|GWD|155|L|666328|B0CWH97GKV|0|77|0|0|l
+Noctua NH-L9a-AM5 Chromax Black - 37mm Low Profile AM5|K|109|L|658794|B0BNLB8VXS|0|37|0|1|l
+Noctua NH-L9i Chromax Black - 37mm Low Profile|K|104|L|638297|B07Y892M38|0|37|0|1|l
+Noctua NH-L9x65 - 65mm Low Profile Multi-Socket||114|L|636669|B00VB3Y89E|0|65|0|0|l
+Noctua NH-U12A - Multi-Socket PWM|M|210|L|637051|B07PN4RDW3|0|158|0|0|s
+Noctua NH-U12S - Multi-Socket||139|L|612168|B00C9EYVGY|0|158|0|0|s
+Noctua NH-U12S Chromax Black - Multi-Socket|K|149|L|638298|B07Y88BNYZ|0|158|0|1|s
+Noctua NH-U12S Redux - Multi-Socket|GW|115|L|654394|B08WPDD6GD|0|158|0|0|s
+Noctua NH-U14S||99|L|612169|B00C9FLSLY|0|165|0|0|s
+Noctua NH-U9S 92mm Multi Socket||125|L|619342|B00TBHYYFK|0|124|0|0|s
+Noctua NH-U9S Chromax Black - Multi-Socket PWM|K|129|L|685069|B08HH6G48J|0|125|0|1|s
+TRYX PANORAMA SE OLED - ARGB 360mm with 3D Display (Black)|K|369|L|674520|B0F9WV43J1|360|0|1|1
+TRYX PANORAMA SE OLED - ARGB 360mm with 3D Display (White)|W|369|L|674521|B0DQV2CBX1|360|0|1|1
+Antec Luna 360 ARGB (Black)|K|89|L|687725||360|0|0|1
+Antec Skeleton 360 ARGB (White)|W|99|M|679778||360|0|0|1
+ARCTIC Freezer 36-S||35|M|684580||0|154|0|0|s
+ARCTIC Freezer 36-S (Black)|K|39|L|684581||0|154|0|0|s
+ARCTIC Freezer 36-S ARGB (Black)|K|45|L|684582||0|154|0|1|s
+ARCTIC Freezer 36-S ARGB (White)|W|29|L|684583||0|154|0|1|s
+ASUS AYW Gaming LC 360 ARGB LCD 360mm||99|L|680619||360|0|1|1
+ASUS AYW Gaming LC 360 ARGB LCD 360mm (White)|W|99|L|680618||360|0|1|1
+ASUS PRIME LC 360 ARGB 360mm|K|129|L|668176||360|0|0|1
+ASUS ProArt LC 420 - 420mm||499|M|666422||420|0|0|0
+ASUS ROG Ryuo IV 360 ARGB 360mm (White)|W|549|M|681961||360|0|0|1
+be quiet! LIGHT LOOP IO LCD 360mm ARGB (Black)|K|329|L|685232||360|0|1|1
+be quiet! LIGHT LOOP IO LCD 360mm ARGB (White)|W|339|L|685233||360|0|1|1
+be quiet! PURE LOOP 3 240mm||119|M|676475||240|0|0|0
+be quiet! PURE LOOP 3 280mm||139|L|676476||280|0|0|0
+be quiet! PURE LOOP 3 360mm||149|L|676477||360|0|0|0
+be quiet! PURE LOOP 3 LX 240mm ARGB||145|M|676478||240|0|0|1
+be quiet! PURE LOOP 3 LX 360mm ARGB||179|L|676479||360|0|0|1
+DeepCool LT360 ARGB (Black)|K|99|L|674018||360|0|0|1
+DeepCool LT360 ARGB (White)|W|99|L|674020||360|0|0|1
+Fractal Design Radius 360mm (Black)|K|149|L|685321||360|0|0|0
+Fractal Design Radius 360mm ARGB (Black)|K|169|L|685323||360|0|0|1
+Fractal Design Radius 360mm ARGB (White)|W|169|L|685324||360|0|0|1
+Geometric Future Eskimo Plus 360mm ARGB w/ 30mm Fans (Black)|WK|119|L|684047||360|0|0|1
+Geometric Future Eskimo Plus 360mm ARGB w/ 30mm Fans (White)|W|119|L|684048||360|0|0|1
+Gigabyte Eagle 360 360mm||74|L|683031||360|0|0|0
+Gigabyte Eagle 360I 360mm (White)|W|79|L|683032||360|0|0|0
+ID-COOLING DashFlow 360 XT PRO 360mm ARGB (Black)|K|99|L|676208||360|0|0|1
+ID-COOLING DX360 GDL 360mm (Black/Gold)|KD|149|L|685239||360|0|0|0
+ID-COOLING DX360 MAX 360mm ARGB (White)|W|79|L|672430||360|0|0|1
+ID-COOLING FROZN A400 ARGB 92mm|K|35|L|685240||0|123|0|1|s
+ID-COOLING FROZN A410 SE (White)|W|32|M|676190||0|154|0|0|s
+ID-COOLING FROZN A410 SE ARGB (White)|W|34|L|676189||0|154|0|1|s
+ID-COOLING FROZN A410 TD w/ Temperature Display (Black)|WK|39|M|676181||0|154|1|0|s
+ID-COOLING FROZN A510 TURBO Performance||49|L|685179||0|154|0|0|s
+ID-COOLING FROZN A610 ARGB (Black)|K|49|L|662909||0|155|0|1|s
+ID-COOLING FROZN A620 PRO SE ARGB Dual-Tower (White)|W|25|M|672433||0|157|0|1|d
+ID-COOLING FROZN A620 PRO XE ARGB Dual-Tower (Black)|K|69|M|685242||0|158|0|1|d
+ID-COOLING FX240 INF 240mm ARGB (Black)|K|85|M|667286||240|0|0|1
+ID-COOLING FX360 LCD 360mm ARGB (Black)|K|135|L|679537||360|0|1|1
+ID-COOLING FX360 LCD 360mm ARGB (White)|W|139|L|679538||360|0|1|1
+ID-COOLING FX360 LCD PE 360mm ARGB (Black)|K|119|L|680019||360|0|1|1
+ID-COOLING FX360 LCD PE 360mm ARGB (White)|W|139|L|680020||360|0|1|1
+ID-COOLING FX360 TD 360mm ARGB (Black)|K|99|L|679539||360|0|0|1
+ID-COOLING FX360 TD 360mm ARGB (White)|W|115|L|679540||360|0|0|1
+ID-COOLING IS-50X V3 Low Profile (Black)|K|39|M|660810||0|56|0|0|l
+ID-COOLING SE-214-XT V2 (Black)|K|25|M|681825||0|154|0|0|s
+ID-COOLING SE-214-XT V2 ARGB (Black)|K|27|M|679534||0|154|0|1|s
+ID-COOLING SE-903-SD V3 92mm|KG|15|M|679542||0|123|0|0|s
+ID-COOLING SE-904-XT ARGB||25|M|685241||0|154|0|1|s
+ID-COOLING SL360 XE Space LCD 360mm ARGB (White)|W|119|L|676184||360|0|1|1
+Jonsbo CA40 ARGB (Black)|K|32|L|680853||0|154|0|1|s
+Jonsbo CA80 ARGB Dual-Tower (Black)|K|59|L|680854||0|158|0|1|d
+Jonsbo CA90 Dual-Tower (Black)|K|69|M|680855||0|158|0|0|d
+Jonsbo CB40 ARGB (Black)|K|29|L|680856||0|154|0|1|s
+Jonsbo CB40 ARGB (White)|W|29|L|680857||0|154|0|1|s
+Jonsbo CB80 ARGB Dual-Tower (Black)|K|55|L|680858||0|158|0|1|d
+Jonsbo CB80 ARGB Dual-Tower (White)|W|55|L|680859||0|158|0|1|d
+Jonsbo CC90 Performance Dual-Tower w/ LCD (Black)|WK|79|L|687053||0|158|1|0|d
+Jonsbo CC90 Performance Dual-Tower w/ LCD (White)|W|79|L|687054||0|158|1|0|d
+Jonsbo CR-1000 EVO|K|25|L|674830||0|154|0|0|s
+Jonsbo CR-1000 V2 PRO ARGB (White)|W|35|L|672702||0|154|0|1|s
+Jonsbo CR-1000 V3 PRO ARGB (Black)|K|35|L|681469||0|154|0|1|s
+Jonsbo CR-1000 V3 PRO ARGB (White)|W|35|L|681470||0|154|0|1|s
+Jonsbo CR-1400 EVO 92mm||23|L|674831||0|154|0|0|s
+Jonsbo CR-1400 EVO ARGB 92mm (White)|W|21|M|686722||0|130|0|1|s
+Jonsbo CR-3000 ARGB Dual-Tower (Black)|K|49|M|667699||0|160|0|1|d
+Jonsbo CR-3000 ARGB Dual-Tower (White)|W|49|L|667701||0|160|0|1|d
+Jonsbo CR-3000 V2 ARGB Dual-Tower (Black)|K|49|L|687055||0|158|0|1|d
+Jonsbo CR-3000 V2 ARGB Dual-Tower (White)|W|49|L|687056||0|158|0|1|d
+Jonsbo CR-3000E Dual-Tower|K|42|L|674832||0|155|0|0|d
+Jonsbo HP-400S 36.7mm Low Profile (Black)|K|35|L|674833||0|36|0|0|l
+Jonsbo HP-400S Low Profile (White)|W|19|L|674834||0|47|0|0|l
+Jonsbo HP-600 Low Profile|K|39|L|674835||0|66|0|0|l
+Jonsbo HX6280 ARGB Dual-Tower Performance (Black)|K|55|L|679317||0|160|0|1|d
+Jonsbo HX6280 ARGB Dual-Tower Performance (White)|W|55|L|679318||0|160|0|1|d
+Jonsbo TF3 360mm LCD (Black)|K|289|L|681232||360|0|1|0
+Jonsbo TF3-360SCBN 360mm w/o Fans (Black)|WK|149|L|681217||360|0|0|0
+Jonsbo TG-240 ARGB 240mm (White)|W|99|M|667683||240|0|0|1
+Jonsbo TG-360 ARGB 360mm (Black)|K|129|L|667684||360|0|0|1
+Jonsbo TG-360 ARGB 360mm (White)|W|129|L|667685||360|0|0|1
+Jonsbo TG-420 ARGB 420mm (Black)|K|79|L|679316||420|0|0|1
+Jonsbo TH-360 ARGB 360mm LCD (Black)|K|119|L|677876||360|0|1|1
+Jonsbo TH-360 ARGB 360mm LCD (White)|W|119|L|677877||360|0|1|1
+Jonsbo TX-360 ARGB 360mm (Black)|K|159|M|684338||360|0|0|1
+Jonsbo TX-360 ARGB 360mm (White)|W|159|M|684339||360|0|0|1
+Lian Li Galahad II Trinity Performance - 360mm (White)|W|199|L|659775||360|0|0|1
+Lian Li Hydroshift II LCD-C 360CL - 360mm RGB (Black)|K|315|L|675674||360|0|1|1
+Lian Li Hydroshift II LCD-C 360CL - 360mm RGB (White)|W|315|L|675675||360|0|1|1
+Lian Li Hydroshift II LCD-C 360TL - 360mm (Black)|K|289|L|675676||360|0|1|0
+Lian Li Hydroshift II LCD-C 360TL - 360mm (White)|W|419|L|675677||360|0|1|0
+Lian Li HydroShift II LCD-S 360CL - 360mm ARGB (Black)|K|309|L|680641||360|0|1|1
+Lian Li HydroShift II LCD-S 360TL - 360mm ARGB (Black)|K|409|L|684023||360|0|1|1
+Lian Li HydroShift II LCD-S 360TL - 360mm ARGB (White)|W|409|L|680642||360|0|1|1
+Lian Li HydroShift II OLED Curved 360 Fanless (White)|W|479|L|684007||360|0|1|0
+Lian Li HydroShift II OLED Curved 360P28 - 360mm (White)|W|515|L|684009||360|0|1|1
+Lian Li HydroShift II OLED Curved 360TL - 360mm (Black)|K|579|L|684010||360|0|1|0
+Lian Li HydroShift II OLED Curved 360TL - 360mm (White)|W|579|L|684011||360|0|1|0
+Lian Li HydroShift LCD 360S - 360mm (White)|W|269|M|666599||360|0|1|0
+Master Hyper 212 3DHP (Black)|K|49|M|680468||0|154|0|0|s
+Master Hyper 212 3DHP ARGB (Black)|K|55|L|680469||0|154|0|1|s
+Master Hyper H411 Nano|K|29|M|673493||0|136|0|0|s
+Master MasterLiquid 360mm Atmos II LCD||239|L|678802||360|0|1|0
+Master MasterLiquid Core Nex 240 White|W|85|L|679738||240|0|0|0
+Master MasterLiquid Core Nex 360 ARGB||95|L|679739||360|0|0|1
+Master MasterLiquid Core Nex 360 White|W|109|L|679740||360|0|0|0
+Master V4 ALPHA 3DHP (Black)|K|55|L|680471||0|154|0|0|s
+Montech HyperFlow ARGB 360mm (Black)|K|79|L|678274||360|0|0|1
+Montech HyperFlow Digital ARGB 360mm (Black)|K|189|L|678282||360|0|1|1
+Montech HyperFlow Digital ARGB 360mm (White)|W|79|L|678283||360|0|1|1
+Montech HyperFlow Silent 360mm (Black)|K|99|L|678278||360|0|0|0
+Montech HyperFlow Silent 360mm (White)|W|99|L|678279||360|0|0|0
+Montech NX600 ARGB Dual-Tower (Black)|K|29|M|679374||0|160|0|1|d
+Montech NX600 ARGB Dual-Tower (White)|W|65|L|679375||0|160|0|1|d
+Montech NX600 Dual-Tower (Black)|K|49|M|679372||0|160|0|1|d
+Montech NX600 Dual-Tower (White)|W|39|L|679373||0|160|0|1|d
+MSI MEG CORELIQUID E15 360 - 360mm||599|L|689150||360|0|0|0
+MSI MPG CoreLiquid P22 240 240mm||152|L|687938||240|0|0|0
+MSI MPG CoreLiquid P22 240 240mm (White)|W|152|L|687939||240|0|0|0
+MSI MPG CoreLiquid P22 360 360mm||164|L|687936||360|0|0|0
+MSI MPG CoreLiquid P22 360 360mm (White)|W|164|L|687937||360|0|0|0
+MSI PRO COREFROZR AR15 120mm ARGB||39|L|689151||0|154|0|1|s
+Noctua NH-D15 G2 Chromax Black - High Performance Multi-Socket PWM|K|295|L|681485||0|158|0|0|d
+Noctua NH-D9L Chromax Black - Multi-Socket|K|159|L|665094||0|158|0|0|d
+Noctua NH-L9x65 Chromax Black - 65mm Low Profile Multi-Socket|K|134|L|665093||0|65|0|0|l
+Noctua NH-U12A Chromax Black - Multi-Socket PWM|K|229|L|655572||0|154|0|0|s
+Noctua NL-LC1-24 - 240mm||399|L|685372||240|0|0|0
+Noctua NL-LC1-36 - 360mm||489|L|685373||360|0|0|0
+Noctua NL-LC1-42 - 420mm||499|L|685374||420|0|0|0
+be quiet! Silent Loop 2 280mm Black|K||||B091CFH4NW|280|0|0|1
+darkFlash EXPLORE DE240 Black|K||||B0FSZTQGZQ|240|0|0|1
+darkFlash EXPLORE DE240 White|W||||B0FSZVHMTK|240|0|0|1
+darkFlash EXPLORE E400 Black|K||||B0FS7DLW1X|0|155|0|1|s
+darkFlash EXPLORE E400 Plus Black|K||||B0FS7FCWKJ|0|155|0|1|s
+darkFlash EXPLORE E400 Plus White|W||||B0FS7D25H9|0|155|0|1|s
+Minorsonic 240mm Black|K||||B0FHW5DZ29|240|0|0|0
+Minorsonic ARGB 240mm Black|K||||B0FHW1BXXD|240|0|0|1
+TRYX STAGE 360mm Black|K||||B0G6K8XFC8|360|0|0|1
+TRYX STAGE 360mm White|W||||B0G6K6Z7GB|360|0|0|1
+TRYX TURRIS Black|K||||B0GGRDL4NG|0|165|0|0|s
+TRYX TURRIS White|W||||B0GGRS2H3X|0|165|0|0|s
+Zalman ALPHA2 A36 360mm White|W||||B0CYTKC9Q2|360|0|0|1
+Antec Skeleton 240 ARGB Black|K||||B0FND794DL|240|0|0|1
+Antec Skeleton 360 ARGB White|W||||B0FND9W522|360|0|0|1
+ASUS ROG RYUO IV 360 ARGB White|W||||B0GKR1P74T|360|0|0|1
+Corsair NAUTILUS 240 RS LCD 240mm Black|K||||B0FGDHFMDN|240|0|1|0
+Corsair NAUTILUS 240 RS LCD 240mm White|W||||B0FGDKZVVM|240|0|1|0
+Corsair NAUTILUS 360 RS LCD 360mm White|W||||B0FGDMTHY4|360|0|1|0
+Corsair NAUTILUS 360mm RS LCD Black|K||||B0FGDJ3QP1|360|0|1|0
+darkFlash EXPLORE DE360 Black|K||||B0FX3Q7JLQ|360|0|0|1
+darkFlash EXPLORE DE360 White|W||||B0FSZV6NHN|360|0|0|1
+Lian Li HydroShift II LCD-S 360 CL Black|K||||B0FPCT1SV4|360|0|1|1
+Lian Li HydroShift II LCD-S 360 TL Black|K||||B0FPCQ2895|360|0|1|1
+Lian Li HydroShift II LCD-S 360 TL White|W||||B0FPCS7VH2|360|0|1|1
+Master MasterLiquid 240 ATMOS Stealth 240mm Black|K||||B0DYRKGKC7|240|0|0|0
+Master MasterLiquid 360 ATMOS Stealth 360mm Black|K||||B0DVNKR4L9|360|0|0|0
+Minorsonic 360mm Black|K||||B0FHW6Z4TG|360|0|0|0
+Minorsonic ARGB 360mm Black|K||||B0FHW333V3|360|0|0|1
+Montech HyperFlow Silent AIO 240mm Black|K||||B0DY2W1QC1|240|0|0|0
+Montech HyperFlow Silent AIO 240mm White|W||||B0DY363J34|240|0|0|0
+Montech HyperFlow Silent AIO 360mm Black|K||||B0DY2JT3W5|360|0|0|0
+Montech HyperFlow Silent AIO 360mm White|W||||B0DY2RVDZZ|360|0|0|0
+MSI MAG COREFROZR AA13 Black|K||||B0FWTFCPLL|0|94|0|1|s
+MSI MAG COREFROZR AA13 White|W||||B0FWT2Y9TX|0|94|0|1|s
+MSI MAG Coreliquid A12 240 - AIO ARGB - 240mm Radiator|K||||B0F8CRYJ3P|240|0|0|1
+MSI MAG Coreliquid A12 360 - AIO ARGB - 360mm Radiator|K||||B0FFJCHP6W|360|0|0|1
+MSI MAG CORELIQUID A15 360mm Black|K||||B0DPY1CVK4|360|0|0|1
+NZXT Kraken Core 240 RGB Black|K||||B0FLTCSL45|240|0|0|1
+NZXT Kraken Core 360 RGB Black|K||||B0FLTZ2SHM|360|0|0|1
+NZXT Kraken Plus 240mm Black (2025)|K||||B0F5SGK5Q7|240|0|0|0
+NZXT Kraken Plus 240mm RGB Black (2025)|K||||B0F5S84X8P|240|0|0|1
+NZXT Kraken Plus 240mm RGB White (2025)|W||||B0F5SNTBNC|240|0|0|1
+NZXT Kraken Plus 280mm Black (2025)|K||||B0F5SJS2JB|280|0|0|0
+NZXT Kraken Plus 360mm Black (2025)|K||||B0F5SZK3WX|360|0|0|0
+NZXT Kraken Plus 360mm RGB Black (2025)|K||||B0F5SCHSZQ|360|0|0|1
+NZXT Kraken Plus 360mm RGB White (2025)|W||||B0F5SCG6QC|360|0|0|1
+TCOMAS LE100 360 BLACK|K||||B0DRTZ3V9R|360|0|0|1
+TCOMAS LE100 360 WHITE|W||||B0DRTZHP9H|360|0|0|1
+TCOMAS LG700 PRO 360 WHITE|W||||B0DRWWC51J|360|0|0|1
+TCOMAS LX800 PRO 360 BLACK|K||||B0DS9B5B7L|360|0|0|1
+TCOMAS LX800 PRO 360 WHITE|W||||B0DS9CYZ36|360|0|0|1
+TCOMAS SJ-R400 BLACK|K||||B0F7H9F386|0|155|0|1|s
+TCOMAS SJ-R400 WHITE|W||||B0F7H8JZLM|0|155|0|1|s
+Thermalright Aqua Elite 240mm ARGB V6 White|W||||B0F8VYDXXT|240|0|0|1
+Thermalright Aqua Elite ARGB V6 240mm Black|K||||B0F8ZKBD2W|240|0|0|1
+Thermalright Aqua Elite ARGB V6 360mm Black|K||||B0F8BGJGKQ|360|0|0|1
+Thermalright Aqua Elite ARGB V6 Liquid 360mm White|W||||B0F8BKKJJQ|360|0|0|1
+Thermalright Assassin Spirit 120 Vision ARGB 154mm Black|K||||B0DFXNXX3S|0|154|0|1|d
+Thermalright Assassin Spirit 120 Vision ARGB 154mm White|W||||B0DG2JVC7V|0|154|0|1|d
+Thermalright Frozen Warframe ULTRA 360mm Black|K||||B0DK3PRFN9|360|0|0|1
+Thermalright Frozen Warframe ULTRA ARGB 360mm White|W||||B0DK4GSYSB|360|0|0|1
+Thermalright Grand Vision 240 ARGB BLACK|K||||B0DKCNH6FT|240|0|0|1
+Thermalright Grand Vision 240 ARGB WHITE|W||||B0DKCQSNHQ|240|0|0|1
+Thermalright Grand Vision ARGB Black|K||||B0DJZ8Z1BW|360|0|0|1
+Thermalright Trofeo Vision 360 ARGB BLACK AIO|K||||B0FD6WBGD9|360|0|0|1
+Thermalright Trofeo Vision 360 ARGB White AIO|WG||||B0FD6ZYSX7|360|0|0|1
+Thermalright Wonder Vision 360 Turbo ARGB BLACK|K||||B0FQ5M5RDX|360|0|0|1
+Thermalright Wonder Vision 360 UB ARGB BLACK|K||||B0FD3LG7T3|360|0|0|1
+Thermalright Wonder Vision 360 UB ARGB White|W||||B0FD3MRM1B|360|0|0|1
+Thermaltake UX150-L ARGB Sync|KG||||B0FDC28S1N|0|76|0|1|l
+TRYX PANORAMA ARGB (2025) AIO 360mm Black|K||||B0DT4FCYMR|360|0|0|1
+TRYX PANORAMA ARGB (2025) AIO 360mm White|W||||B0DT5RDKZT|360|0|0|1
+TRYX Panorama SE ARGB 240mm White|W||||B0FGQBFFXX|240|0|0|1
+TRYX Panorama SE ARGB AIO 240mm Black|K||||B0FGQ8KTC6|240|0|0|1
+ARCTIC Freezer 36 CO 159mm Black / Silver|KG||||B09VG62KBZ|0|159|0|0|s
+ARCTIC Liquid Freezer III 240 A-RGB Black|K||||B09VH4M76W|240|0|0|1
+ARCTIC Liquid Freezer III 240mm A-RGB White|W||||B0CKXCFLPN|240|0|0|1
+ARCTIC Liquid Freezer III 240mm Black|K||||B09VGX1WQH|240|0|0|0
+ARCTIC Liquid Freezer III 280 A-RGB Black|K||||B09VH1QDPS|280|0|0|1
+ARCTIC Liquid Freezer III 280 A-RGB White|W||||B0CKXB56MS|280|0|0|1
+ARCTIC Liquid Freezer III 280mm Black|K||||B09VGXMTK4|280|0|0|0
+ARCTIC Liquid Freezer III 360 A-RGB 360mm Black|K||||B0CKXCP1LW|360|0|0|1
+ARCTIC Liquid Freezer III 360 Black|K||||B09VH1T1C2|360|0|0|0
+ARCTIC Liquid Freezer III 360mm A-RGB White|W||||B09VGMGJ7W|360|0|0|1
+ARCTIC Liquid Freezer III 420 A-RGB 420mm White|W||||B09VGPZ262|420|0|0|1
+ARCTIC Liquid Freezer III 420mm A-RGB Black|K||||B09VGXVFJX|420|0|0|1
+ARCTIC Liquid Freezer III 420mm Black|K||||B09VH34TB8|420|0|0|0
+ASUS ROG RYUJIN III 360 ARGB Extreme Black Edition|K||||B0DPPBVSNC|360|0|0|1
+ASUS ROG RYUJIN III 360 ARGB Extreme White Edition|W||||B0DPNQS3Q5|360|0|0|1
+ASUS ROG STRIX LC 240 RGB|||||B07S7YK51M|240|0|0|1
+ASUS ROG STRIX LC 240 RGB White Edition|W||||B088PDHH5W|240|0|0|1
+be quiet! Dark Rock 5 Black|K||||B0D3NXLZ1T|0|161|0|0|s
+Corsair H150i PRO|||||B077FZPCRH|360|0|0|0
+Corsair iCUE LINK TITAN 240 RX 240mm RGB White|W||||B0D6BGFVX8|240|0|0|1
+Corsair iCUE LINK TITAN 240 RX RGB|K||||B0D6BF3RXL|240|0|0|1
+Corsair iCUE LINK TITAN 240mm RX LCD Black|K||||B0DF7CGGCW|240|0|1|1
+Corsair NAUTILUS 360mm RS ARGB White|W||||B0DF7G8JFP|360|0|0|1
+Corsair NAUTILUS RS 240mm ARGB Black|K||||B0DF7D3RGB|240|0|0|1
+Corsair NAUTILUS RS 240mm Black|K||||B0DF7DH5Z5|240|0|0|0
+iBuypower AW4 240mm Black|K||||B0D2KH77S6|240|0|0|1
+iBuypower AW4 360mm Black|K||||B0D2KJSCZ4|360|0|0|1
+iBuypower AW4 360mm White|W||||B0D2KK2ZVM|360|0|0|1
+ID-COOLING FROZN A410 SE ARGB 152mm Black / Silver|KG||||B0DJSP933X|0|152|0|1|s
+ID-COOLING FROZN A620 GDL Black / Gold|KD||||B0DHRPB9GP|0|157|0|0|d
+ID-COOLING FROZN A620 PRO XE BLACK|K||||B0H5VN1874|0|157|0|0|d
+ID-COOLING FX240 PRO 240mm Black|K||||B0DF2K9VQY|240|0|0|0
+ID-COOLING FX240 PRO 240mm White|W||||B0DPLZH6VP|240|0|0|0
+ID-COOLING FX360 INF 360mm Pink|P||||B0DPWWT7YZ|360|0|0|1
+ID-COOLING FX360 PRO 360mm Black|K||||B0CZMPHCPG|360|0|0|0
+ID-COOLING SE-903-XT 123mm Black|KG||||B0CJY5LH65|0|123|0|0|s
+Kraken X53 RGB|||||B082DYR131|240|0|0|1
+Master Hyper 212 Black X Duo 152mm Black|K||||B0CQ1YMWVM|0|152|0|0|s
+Montech HyperFlow 240mm ARGB Black|K||||B0D4PPYFSZ|240|0|0|1
+Montech HyperFlow 240mm ARGB White|W||||B0D4PCGP61|240|0|0|1
+Montech HyperFlow 360mm ARGB Black|K||||B0D4PDPKX5|360|0|0|1
+MSI MAG Coreliquid C360 V2 White - AIO ARGB - 360mm Radiator|WG||||B0FQYKYXD1|360|0|0|1
+MSI MPG CORELIQUID D240 240mm Black|K||||B0CNDXDQMT|240|0|0|1
+MSI MPG CORELIQUID D360 360mm Black|K||||B0CMCTG7MT|360|0|0|1
+NZXT Kraken Elite 240 Black (2024)|K||||B0DCFMG8PB|240|0|0|0
+NZXT Kraken Elite 240 RGB Black (2024)|K||||B0DCFN8Q6G|240|0|0|1
+NZXT Kraken Elite 240 RGB White (2024)|W||||B0DCFNKXKY|240|0|0|1
+NZXT Kraken Elite 280 RGB Black (2024)|K||||B0DCFPJMPN|280|0|0|1
+NZXT Kraken Elite 280 RGB White (2024)|W||||B0DCFLYM9P|280|0|0|1
+NZXT Kraken Elite 360 Black (2024)|K||||B0D9GWDTHZ|360|0|0|0
+NZXT Kraken Elite 360 RGB Black (2024)|K||||B0D9GV78D8|360|0|0|1
+NZXT Kraken Elite 360 RGB White (2024)|W||||B0D9GWQPDM|360|0|0|1
+NZXT Kraken Elite 420mm RGB Black (2024)|K||||B0DN4QKMSV|420|0|0|1
+NZXT Kraken Elite 420mm RGB White (2024)|W||||B0DN4GS9FM|420|0|0|1
+NZXT T120 White|W||||B0BG1F28GW|0|159|0|0|s
+Pure Loop 2 280mm|||||B08K3NHL5Q|280|0|0|0
+TCOMAS LA200 360 BLACK|K||||B0DRWQ793M|360|0|0|1
+TCOMAS LA200 360 WHITE|W||||B0DRWND711|360|0|0|1
+Thermalright Assassin Spirit 120 EVO 156mm ARGB White|W||||B0CP285R7H|0|156|0|1|d
+Thermalright Assassin Spirit 120 EVO 156mm Black|K||||B0CJBZXVGY|0|156|0|1|d
+Thermalright Assassin X 120 R Digital ARGB 151mm White|W||||B0DMVVGR2R|0|151|1|1|d
+Thermalright Assassin X 120 R Digital ARGB Black|K||||B0DMVWCK7G|0|151|1|1|d
+Thermalright Assassin X 120 R Digital Black|K||||B0DMVTFDCY|0|151|1|0|d
+Thermalright Assassin X 90 SE ARGB 118mm Black / Silver|KG||||B0CJDPGP2T|0|118|0|1|d
+Thermalright Assassin X SE 118mm Black / Silver|KG||||B0CJC1J3XQ|0|118|0|1|d
+Thermalright Frozen Infinity 240mm ARGB Black|K||||B0D72ZQ58K|240|0|0|1
+Thermalright Frozen Infinity 240mm ARGB White|W||||B0D73CW862|240|0|0|1
+Thermalright Frozen Infinity 360mm ARGB Black|K||||B0D731NGTQ|360|0|0|1
+Thermalright Frozen Infinity 360mm ARGB White|W||||B0D735BZR4|360|0|0|1
+Thermalright Frozen Notte 240 ARGB V2 Black|K||||B0BLJHRVF5|240|0|0|1
+Thermalright Frozen Notte 240 ARGB V2 White|W||||B0BLJHWVS3|240|0|0|1
+Thermalright Frozen Notte 360 ARGB V2 Black|K||||B0BDDZGLXL|360|0|0|1
+Thermalright Frozen Notte 360 ARGB V2 White|W||||B0BDF5514F|360|0|0|1
+Thermalright Frozen Warframe 240 SE ARGB 240mm Black|K||||B0DS256KQP|240|0|0|1
+Thermalright Frozen Warframe 240mm ARGB Black|K||||B0D1K6BJJP|240|0|0|1
+Thermalright Frozen Warframe 240mm SE ARGB White|W||||B0DSVS3T5H|240|0|0|1
+Thermalright Frozen Warframe 360mm ARGB Black|K||||B0D1JHNKSW|360|0|0|1
+Thermalright Frozen Warframe 360mm ARGB White|W||||B0D1JZXJHH|360|0|0|1
+Thermalright Frozen Warframe 360mm Black|K||||B0D1JSVM6V|360|0|0|0
+Thermalright Frozen Warframe PRO 360mm ARGB Black|K||||B0DFM1YVJ8|360|0|0|1
+Thermalright Frozen Warframe PRO 360mm ARGB White / Blue|WB||||B0DFM2VQDL|360|0|0|1
+Thermalright Grand Vision 360mm ARGB White|W||||B0DJZ8V7FN|360|0|0|1
+Thermalright Peerless Assassin 120 SE V2 155mm Black / Silver|KG||||B0DP23NF7T|0|155|0|0|d
+Thermalright Peerless Assassin 120 SE V3 155mm Black / Silver|KG||||B0DMVZ3YQ7|0|155|0|0|d
+Thermalright Peerless Assassin 120 V3 Black|KG||||B0DR8Q5LFR|0|157|0|0|d
+Thermalright Peerless Assassin 120 WHITE V3|WG||||B0DR8TKTX9|0|157|0|0|d
+Thermalright Peerless Assassin 140 158mm White|W||||B0DKCZ813H|0|158|0|0|d
+Thermalright Peerless Assassin 140 SE Black/Silver|KG||||B0FV8K4SWY|0|158|0|0|d
+Thermalright Peerless Assassin 90 SE 110mm Black|K||||B0D59YCC71|0|110|0|0|d
+Thermalright Peerless Assassin 90 SE 110mm Black / Silver|KG||||B0CZRZVMQ3|0|110|0|0|d
+Thermalright Peerless Assassin 90 SE 110mm White / Silver|WG||||B0D3DW6KSL|0|110|0|0|d
+Thermalright Peerless Assassin MINI 135mm Black|K||||B0CQQ4RWDF|0|135|0|0|d
+Thermaltake TH360 V2 Ultra ARGB Hydrangea Blue|BW||||B0CTGNF87X|360|0|0|1
+Thermaltake TOUGHLIQUID 240 EX Pro ARGB Sync Black|K||||B0D4X2J685|240|0|0|1
+Thermaltake TOUGHLIQUID 360 EX Pro ARGB Sync 360mm Black|K||||B0D4WWSKGQ|360|0|0|1
+Thermaltake TOUGHLIQUID 420mm EX Pro ARGB Sync AIO|K||||B0D4WWR5D1|420|0|0|1
+TRYX PANORAMA 240mm Black|K||||B0DF4NWSM1|240|0|0|0
+TRYX PANORAMA 240mm White|W||||B0DLB2GV7F|240|0|0|0
+TRYX PANORAMA 280mm Black|K||||B0DF4BTGNL|280|0|0|0
+TRYX PANORAMA 280mm White|W||||B0DF4KG3HL|280|0|0|0
+TRYX PANORAMA 360mm Black(2024)|K||||B0DF49XMC4|360|0|0|0
+TRYX PANORAMA 360mm White(2024)|W||||B0DF474SG7|360|0|0|0
+TRYX PANORAMA AIO 240mm ARGB White|W||||B0DLLB485R|240|0|0|1
+TRYX PANORAMA AIO 280mm ARGB Black|K||||B0DF2HY19Q|280|0|0|1
+TRYX PANORAMA ARGB (2024) AIO 280mm White|W||||B0DF2FS8LM|280|0|0|1
+ASUS ROG RYUJIN III 240 ARGB White Edition|W||||B0CBYY6B5B|240|0|0|1
+ASUS ROG Ryujin III 240mm ARGB Black|K||||B0C9SLJ44B|240|0|0|1
+ASUS ROG Ryujin III 240mm Black|K||||B0C53M38P1|240|0|0|0
+ASUS ROG Ryujin III 360 ARGB|K||||B0C9SW5921|360|0|0|1
+ASUS ROG RYUJIN III 360 ARGB White Edition|W||||B0CBJRZ2Y7|360|0|0|1
+ASUS ROG Ryujin III 360 Black with 3.5" LCD|K||||B0C8BVRYB5|360|0|1|0
+ASUS ROG RYUJIN III 360mm ARGB EVA-02 EDITION Red / Black|RK||||B0CHHL6FFG|360|0|0|1
+be quiet! Dark Rock Pro 5 168mm Black|K||||B0CJY3DYQ3|0|168|0|0|d
+Corsair iCUE H100i ELITE CAPELLIX XT 240mm White|W||||B0BQJ4VNT1|240|0|0|1
+Corsair iCUE H115i ELITE CAPELLIX XT 280mm Black|K||||B0BQJ7HFSQ|280|0|0|1
+Corsair iCUE H150i ELITE CAPELLIX XT 360mm Black|K||||B0BQJ6QL7L|360|0|0|1
+Corsair iCUE H150i ELITE CAPELLIX XT 360mm White|W||||B0BQJ44PGK|360|0|0|1
+Corsair iCUE H170i ELITE CAPELLIX XT 420mm Black|K||||B0BQJ72D7R|420|0|0|1
+Corsair iCUE LINK H100i 240mm RGB Black|K||||B0C6PX2BW1|240|0|0|1
+Corsair iCUE LINK H100i 240mm RGB White|W||||B0C6Q14T58|240|0|0|1
+Corsair iCUE LINK H100i LCD 240mm Black|K||||B0CLB8TWB2|240|0|1|1
+Corsair iCUE LINK H115i RGB 280mm Black|K||||B0C6Q25HTR|280|0|0|1
+Corsair iCUE LINK H150i RGB 360mm Black|K||||B0C6PWQ6L3|360|0|0|1
+Corsair iCUE LINK H150i RGB 360mm RGB White|W||||B0C6PXT7YF|360|0|0|1
+Corsair iCUE LINK H170i 420mm RGB Black|K||||B0C6PS9HDJ|420|0|0|1
+Corsair iCUE LINK H170i LCD 420mm Black|K||||B0CLB9M4RD|420|0|1|1
+DeepCool AK400 DIGITAL 156mm Black|K||||B0CGLQ4J2T|0|156|1|1|s
+ID-COOLING SE-214-XT PLUS 150mm Black / Silver|KG||||B0CY213WMJ|0|150|0|0|s
+Lian Li Galahad II Trinity 240mm Black|K||||B0CBV7474S|240|0|0|1
+Lian Li Galahad II Trinity 240mm White|W||||B0CBV7NLKX|240|0|0|1
+Lian Li Galahad II Trinity 360mm Black|K||||B0CBV68GJM|360|0|0|1
+Lian Li Galahad II Trinity 360mm White|W||||B0CBV88V7L|360|0|0|1
+Lian Li Galahad II Trinity SL-INF 240mm Black|K||||B0CDFFCX77|240|0|0|1
+Lian Li Galahad II Trinity SL-INF 240mm White|W||||B0CBPSZCTC|240|0|0|1
+Lian Li Galahad II Trinity SL-INF 360mm White|W||||B0CBV7LM9C|360|0|0|1
+Master Hyper 212 Halo 154mm Black|K||||B0BRBWL38D|0|154|0|1|s
+Master Hyper 212 Halo 154mm White|W||||B0BNYV6NV4|0|154|0|1|s
+Master Hyper 212 Spectrum V3 152mm Black / Silver|KG||||B0BR5B1S3G|0|152|0|1|s
+Master MasterLiquid 240 Atmos 240mm Black|K||||B0CFB96JBQ|240|0|0|1
+Master Masterliquid 240 Atmos 240mm White|W||||B0CZ5Q7PRM|240|0|0|1
+Master MasterLiquid 360 Atmos Black|K||||B0CFB956LP|360|0|0|1
+Master MasterLiquid 360mm Atmos Black|K||||B0CFB956LP|360|0|0|1
+Master Masterliquid Atmos 360mm White|W||||B0CQLL8J9R|360|0|0|1
+MSI MAG CORELIQUID A15 240mm Black|K||||B0DPY1WQMJ|240|0|0|1
+MSI MAG CORELIQUID E240 240mm|K||||B0CC5DT54L|240|0|0|0
+MSI MAG CORELIQUID E240 240mm White|W||||B0CC5FT1LH|240|0|0|0
+NZXT Kraken 240mm Black (2023)|K||||B0BY3HNXMS|240|0|0|0
+NZXT Kraken 240mm RGB Black|K||||B0BY3FJ4WQ|240|0|0|1
+NZXT Kraken 240mm RGB White|W||||B0BY3H3TQR|240|0|0|1
+NZXT Kraken 280mm Black 2023|K||||B0BY3HJZGD|280|0|0|0
+NZXT Kraken 280mm RGB Black|K||||B0BY3FZLKD|280|0|0|1
+NZXT Kraken 280mm RGB White (2023)|W||||B0BY3H8CXB|280|0|0|1
+NZXT Kraken 360mm Black|K||||B0BNYQQ97K|360|0|0|0
+NZXT Kraken 360mm RGB Black|K||||B0BY3FD274|360|0|0|1
+NZXT Kraken 360mm RGB White|W||||B0BY3GTG48|360|0|0|1
+NZXT Kraken Elite 240mm RGB White|W||||B0BY3JRH2M|240|0|0|1
+NZXT Kraken Elite 280mm Black|K||||B0BY3HCFDB|280|0|0|0
+NZXT Kraken Elite 280mm RGB Black|K||||B0BY3H94B7|280|0|0|1
+NZXT Kraken Elite 280mm RGB White|W||||B0BY3GMN2V|280|0|0|1
+NZXT Kraken Elite 360 RGB 360mm RGB White|W||||B0BY3HCW17|360|0|0|1
+NZXT Kraken Elite 360mm Black|K||||B0BY3JPVZY|360|0|0|0
+NZXT Kraken Elite 360mm RGB Black|K||||B0BY3HMXD4|360|0|0|1
+NZXT Kraken Elite RGB 240mm Black|K||||B0BNYRB4ZX|240|0|0|1
+NZXT Kraken X52 240mm - All-In-One RGB - CAM-Powered - Infinity Mirror Design|||||B06XWYY83S|240|0|0|1
+NZXT Kraken X72 360mm - All-In-One RGB - CAM-Powered - Infinity Mirror Design|||||B079J2N8Q8|360|0|0|1
+Thermalright Aqua Elite V3 120mm Black|K||||B0CL8ZMPL2|120|0|0|1
+Thermalright Aqua Elite V3 240mm Black|K||||B0CYJCBBHN|240|0|0|1
+Thermalright Aqua Elite V3 240mm White|W||||B0CFYPBBJB|240|0|0|1
+Thermalright Aqua Elite V3 360mm Black|K||||B0CCNVFXWH|360|0|0|1
+Thermalright Aqua Elite V3 360mm White|W||||B0CDPMBV9K|360|0|0|1
+Thermalright Assassin Spirit 120 EVO DARK 156mm Black|K||||B0CNVMR478|0|156|0|0|d
+Thermalright Assassin Spirit V2 154mm Gray|GK||||B0C76S7BR8|0|154|0|0|d
+Thermalright Assassin X 120 PLUS V2 154mm Black / Silver|KG||||B0CCNW2H8H|0|154|0|0|d
+Thermalright Assassin X 120 Refined SE RGB V2 148mm Black / Silver|KG||||B0C53KMVNY|0|148|0|1|d
+Thermalright Assassin X 120 V2 154mm Black / Silver|KG||||B0C4J5HNRJ|0|154|0|0|d
+Thermalright Frozen Edge 240mm Black|K||||B0C7Q1VX4L|240|0|0|1
+Thermalright Frozen Edge 240mm White|W||||B0C8CTGYJX|240|0|0|1
+Thermalright Frozen Edge 360mm Black|K||||B0C7Q3F42D|360|0|0|1
+Thermalright Frozen Edge 360mm White|W||||B0C8CG7LQK|360|0|0|1
+Thermalright Frozen Notte 360mm ARGB White|W||||B0BDF5514F|360|0|0|1
+Thermalright Frozen Notte ARGB 360mm Black|K||||B0BDJYXM2Y|360|0|0|1
+Thermalright Phantom Spirit 120 SE ARGB 154mm Black|KG||||B0BR3JQTSN|0|154|0|1|d
+Thermalright Phantom Spirit EVO 157mm Black|K||||B0CL9W968Y|0|157|0|1|d
+Thermaltake TH120 V2 ARGB 120mm Black|K||||B0CCXNXVFC|120|0|0|1
+Thermaltake TH120 V2 ARGB 120mm White|W||||B0CHN82YLM|120|0|0|1
+Thermaltake TH240 V2 ARGB Black|K||||B0CCXG57HT|240|0|0|1
+Thermaltake TH240 V2 ARGB White|W||||B0CHN5F2M7|240|0|0|1
+Thermaltake TH240 V2 Ultra ARGB Black|K||||B0CCXDV3Q8|240|0|0|1
+Thermaltake TH240 V2 Ultra ARGB Snow White|W||||B0CHN8M5RK|240|0|0|1
+Thermaltake TH280 V2 ARGB Black|K||||B0CCX7Q565|280|0|0|1
+Thermaltake TH280 V2 ARGB Matcha Green|N||||B0CH5TGDZ2|280|0|0|1
+Thermaltake TH280 V2 ARGB Snow White|W||||B0CHN8LYRV|280|0|0|1
+Thermaltake TH280 V2 Ultra ARGB Black|K||||B0CCXFQPNK|280|0|0|1
+Thermaltake TH280 V2 Ultra ARGB Snow White|W||||B0CHN8G5W7|280|0|0|1
+Thermaltake TH360 V2 ARGB Black|K||||B0CCXHZBSV|360|0|0|1
+Thermaltake TH360 V2 ARGB Snow White|W||||B0CHN7V9CH|360|0|0|1
+Thermaltake TH360 V2 Ultra ARGB Black|K||||B0CCX93N83|360|0|0|1
+Thermaltake TH360 V2 Ultra ARGB Snow White|W||||B0CHN9G4RS|360|0|0|1
+Thermaltake TH420 V2 ARGB Black|K||||B0CCX9MKRL|420|0|0|1
+Thermaltake TH420 V2 ARGB Snow White|W||||B0CHN7BPZK|420|0|0|1
+Thermaltake TH420 V2 Ultra ARGB Black|K||||B0CCXDLFZZ|420|0|0|1
+Thermaltake TH420 V2 Ultra ARGB Snow White|W||||B0CHN6MYZ4|420|0|0|1
+Zalman CNPS9X Performa ARGB Black|K||||B0CCT2F8N5|0|157|0|1|s
+be quiet! Pure Rock 2 FX 155mm Black|K||||B0B7NVZFDM|0|155|0|1|s
+be quiet! Pure Rock LP Black 45mm|K||||B0BNYVJNL9|0|45|0|0|l
+DeepCool AK400 Performance|KG||||B09PCWK7SP|0|155|0|0|s
+DeepCool AK400 ZERO DARK Performance|K||||B0B6FDGX3H|0|155|0|0|s
+ID-COOLING IS-55 ARGB 55mm Black|K||||B0B38JL29B|0|55|0|1|l
+ID-COOLING IS-55 Black|K||||B0BFPRYB5Y|0|57|0|0|l
+ID-COOLING SE-214-XT ARGB Black|K||||B09Z6M8NK5|0|150|0|1|s
+ID-COOLING SE-214-XT ARGB White|W||||B09Q7XVZ2V|0|150|0|1|s
+NZXT T120 Black|K||||B0BFZF7D86|0|159|0|0|s
+NZXT T120 RGB Black|K||||B0BFZNZMN2|0|159|0|1|s
+NZXT T120 RGB White|W||||B0BFZLJR6P|0|159|0|1|s
+Razer Hanbo Chroma 240mm Black|K||||B09P1ZGP47|240|0|0|1
+Razer Hanbo Chroma 360mm Black|K||||B09P27JN4C|360|0|0|1
+Thermalright Assassin X 120 Refined SE 120mm Black / Silver|KG||||B09LHBFPJ6|0|148|0|0|d
+Thermalright Assassin X 90 SE 118mm Black / Silver|KG||||B0BNHQB85D|0|118|0|0|d
+Thermalright Assassin X Refined SE 148mm RGB White / Silver|WG||||B09S34899X|0|148|0|1|d
+Thermalright Assassin X Refined SE 148mm White / Silver|WG||||B0C4CXJ2R7|0|148|0|0|d
+Thermalright Assassin X Refined SE ARGB 148mm Black/Silver|KG||||B09LHLS4V4|0|148|0|1|d
+Thermalright Assassin X Refined SE PLUS 148mm Black / Silver|KG||||B0C76XLPCW|0|148|0|0|d
+Thermalright AXP90-X53 Black|K||||B0H214G4PL|0|53|0|0|l
+Thermalright AXP90-X53 White|W||||B0D458J557|0|53|0|0|l
+Thermalright Frozen Notte 240mm ARGB Black|K||||B0BLHGG9RF|240|0|0|1
+Thermalright Frozen Notte 240mm ARGB White|W||||B0BLHH34SW|240|0|0|1
+Thermalright Peerless Assassin 120 SE 155mm Black|K||||B0BCJ68F9M|0|155|0|0|d
+Thermalright Peerless Assassin 120 SE 155mm Black/Silver|KG||||B09LGY38L4|0|155|0|0|d
+Thermalright Peerless Assassin 120 SE ARGB Black|K||||B09P4M4C7K|0|155|0|1|d
+Thermalright Peerless Assassin 120 SE WHITE ARGB|W||||B09SCPVK13|0|155|0|1|d
+Thermalright Phantom Spirit 120 SE 154mm Black / Silver|KG||||B0BNDTJVPL|0|154|0|0|d
+Thermalright Phantom Spirit SE 154mm Black|K||||B0D93R3YY9|0|154|0|0|d
+be quiet! Dark Rock TF 2 135mm Black|K||||B09BCWPG1S|0|134|0|0|s
+be quiet! Pure Rock Slim 2 135mm Black / Silver|KG||||B08YRN1621|0|135|0|0|s
+be quiet! Silent Loop 2 120mm Black|K||||B091CGR23Y|120|0|0|1
+be quiet! Silent Loop 2 240mm Black|K||||B091CD3R4L|240|0|0|1
+be quiet! Silent Loop 2 360mm Black|K||||B091CFMZ15|360|0|0|1
+MSI MPG CORELIQUID K240 240mm Black|K||||B091ND9HDQ|240|0|0|1
+MSI MPG CORELIQUID K240 V2 240mm Black|K||||B09CQCD5DS|240|0|0|1
+MSI MPG CORELIQUID K360 360mm Black|K||||B08XKDWHSB|360|0|0|1
+MSI MPG CORELIQUID K360 V2 360mm Black|K||||B0BFSV727M|360|0|0|1
+Noctua NH-L9i-17xx 37mm Brown / Beige|MW||||B09HCLB7M3|0|37|0|0|l
+Noctua NH-L9i-17xx chromax.black 37mm Black|K||||B09HCHYMJM|0|37|0|1|l
+NZXT Kraken X63 RGB 280mm|||||B08MB7GN6D|280|0|0|1
+NZXT Kraken X73 RGB 360mm|||||B08MB7WQW9|360|0|0|1
+Thermalright AXP90-X36 Black|K||||B09CGZKHGR|0|36|0|0|l
+Thermalright AXP90-X36 Gray|G||||B097DTVFQQ|0|36|0|0|l
+Thermalright AXP90-X47 Black|K||||B097DTKLRC|0|47|0|0|l
+Thermalright AXP90-X47 Gray|G||||B09CGXPVC1|0|47|0|0|l
+Thermalright AXP90-X47 Orange / Brown|OM||||B09CGXBL8L|0|47|0|0|l
+Thermalright AXP90-X47 White|W||||B097DWR23Q|0|47|0|0|l
+Thermalright Peerless Assassin 157mm Gray|G||||B08S77DVDS|0|157|0|0|d
+AORUS 280|||||B07YZ2NCR5|280|0|0|0
+AORUS 360|||||B07YZ26VVQ|360|0|0|0
+ASUS ROG Ryujin 360 RGB|||||B07JVQXH8M|360|0|0|1
+ASUS ROG Strix LC 120 RGB Black|K||||B07S39QVPT|120|0|0|1
+ASUS ROG Strix LC 360 RGB Black|K||||B0866Z1LTL|360|0|0|1
+ASUS ROG Strix LC 360 RGB White Edition|W||||B082F17ZVY|360|0|0|1
+be quiet! Pure Loop 240 Liquid|||||B08K3R64L5|240|0|0|0
+be quiet! Pure Loop 360mm|||||B08K3P1KRY|360|0|0|0
+be quiet! Pure Rock 2 155mm Black|K||||B087VL2Z21|0|155|0|0|s
+be quiet! Pure Rock 2 Silver / Black|KG||||B087VM7HT2|0|155|0|0|s
+Gigabyte AORUS RGB 240|||||B07YZ2WXCS|240|0|0|1
+ID-COOLING SE-904-XT Black|K||||B0FX3CJH2P|0|123|0|0|s
+ID-COOLING ZOOMFLOW 240X ARGB CPU|||||B084GLGJN5|240|0|0|1
+Master Hyper 212 EVO V2 Black / Silver|KG||||B08KD6SPLW|0|154|0|0|s
+Master Hyper 212 LED Turbo ARGB 159mm Black|K||||B09133YD8R|0|159|0|1|s
+Thermalright AXP90-X53 FULL COPPER|M||||B0D3BQFQHM|0|53|0|0|l
+Thermalright AXP90-X53 Gray|G||||B08S6XM69Q|0|53|0|0|l
+be quiet! Dark Rock Slim 159mm Black|K||||B07R5TQQMR|0|159|0|0|s
+Master Hyper 212 LED Turbo White Edition|W||||B07YFVVQ7B|0|160|0|0|s
+Noctua NH-L9i chromax.Black, Premium Low-Profile for Intel LGA1200 & LGA115x|K||||B07H2MHYY5|0|37|0|1|l
+Noctua NH-U12A chromax.black|K||||B09NHSYRVK|0|158|0|1|s
+Thermaltake UX100 ARGB Lighting|K||||B07WW26KV7|0|66|0|1|l
+be quiet! Dark Rock Pro 4 163mm Black|K||||B07J589GHF|0|163|0|0|d
+Corsair Hydro Series H100i RGB PLATINUM Extreme Performance, Mounting kit for|S||||B07JWB5BSN|240|0|0|1
+Master Hyper 212 RGB Black Edition 159mm Black|K||||B09K7SHXJJ|0|159|0|1|s
+Master MasterLiquid LC240E RGB|||||B07CRGC899|240|0|0|1
+Master MasterLiquid ML120R RGB|||||B079K5WJT6|120|0|0|1
+Master Hyper 212 163mm LED Turbo Red|RK||||B06VWX2QLT|0|163|0|0|s
+Noctua NH-D15 SE-AM4 165mm|MG||||B01NC06ZYT|0|165|0|0|d
+be quiet! Pure Rock Slim 125mm|GK||||B01KVNCEIG|0|125|0|0|s
+NZXT Kraken X62 280mm - All-In-One RGB|||||B06XX8Q1CL|280|0|0|1
+be quiet! Dark Rock TF|K||||B00XJMQDUM|0|131|0|0|s
+be quiet! Pure Rock|||||B00OB40ULU|0|155|0|0|s
+Master Hyper 212 EVO 159mm Sleeve Bearing Black / Silver|KG||||B005O65JXI|0|159|0|0|s
+Aerocool Cylon 4 155mm Black|K||||B092JV7DKH|0|155|0|0|s
+Alpenföhn BLACK RIDGE Black|K||||B07JN8VDZ5|0|47|0|0|l
+Alpenföhn Dolomit Premium 154mm Black|K||||B09H78DVCB|0|154|0|0|s
+Alpenföhn Glacier 240mm High Speed White|W||||B092JL8YBM|240|0|0|0
+Alpenföhn Glacier White 360mm High Speed White|W||||B092JLBXZJ|360|0|0|0
+Alpenföhn Panorama 2 Black|K||||B0CNJB7Y5Q|0|47|0|0|l
+Alphacool Core Ocean T38 120mm Black|K||||B0BHZPWNR5|120|0|0|0
+Alphacool Core Ocean T38 240mm Black|K||||B0BHZP8QKC|240|0|0|0
+Alphacool Core Ocean T38 280mm Black|K||||B0BHZP8PL2|280|0|0|0
+Alphacool Eisbaer 240mm Black|K||||B01HQ6DB4W|240|0|0|0
+Alphacool Eisbaer 360 360mm Black|K||||B01HQ6DCHI|360|0|0|0
+Alphacool Eisbaer Aurora 240mm Black|K||||B084VHMDHZ|240|0|0|0
+Alphacool Eisbaer Aurora 280mm Black|K||||B0851PL35Y|280|0|0|0
+Alphacool Eisbaer Aurora 360 360mm Black|K||||B084TP36T8|360|0|0|0
+Alphacool Eisbaer Aurora 420mm Black|K||||B084TPCQ81|420|0|0|0
+Alphacool Eisbaer Extreme 280mm Black|K||||B07BZ3J554|280|0|0|0
+Alphacool Eisbaer LT360 360mm Black|K||||B072P68ZD9|360|0|0|0
+Alphacool Eisbaer Pro Aurora 240mm Black|K||||B097L5813Z|240|0|0|0
+Alphacool Eisbaer Pro Aurora 280mm Black|K||||B09JWTCNN8|280|0|0|0
+Alphacool Eisbaer Pro Aurora 360mm Black|K||||B097MXQV5M|360|0|0|0
+Alphacool Eisbaer Pro Aurora 420mm Black|K||||B09CD3JQ5Q|420|0|0|0
+AMD Wraith Prism|K||||B07GKRR5WR|0|93|0|0|s
+Antec A400i 155mm Black / Silver|KG||||B0B1H8FBQD|0|155|0|0|s
+Antec A40PRO|||||B01HLAB80C|0|136|0|0|s
+Antec FrigusAir 400 RGB 158mm Black / Silver|KG||||B0B1PJ87VM|0|158|0|1|s
+Antec Symphony 360mm ARGB Black|K||||B09J3WBZJW|360|0|0|1
+Antec Symphony 360mm ARGB White|W||||B0B35ZM9J7|360|0|0|1
+Antec Symphony ARGB 240mm Black|K||||B09J3VW2MX|240|0|0|1
+Antec VORTEX 240mm Black|K||||B0BDMV9QGG|240|0|0|0
+Antec VORTEX 360mm Black|K||||B0BDMXY7F7|360|0|0|0
+APNX AP1-V 165mm Black|K||||B0CHSCHSNR|0|165|0|0|s
+APNX AP1-V 165mm White|W||||B0CHS8SGCD|0|165|0|0|s
+ARCTIC Alpine 17 77mm Black / White|WK||||B09SHV7LZ3|0|77|0|0|l
+ARCTIC Alpine 17 CO 77mm Black|K||||B09SHW7N48|0|77|0|0|l
+ARCTIC Alpine 23 65mm White / Black|WK||||B08PZGM4TW|0|65|0|0|l
+ARCTIC Alpine 23 CO 65mm Black|K||||B08QNBBVH5|0|65|0|0|l
+ARCTIC Alpine 69mm Black / White|WK||||B07KWLQWC8|0|69|0|0|l
+ARCTIC Alpine AM4 CO 69mm Black|K||||B07L5G3M2Z|0|69|0|0|l
+ARCTIC Freezer 12 130mm|||||B06WRPFFJN|0|130|0|0|s
+ARCTIC Freezer 33 CO 150mm|||||B06W539WJM|0|150|0|0|s
+ARCTIC Freezer 34 CO 157mm Black / Silver|KG||||B07LGSDQC2|0|157|0|0|s
+ARCTIC Freezer 34 eSports DUO 157mm Black / Gray|KG||||B0846LPTLD|0|157|0|0|s
+ARCTIC Freezer 34 eSports DUO 157mm Red / Black|RK||||B07MC8CRVZ|0|157|0|0|s
+ARCTIC Freezer 34 eSports DUO 157mm White / Black|WK||||B07MJGNJB3|0|157|0|0|s
+ARCTIC Freezer 34 eSports DUO 157mm White / Gray|WG||||B0846LXCJ6|0|157|0|0|s
+ARCTIC Freezer 50 (w/Controller) 166mm Black|K||||B08J87T6W4|0|166|0|0|s
+ARCTIC Freezer 50 TR (w/ARGB Controller) 165mm Black|K||||B07ZJNT1VQ|0|165|0|1|s
+ARCTIC Freezer 50 TR 165mm Black|K||||B07YCLY9YN|0|165|0|0|s
+ARCTIC Freezer 7 X 132mm Black / White|KW||||B084P82HRY|0|132|0|0|s
+ARCTIC Freezer 7 X CO 132mm Black / Silver|KG||||B085RWK2Z6|0|132|0|0|s
+ARCTIC Freezer 8A 136mm Black / Silver|KG||||B0DKJ365SJ|0|136|0|0|s
+ARCTIC Freezer 8A CO 136mm Black / Silver|KG||||B0DKJ9Q5WG|0|136|0|0|s
+ARCTIC Freezer 8i 136mm Black / Silver|KG||||B0DS2CGTJ7|0|136|0|0|s
+ARCTIC Freezer 8i CO 136mm Black / Silver|KG||||B0DS2D44S1|0|136|0|0|s
+ARCTIC Freezer A13 X 137mm Black / White|KW||||B089NY81HT|0|137|0|0|s
+ARCTIC Freezer A35 158mm Black / White|KW||||B09PNHXXCS|0|158|0|0|s
+ARCTIC Freezer A35 A-RGB 158mm Black|K||||B09JM7W76Z|0|158|0|1|s
+ARCTIC Freezer A35 CO 158mm Black / Silver|KG||||B09MWFPWGS|0|158|0|0|s
+ARCTIC Freezer A35 RGB 158mm Black|K||||B09MWFHCBY|0|158|0|1|s
+ARCTIC Freezer i13 X 137mm Black / White|KW||||B089NY29SY|0|137|0|0|s
+ARCTIC Freezer i35 158mm Black / White|KW||||B09N3LC5CM|0|158|0|0|s
+ARCTIC Freezer i35 A-RGB 158mm Black|K||||B09JM64XTQ|0|158|0|1|s
+ARCTIC Freezer i35 CO 158mm Black / Silver|KG||||B09MWFVT81|0|158|0|0|s
+ARCTIC Freezer i35 RGB 158mm Black|K||||B09MWFBNFC|0|158|0|1|s
+ARCTIC Liquid Freezer II 120mm Black|K||||B07WRCY747|120|0|0|0
+ARCTIC Liquid Freezer II 240 Black|K||||B07WSDLRVP|240|0|0|0
+ARCTIC Liquid Freezer II 240mm RGB Black|K||||B08WRJ8LP2|240|0|0|1
+ARCTIC Liquid Freezer II 240mm RGB Black / Gray|KG||||B08WRJ5MQW|240|0|0|1
+ARCTIC Liquid Freezer II 280 280mm RGB Black|K||||B099RTZX79|280|0|0|1
+ARCTIC Liquid Freezer II 280 RGB 280mm Black|K||||B09BNJB2FP|280|0|0|1
+ARCTIC Liquid Freezer II 280mm A-RGB Black|K||||B099RSPC2H|280|0|0|1
+ARCTIC Liquid Freezer II 280mm Black|K||||B07WP6M7P7|280|0|0|0
+ARCTIC Liquid Freezer II 360 RGB 360mm RGB Black / Gray|KG||||B08WRWNNZ9|360|0|0|1
+ARCTIC Liquid Freezer II 360mm Black|K||||B07WNJCVNW|360|0|0|0
+ARCTIC Liquid Freezer II 420 420mm A-RGB Black|K||||B09CKW8LJ6|420|0|0|1
+ARCTIC Liquid Freezer II 420mm Black|K||||B08HLPFXWM|420|0|0|0
+ARCTIC Liquid Freezer II 420mm RGB Black|K||||B09CKMBZBN|420|0|0|1
+ASUS Prime LC 240mm ARGB Black|K||||B0DNPNQKK5|240|0|0|1
+ASUS ROG Ryujin 240 RGB AIO 240mm Black|K||||B07J59JW35|240|0|0|1
+ASUS ROG RYUJIN 360mm Black|K||||B07JHX169J|360|0|0|0
+ASUS ROG RYUJIN II 240mm ARGB Black|K||||B0B7CCZ5R3|240|0|0|1
+ASUS ROG RYUJIN II 240mm Black|K||||B09KSVR9CJ|240|0|0|0
+ASUS ROG RYUJIN II 360mm ARGB Black|K||||B0B7CGHTHQ|360|0|0|1
+ASUS ROG RYUO 120 RGB Black|K||||B07H2MHYY5|120|0|0|1
+ASUS ROG RYUO 240mm RGB Black|K||||B07H2LGDBT|240|0|0|1
+ASUS ROG RYUO III 240 ARGB WHITE EDITION White|W||||B0BTS3BZ8G|240|0|0|1
+ASUS ROG RYUO III 240mm ARGB Black|K||||B0BTRXVCRV|240|0|0|1
+ASUS ROG RYUO III 360mm ARGB Black|K||||B0BTRSFGX8|360|0|0|1
+ASUS ROG RYUO III 360mm ARGB White|W||||B0BTS2FFWK|360|0|0|1
+ASUS ROG STRIX LC 360 RGB White Edition 360mm RGB White|W||||B088PDQMPK|360|0|0|1
+ASUS ROG STRIX LC 360mm RGB GUNDAM White|W||||B096SHBH53|360|0|0|1
+ASUS ROG STRIX LC II 240mm ARGB Black|K||||B09KT2K56B|240|0|0|1
+ASUS ROG STRIX LC II 240mm Black|K||||B09KSWJPGJ|240|0|0|0
+ASUS ROG STRIX LC II 280mm ARGB Black|K||||B0966YTZDQ|280|0|0|1
+ASUS ROG STRIX LC II 360mm ARGB Black|K||||B09KSX6ZFQ|360|0|0|1
+ASUS ROG STRIX LC II 360mm Black|K||||B09KT32838|360|0|0|0
+ASUS ROG STRIX LC II ARGB|||||B0B179R3LS|360|0|0|1
+ASUS ROG STRIX LC II ARGB Liquid|||||B0B16YGZKM|240|0|0|1
+ASUS ROG STRIX LC III 360mm ARGB Black|K||||B0CXLHPZH8|360|0|0|1
+ASUS ROG STRIX LC III 360mm Black|K||||B0CXLMWSRZ|360|0|0|0
+ASUS ROG STRIX LC III ARGB 240mm Black|K||||B0CXLHP214|240|0|0|1
+ASUS ROG STRIX LC III ARGB 240mm White|W||||B0CXM3Y1MZ|240|0|0|1
+ASUS ROG STRIX LC III ARGB 360mm ARGB White|W||||B0CXLTXTTX|360|0|0|1
+ASUS TUF Gaming LC 120 120mm ARGB Black|K||||B09KSDNTBV|120|0|0|1
+ASUS TUF GAMING LC 240mm ARGB Black|K||||B09KT32RWD|240|0|0|1
+ASUS TUF Gaming LC II 360mm ARGB Black|K||||B0CN3XZTPK|360|0|0|1
+ASUS TUF Gaming LC II ARGB 240mm Black|K||||B0CN3XLPJS|240|0|0|1
+Azza CUBE 240mm Black|K||||B0CJ572M81|240|0|0|0
+be quiet! Pure Loop 120mm Black|K||||B08K3PLQJC|120|0|0|0
+be quiet! Pure Loop 2 120mm Black|K||||B0CK777SM8|120|0|0|0
+be quiet! Pure Loop 2 240mm Black|K||||B0CK75SKB2|240|0|0|0
+be quiet! Pure Loop 2 280mm Black|K||||B0CLBPTB3M|280|0|0|0
+be quiet! Pure Loop 2 FX 240mm Black|K||||B0B7NSKYTZ|240|0|0|0
+be quiet! Shadow Rock 3 163mm White / Black|WK||||B084XYKDF4|0|163|0|0|s
+be quiet! Shadow Rock LP 75mm Black|K||||B00VGDN6F6|0|75|0|0|l
+be quiet! Shadow Rock Slim 161mm Rifle Bearing|||||B00HPXZF2I|0|161|0|0|s
+be quiet! Shadow Rock Slim 2 161mm Black|K||||B09B7JXQS8|0|161|0|0|s
+be quiet! Shadow Rock TF 2 112mm Silver / Black|KG||||B0723BLJBZ|0|112|0|0|s
+BitFenix Cube 360mm ARGB Black|K||||B0CMD2NLRW|360|0|0|1
+BitFenix Cube 360mm ARGB White|W||||B0CMD223HP|360|0|0|1
+BitFenix Cube ARGB 240mm ARGB Black|K||||B0CMD94BGB|240|0|0|1
+BitFenix Cube ARGB 240mm White|W||||B0CMD2ZYHG|240|0|0|1
+Core Frozr XL|||||B07DQ96XDL|0|170|0|0|s
+Corsair A115 165mm Black|K||||B0CPHKT7YN|0|165|0|0|s
+Corsair A500 169mm Black / Silver|KG||||B0829SLJSF|0|169|0|0|s
+Corsair H100i GTX 240mm|||||B00SV7IEJI|240|0|0|0
+Corsair H100i PRO RGB 240mm Black|K||||B07BWNWQKJ|240|0|0|1
+Corsair H100i RGB PLATINUM SE 240mm White|W||||B07LGHJTVX|240|0|0|1
+Corsair H100i v2 240mm|||||B019EXSSBG|240|0|0|0
+Corsair H100x 240mm Black|K||||B07B68T46Q|240|0|0|0
+Corsair H110i 280mm|||||B019955W7C|280|0|0|0
+Corsair H115i 280mm|||||B019955RNQ|280|0|0|0
+Corsair H115i PRO 280mm|||||B077G3C6HH|280|0|0|0
+Corsair H115i RGB PLATINUM 280mm RGB Black / Silver|KG||||B07JWB5BSP|280|0|0|1
+Corsair H150 360mm Black|K||||B09B1YH2H6|360|0|0|0
+Corsair H55 120mm|||||B009VV56TY|120|0|0|0
+Corsair H60 (2018) 120mm Black|K||||B079NXZQBC|120|0|0|0
+Corsair H60 120mm|||||B00A0HZMGA|120|0|0|0
+Corsair H75 2018 120mm Black|K||||B00FZHWFEW|120|0|0|0
+Corsair iCUE H100i ELITE CAPELLIX 240mm|W||||B08Q7L3N4W|240|0|0|0
+Corsair iCUE H100i ELITE CAPELLIX 240mm Black|K||||B08G1NSG7F|240|0|0|0
+Corsair iCUE H100i ELITE LCD 240mm Black|K||||B09HDJ3Z47|240|0|1|0
+Corsair iCUE H100i ELITE LCD XT 240mm Black|K||||B0BQWVNZDC|240|0|1|0
+Corsair iCUE H100i RGB ELITE 240mm Black|K||||B09YC9FZ8M|240|0|0|1
+Corsair iCUE H100i RGB ELITE 240mm White|W||||B0C615BXCC|240|0|0|1
+Corsair iCUE H100i RGB PRO XT 240mm RGB Black|K||||B0829RTMKY|240|0|0|1
+Corsair iCUE H100x 240mm RGB ELITE Black|K||||B0BQ3R49JM|240|0|0|1
+Corsair iCUE H115i ELITE CAPELLIX 280mm Black|K||||B08G1Q1FHM|280|0|0|0
+Corsair iCUE H115i RGB ELITE 280mm Black|K||||B09YC262VM|280|0|0|1
+Corsair iCUE H115i RGB Pro XT 280mm RGB Black|K||||B0829RYPKM|280|0|0|1
+Corsair iCUE H150i ELITE CAPELLIX 360mm Black|K||||B08G1Q3GZR|360|0|0|0
+Corsair iCUE H150i ELITE LCD 360mm Black|K||||B09HDWQKV8|360|0|1|0
+Corsair iCUE H150i ELITE LCD XT 360mm LCD Black|K||||B0BQWSP2ZP|360|0|1|0
+Corsair iCUE H150i ELITE LCD XT 360mm White / Gray|WG||||B0BQWTMJ7F|360|0|1|0
+Corsair iCUE H150i RGB ELITE 360mm White|W||||B0C615L32Q|360|0|0|1
+Corsair iCUE H150i RGB PRO XT 360mm RGB PRO XT Black / White|KW||||B0829S536D|360|0|0|1
+Corsair iCUE H170i ELITE CAPELLIX 420mm Black|K||||B095W3666C|420|0|0|0
+Corsair iCUE H170i ELITE LCD 420mm Black|K||||B09HDPTRCQ|420|0|1|0
+Corsair iCUE H170i ELITE LCD XT 420mm Black|K||||B0BQWTVYLV|420|0|1|0
+Corsair iCUE H60x RGB ELITE 120mm Black|K||||B0C149K816|120|0|0|1
+Corsair iCUE LINK TITAN 420mm RX RGB Black|K||||B0F8R2BW2Q|420|0|0|1
+Corsair iCUE LINK TITAN360 RX RGB 360mm RGB Black|K||||B0D6BFBLTK|360|0|0|1
+Cougar FORZA 135 160mm Black / Silver|KG||||B0BYSHDT75|0|160|0|0|s
+Cougar Forza 50 Essential 155mm Black / Silver|KG||||B0BVTV8DZN|0|155|0|0|s
+Cougar FORZA 85 160mm Black|K||||B0B24MMKTF|0|160|0|0|s
+Cougar FORZA 85 ESSENTIAL 160mm Black|K||||B0BVT4527N|0|160|0|0|s
+Cougar Helor 240mm Black|K||||B07LF9W3HP|240|0|0|0
+Cougar Helor 360mm Black|K||||B07LFBF74M|360|0|0|0
+Cougar Poseidon Elite 240mm ARGB Black|K||||B0CMY1ZGLW|240|0|0|1
+Cougar Poseidon Elite ARGB 240mm White|W||||B0CX54J9PP|240|0|0|1
+Cougar Poseidon Elite ARGB 360mm Black|K||||B0CX4W76RL|360|0|0|1
+Cougar Poseidon Elite ARGB 360mm White|W||||B0CX54M1RP|360|0|0|1
+CRYORIG C7 Cu 47mm White / Orange|WO||||B07BKYJDGM|0|47|0|0|l
+CRYORIG H5 Ultimate 160mm|||||B0154AXB4C|0|160|0|0|s
+CRYORIG H7 145mm|||||B00S7YA5FQ|0|145|0|0|s
+CRYORIG M9a 125mm|||||B0177GTUE6|0|125|0|0|s
+DarkFlash L6 Heat Sink CPU|||||B07MYTTQYD|0|136|0|0|s
+DarkFlash Shadow Pro PWM Aluminum CPU LED Addressable RGB Motherboard Control|S||||B07PMHXLPP|0|94|0|1|s
+DeepCool AG200 133mm Black / Silver|KG||||B0BM9H8L9L|0|133|0|0|s
+DeepCool AG300 133mm Black / Silver|KG||||B0BFQHNDZJ|0|133|0|0|s
+DeepCool AG500 ARGB 155mm White|W||||B0BPB57B1W|0|155|0|1|s
+DeepCool AG500 BK ARGB 155mm Black|K||||B0BM9GHK22|0|155|0|1|s
+DeepCool AG620 157mm Black / Silver|KG||||B0B6FH979R|0|157|0|0|d
+DeepCool AG620 ARGB White|W||||B0BM9YQZWF|0|157|0|1|d
+DeepCool AK500 158mm Black / Silver|KG||||B0BF5SSKQ3|0|158|0|0|s
+DeepCool AK500 DIGITAL 160mm White|W||||B0CLQW3LT1|0|160|1|0|s
+DeepCool AK500 White 158mm White|W||||B0BP9N2B23|0|158|0|0|s
+DeepCool AS500 164mm Black / Silver|KG||||B08FJ7MK7R|0|164|0|0|s
+DeepCool AS500 PLUS 164mm White / Silver|WG||||B095HC1YPW|0|164|0|0|s
+DeepCool ASSASSIN III 165mm Black / Silver|KG||||B07W7X29NZ|0|165|0|0|d
+DeepCool ASSASSIN IV 164mm White|W||||B0C8D2CKXX|0|164|0|0|d
+DeepCool CASTLE 240EX 240mm A-RGB White/Black|WK||||B0943WD95Q|240|0|0|1
+DeepCool CASTLE 240EX 240mm White / Black|WK||||B07Z8RXX6R|240|0|0|0
+DeepCool Castle 240mm RGB V2 Black|K||||B07RRRXBGR|240|0|0|1
+DeepCool CASTLE 280EX 280mm Black|K||||B08CDZK62W|280|0|0|0
+DeepCool Castle 360 RGB V2 360mm Black|K||||B0943XDXNR|360|0|0|1
+DeepCool CASTLE 360EX 360mm RGB Black|K||||B07TYM5T17|360|0|0|1
+DeepCool CASTLE 360EX 360mm White / Black|WK||||B0CG2G56KB|360|0|0|0
+DeepCool GAMERSTORM CAPTAIN 240X 240mm Black|K||||B07W1YH2WG|240|0|0|0
+DeepCool GAMMAXX 200T 131mm|||||B019KOXF8K|0|131|0|0|d
+DeepCool GAMMAXX 240mm A-RGB White|W||||B096N4P6LJ|240|0|0|1
+DeepCool GAMMAXX 300 144mm|||||B007JEMX4Q|0|144|0|0|d
+DeepCool GAMMAXX AG400 ARGB 150mm Black|K||||B0B6FD12B5|0|150|0|1|d
+DeepCool GAMMAXX AG620 ARGB 157mm Black|K||||B0BM9DPZZP|0|157|0|1|d
+DeepCool GAMMAXX GT A-RGB 158mm Black / Silver|KG||||B0BS6QKJZL|0|158|0|1|d
+DeepCool GAMMAXX L120 120mm Black|K||||B07NGHXG4C|120|0|0|0
+DeepCool Gammaxx L360 V2 360mm Black / White|KW||||B07VBN32J9|360|0|0|0
+DeepCool LE500 240mm Black|K||||B0B3RX4ZC7|240|0|0|0
+DeepCool LE720 360mm White|W||||B0B1HC4BTW|360|0|0|0
+DeepCool LS320 120mm Black|K||||B09Y1LTTZJ|120|0|0|0
+DeepCool LS520 240mm White|W||||B0B1HJCQFZ|240|0|0|0
+DeepCool LS720 SE 360mm Black|K||||B0BLYPXGD9|360|0|0|0
+DeepCool LT520 240mm Black / Gray|KG||||B0C3MCXLHX|240|0|0|0
+DeepCool R-AN600-BKNNMN-G 67mm Black/Silver|KG||||B0C4P8ZPWT|0|67|0|0|l
+DeepCool UD511 RGB 71mm Black|K||||B09CV3S27N|0|71|0|1|l
+Dynatron A49 130mm Silver|G||||B0BZGBT59F|0|130|0|0|s
+Dynatron Q12 73mm|||||B0C1F1DCT1|0|73|0|0|l
+EK AIO 120mm D-RGB Black|K||||B083BZPFXX|120|0|0|1
+EK AIO 240mm D-RGB Black|K||||B0842Z9WYG|240|0|0|1
+EK AIO Elite 280mm D-RGB Black|K||||B00L52C85C|280|0|0|1
+EK AIO Elite 360mm D-RGB Black|K||||B08WLWSZSW|360|0|0|1
+EK EK-Nucleus 240mm Lux D-RGB White|W||||B0C6LXCD1S|240|0|0|1
+EK EK-Nucleus 360mm CR360 AIO Lux D-RGB Black|K||||B0BN8XYP6W|360|0|0|1
+EK EK-Nucleus 360mm Lux D-RGB White|W||||B0C6LV8SR1|360|0|0|1
+EK EK-Nucleus AIO CR240 Lux D-RGB 240mm Black|K||||B0BN8X61N4|240|0|0|1
+ENDORFY Fera 5 155mm Black|K||||B0CZDJNX29|0|155|0|0|s
+ENDORFY Fera 5 155mm Black / Silver|KG||||B0BLSTTZKT|0|155|0|0|s
+ENDORFY Fera 5 ARGB 155mm Black / Silver|KG||||B0BHDWH9W9|0|155|0|1|s
+ENDORFY Fera 5 Dual Fan 155mm Black / Silver|KG||||B0BHDT75TG|0|155|0|0|d
+ENDORFY Fortis 5 159mm Dual Fan Black / Silver|KG||||B0BHDTGRD8|0|159|0|0|d
+ENDORFY Fortis 5 ARGB 159mm Black / Silver|KG||||B0BM4PQQRM|0|159|0|1|s
+ENDORFY Navis F240 240mm ARGB Black|K||||B0BXGXDHWS|240|0|0|1
+ENDORFY Navis F240 240mm Black|K||||B0BHDSPMNT|240|0|0|0
+ENDORFY Navis F280 ARGB 280mm Black|K||||B0CHJYN92S|280|0|0|1
+ENDORFY Navis F360 360mm Black|K||||B0BHDSF7RM|360|0|0|0
+ENDORFY Navis F360 ARGB 360mm ARGB Black|K||||B0BXGZMB7G|360|0|0|1
+ENDORFY Spartan 5 ARGB 146mm Black / Silver|KG||||B0BXH15TQ7|0|146|0|1|s
+ENDORFY Spartan 5 MAX 146mm ARGB Black / Silver|KG||||B0BXH1TJ3X|0|146|0|1|s
+Enermax Aquafusion 240mm Black|K||||B07PB24DN2|240|0|0|0
+Enermax AQUAFUSION ADV 240mm Black|K||||B0BJ111V2Y|240|0|0|0
+Enermax AQUAFUSION ADV 360 360mm Black|K||||B0BHZVN692|360|0|0|0
+Enermax ETS-F40-FS 158mm Black|K||||B08WYNGGHM|0|158|0|0|s
+Enermax ETS-F40-FS 158mm White|W||||B08WYWMD1T|0|158|0|0|s
+Enermax ETS-N30R-HE 138mm|||||B01C1FD5V2|0|138|0|0|s
+Enermax ETS-N31-02 125mm Black / Silver|KG||||B06XGMYPLZ|0|125|0|0|s
+Enermax ETS-T50 AXE 160mm ARGB White|W||||B07XQKRH9J|0|160|0|1|s
+Enermax Liqmax III 120mm HF Black|K||||B07QK5Z2XZ|120|0|0|0
+Enermax Liqmax III 240mm ARGB Black|K||||B07ZKR6XV1|240|0|0|1
+Enermax LIQMAX III 240mm ARGB White / Black|WK||||B0934388RZ|240|0|0|1
+Enermax Liqmax III 360mm ARGB Black|K||||B07YFB6X2B|360|0|0|1
+Enermax LIQMAXFLO 240mm Black|K||||B0CLBM1478|240|0|0|0
+Enermax LIQMAXFLO 420mm Black|K||||B0CLBMHHJY|420|0|0|0
+Enermax LIQMAXFLO SR 120mm Black|K||||B0CJT1WHWL|120|0|0|0
+Enermax LIQMAXFLO SR 240mm Black|K||||B0CJT2L72Y|240|0|0|0
+Enermax LIQTECH TR4 II 360mm Black|K||||B07H81B5DF|360|0|0|0
+EVGA CLC 120mm CL11|||||B07CNXHYJ2|120|0|0|0
+EVGA CLC 280mm|||||B01MSDQTMU|280|0|0|0
+EVGA CLC 360mm Black|K||||B08VDN7F3L|360|0|0|0
+EVGA CLCx 240mm Black|K||||B074WH52BW|240|0|0|0
+EVGA CLCx 280mm Black|K||||B0BJ4Q5HVN|280|0|0|0
+EVGA CLCx 360 360mm Black|K||||B0BJ5XXWH3|360|0|0|0
+Fractal Design Celsius S24 240mm Black|K||||B0719DHG5Y|240|0|0|0
+Fractal Design Celsius S36 360mm|||||B0725KY3N7|360|0|0|0
+Fractal Design Celsius+ 240mm Dynamic X2 PWM Black|K||||B085WRK91L|240|0|0|0
+Fractal Design Celsius+ S24 240mm Prisma PWM ARGB Black|K||||B0856M7D13|240|0|0|1
+Fractal Design Celsius+ S28 Dynamic X2 PWM 280mm Black|K||||B085LGPZB7|280|0|0|0
+Fractal Design Celsius+ S28 Prisma 280mm ARGB Black|K||||B085WRBJHR|280|0|0|1
+Fractal Design Celsius+ S36 Dynamic X2 PWM 360mm Black|K||||B085WRMZKM|360|0|0|0
+Fractal Design Celsius+ S36 Prisma PWM ARGB 360mm Black|K||||B085WRFJ1W|360|0|0|1
+Fractal Design Lumen S24 RGB V2 240mm Black|K||||B0BH8GVST4|240|0|0|1
+Fractal Design Lumen S28 RGB V2 280mm Black|K||||B0BH85T3KL|280|0|0|1
+Fractal Design Lumen S28 V2 280mm Black|K||||B0BH8GQ5YR|280|0|0|0
+Fractal Design Lumen S36 RGB V2 360mm Black|K||||B0BH8D49RX|360|0|0|1
+Fractal Design Lumen S36 V2 360mm Black|K||||B0BH9W1B4F|360|0|0|0
+FSP MP7 153mm Black|K||||B0F1YQJZRT|0|153|0|0|s
+FSP Windale 4 158mm Black / Silver|KG||||B0713S6R8Y|0|158|0|0|s
+GAMDIAS AURA GL240 V2 240mm|||||B0CQJ6YRWH|240|0|0|1
+GAMDIAS AURA GL360 360mm Black|K||||B0BFQ4Z8TQ|360|0|0|1
+GAMDIAS BOREAS E1 154mm Black / Silver|KG||||B08WWKRWHN|0|154|0|0|s
+GAMDIAS BOREAS P1-720 158mm Black|K||||B0C376M8ZN|0|158|0|0|s
+GAMDIAS CHIONE E4 240mm Black|K||||B0DCZJY4LT|240|0|0|0
+GAMDIAS CHIONE E4 240mm White|W||||B0DCZJMP3R|240|0|0|0
+GAMDIAS CHIONE E4 360mm Black|K||||B0DCZK5TW1|360|0|0|0
+GAMDIAS CHIONE E4 360mm White|W||||B0DCZL2RLD|360|0|0|0
+GAMDIAS CHIONE M2 240mm Black|K||||B08C7FMCPY|240|0|0|0
+GAMDIAS CHIONE M3 240mm White|W||||B09Z3R6VXT|240|0|0|0
+GAMDIAS CHIONE M4-240 240mm Black|K||||B0CGLXFZL2|240|0|0|0
+GAMDIAS CHIONE M4-360 360mm Black|K||||B0CGLXLWFR|360|0|0|0
+GAMDIAS CHIONE P5 240mm Black|K||||B0DW2Y6KXR|240|0|0|0
+GAMDIAS CHIONE P5 240mm White|W||||B0DW2V2X6K|240|0|0|0
+GAMDIAS CHIONE P5 360mm Black|K||||B0DW2T19HJ|360|0|0|0
+GAMDIAS CHIONE P5 360mm White|W||||B0DW316TFC|360|0|0|0
+GameMax Iceberg 240mm Black|K||||B073VP96FD|240|0|0|0
+Gelid Solutions BlackFrore 121mm Black|K||||B09GPC3Z7T|0|121|0|0|s
+Gelid Solutions Liquid 120 120mm Black|K||||B0BV6ZLJLT|120|0|0|0
+Gelid Solutions Liquid 240 240mm Black|K||||B0BV6Z9MN2|240|0|0|0
+Gelid Solutions Liquid 360mm Black|K||||B0C3HG3288|360|0|0|0
+Gelid Solutions Tranquillo Rev. 5 154mm Black|K||||B0BBN4CMZM|0|154|0|0|s
+Geometric Future Eskimo Junior 24 240mm Black|K||||B0CMT29SMV|240|0|0|0
+Geometric Future Eskimo Junior 36 360mm White|W||||B0CMT1DY1M|360|0|0|0
+Gigabyte AORUS ATC800 163mm Black|K||||B07V72877X|0|163|0|0|s
+Gigabyte AORUS WATERFORCE 240mm Black|K||||B08YMLHP1Z|240|0|0|0
+Gigabyte AORUS WATERFORCE 360mm Black|K||||B09N74MYL7|360|0|0|0
+Gigabyte AORUS WATERFORCE II 360 360mm Black|K||||B0CPQ88F7X|360|0|0|0
+Gigabyte AORUS WATERFORCE II ICE 360mm White|W||||B0CPQBJ3JW|360|0|0|0
+Gigabyte AORUS WATERFORCE X 280mm Black|K||||B08YMY8ZZ3|280|0|0|0
+Gigabyte AORUS WATERFORCE X II 240 240mm Black|K||||B0CPQ8V6LM|240|0|0|0
+Gigabyte AORUS WATERFORCE X II 360mm Black|K||||B0CPQ9M15Y|360|0|0|0
+Gigabyte GAMING 360 360mm Black|K||||B0DZFFMRTS|360|0|0|0
+Hydro SeriesTM H80i v2 High Performance|||||B019954Y2Q|120|0|0|0
+iBuypower AW4 White 240mm|W||||B0D2KJPK4X|240|0|0|1
+Iceberg Thermal IceFLOE T95 Teal / Silver|BG||||B08KWPK76F|0|78|0|0|l
+Iceberg Thermal IceSLEET G3 156mm Black / Gray|KG||||B0992YD5VG|0|156|0|0|s
+Iceberg Thermal IceSLEET G4 Midnight Limited Edition 156mm Black|K||||B0992XS4MY|0|156|0|0|s
+Iceberg Thermal IceSLEET G4 OC 156mm Black / Teal|KN||||B0992Y94XR|0|156|0|0|s
+Iceberg Thermal IceSLEET G4 Silent 156mm Black / Gray|KG||||B0992WM3MX|0|156|0|0|s
+Iceberg Thermal IceSLEET G6 Stealth 160mm Black / Blue|KB||||B0B7SNP2JN|0|160|0|0|s
+Iceberg Thermal IceSLEET X5 159mm Teal / Silver|BG||||B08P3XLT9N|0|159|0|0|s
+Iceberg Thermal IceSLEET X6 159mm Teal / Silver|BG||||B08P3Y2HB8|0|159|0|0|s
+Iceberg Thermal IceSLEET X7 Dual 166mm Teal / Silver|BG||||B08P3X1Q35|0|166|0|0|d
+IceGiant ProSiphon Elite 164mm Black|K||||B08VHB8YPZ|0|164|0|0|s
+ID-COOLING AURAFLOW X 240mm Black|K||||B084GKZVBX|240|0|0|1
+ID-COOLING BLITZ X4 152mm Black / Silver|KG||||B0D3GB13B4|0|152|0|0|s
+ID-COOLING DASHFLOW 240 BASIC 240mm White|W||||B0C85QZD59|240|0|0|0
+ID-COOLING DK-07i RAINBOW 60mm Black|K||||B0BRXPZ1HB|0|60|0|0|l
+ID-COOLING DX240 MAX 240mm Black|K||||B0D97PJ2RF|240|0|0|0
+ID-COOLING FROSTFLOW X 240 LITE 240mm Black|K||||B0C892WRCB|240|0|0|0
+ID-COOLING FROSTFLOW X 240mm|||||B08PTXFDP6|240|0|0|0
+ID-COOLING FROZN A400 123mm Black|K||||B0CLY6LH3L|0|123|0|0|s
+ID-COOLING FROZN A620 ARGB Black|K||||B0CMZT91KD|0|154|0|1|d
+ID-COOLING IS-40X 45mm Black / White|KW||||B07MQV3G55|0|45|0|0|l
+ID-COOLING IS-47-XT Black|K||||B0BLSCMXMG|0|47|0|0|l
+ID-COOLING IS-50X V2 57mm Black / Gray|KG||||B0B38H5QJG|0|57|0|0|l
+ID-COOLING PINKFLOW 240mm White / Pink|WP||||B081JJ77XF|240|0|0|0
+ID-COOLING SE-207-XT SLIM 135mm|||||B0BFPR8G8F|0|135|0|0|d
+ID-COOLING SE-207-XT SLIM 135mm White|W||||B0BLSDH7M4|0|135|0|0|d
+ID-COOLING SE-224-XT 154mm White|W||||B0CLCR9WC9|0|154|0|0|s
+ID-COOLING SE-224-XTS 151mm Black|K||||B0BC13DSJZ|0|151|0|0|s
+ID-COOLING SE-224-XTS 151mm White|W||||B0BC11YVQC|0|151|0|0|s
+ID-COOLING SE-225-XT 154mm Black|K||||B08LPDDM4B|0|154|0|0|s
+ID-COOLING SE-226-XT 154mm Black|K||||B09FDXJV3M|0|154|0|0|d
+ID-COOLING SE-914-XT 126mm Black / Gray|KG||||B094N6CBTF|0|126|0|0|s
+ID-COOLING SL360 360mm Black|K||||B0CL9N46YG|360|0|0|0
+ID-COOLING ZOOMFLOW 360 XT 360mm Black|K||||B0BYJ169YZ|360|0|0|0
+In Win BR36 360mm Black / White|KW||||B096CBMD57|360|0|0|0
+In Win Nebula NR36 360mm Black / White|KW||||B09W353JFH|360|0|0|0
+In Win SR24 240mm Black|K||||B088B1ZT2L|240|0|0|0
+In Win SR36 PRO 360mm Black|K||||B08N35C482|360|0|0|0
+Inter-Tech ALSEYE W90 White / Black|WK||||B0C7C7M1V5|0|82|0|0|s
+Jonsbo CR-1000 158mm Black|K||||B0CG1XDRGQ|0|158|0|0|s
+Jonsbo CR-1000 EVO ARGB 154mm Black|K||||B0CD7K9H8G|0|154|0|1|s
+Jonsbo CR-1400 126mm Black|K||||B0953JH8WR|0|126|0|0|s
+Jonsbo CR-1400 EVO 130mm Black|K||||B0CD7ZTR88|0|130|0|0|s
+Jonsbo CR-1400 EVO 130mm White|W||||B0CDWTKVFP|0|130|0|0|s
+Jonsbo HX6200D 63mm White|W||||B09TYWF5V7|0|63|0|0|l
+Jonsbo HX7280 Black|K||||B09TYW63QY|0|160|0|0|s
+KOLINK Umbra EX180 Black Edition 157mm Black|K||||B0BKT7NNPT|0|157|0|0|s
+KOLINK Umbra Void 120mm Black|K||||B0CG1VVGH3|120|0|0|0
+KOLINK Umbra Void 360mm Black|K||||B0CGQ57Y5Z|360|0|0|0
+Lian Li ALC 360mm|||||B0CRHFW5BW|360|0|0|0
+Lian Li GALAHAD 360mm RGB Black / Silver|KG||||B08CZ6NM4W|360|0|0|1
+Lian Li Galahad AIO240 240mm (2022) White / Silver|WG||||B09N3F57V5|240|0|0|0
+Lian Li Galahad AIO360 (2022) 360mm Black / Silver|KG||||B09N3G22HG|360|0|0|0
+Lian Li Galahad II LCD 280mm Black|K||||B0CLB73V16|280|0|1|0
+Lian Li Galahad II LCD 280mm White|W||||B0CLB7PQ76|280|0|1|0
+Lian Li Galahad II LCD 360mm White|W||||B0CLB7HFWR|360|0|1|0
+Lian Li Galahad II LCD SL-INF 360mm Black|K||||B0CLB6FPX1|360|0|1|0
+Lian Li Galahad II LCD SL-INF 360mm White|W||||B0CLB79N6Y|360|0|1|0
+Lian Li Galahad II Lite 240mm RGB Black|K||||B0DYJHTJ1Z|240|0|0|1
+Lian Li Galahad II Lite Performance 360mm Black|K||||B0DYJ8HNW8|360|0|0|0
+Lian Li Galahad II Lite Performance Liquid 240mm Black|K||||B0DP9S4CNX|240|0|0|0
+Lian Li Galahad II Lite RGB 360mm Black|K||||B0DP9THWJX|360|0|0|1
+Lian Li HydroShift 360mm LCD RGB Black|K||||B0D83NB2WV|360|0|1|1
+Lian Li HydroShift 360mm LCD RGB White|W||||B0D83N585D|360|0|1|1
+Lian Li Hydroshift LCD 360mm White|W||||B0D83M25X5|360|0|1|0
+Lian Li Hydroshift LCD 360S 360mm Black|K||||B0D83QQWDD|360|0|1|0
+Lian Li HydroShift LCD 360TL RGB 360mm Black|K||||B0D83N7D3P|360|0|1|1
+Lian Li HydroShift LCD 360TL RGB 360mm White|W||||B0D83N4B4V|360|0|1|1
+Master A71C 60mm Black|K||||B07Z9CLB8F|0|60|0|0|l
+Master Elite 360mm Black|K||||B07DV29GYN|360|0|0|0
+Master Elite 360mm White|W||||B0946GJ4GX|360|0|0|0
+Master Elite White 240mm White|W||||B09464Z8G9|240|0|0|0
+Master Hyper 212X 158mm|||||B01IBSR18G|0|158|0|0|s
+Master Hyper 212X EU Version 158mm|||||B01ARGVNV6|0|158|0|0|s
+Master Hyper 620S 155mm Black / Silver|KG||||B0C6YQ8DPQ|0|155|0|0|d
+Master Hyper 622 Halo 157mm Black|K||||B0BX6LRD12|0|157|0|0|s
+Master Hyper 622 Halo 157mm White|W||||B0BX6JJHLJ|0|157|0|0|s
+Master Hyper H410R RGB 136mm|||||B0821GBNHM|0|136|0|1|s
+Master Hyper H411R 136mm Black / Silver|KG||||B07842F3HD|0|136|0|0|s
+Master Hyper H412R 136mm Black|K||||B076MQBZ2L|0|136|0|0|s
+Master Hyper T20 Black / Silver|KG||||B07X8TXG7T|0|117|0|0|s
+Master I70C 70mm Black / Silver|KG||||B0BB88471Y|0|70|0|0|l
+Master MasterAir G100M RGB Black / Multicolor|K||||B079K11GNB|0|75|0|1|l
+Master MasterAIR G200P 39mm Black / Silver|KG||||B082WZDY8B|0|39|0|0|l
+Master MasterAir MA410M 166mm Black|K||||B07CPYM6NR|0|166|0|0|s
+Master MasterAir MA410P 158mm|||||B076KKWS6J|0|158|0|0|s
+Master MasterAir MA610P ARGB 170mm|||||B08WHT3XH9|0|170|0|1|s
+Master MasterAir MA612 Stealth 158mm|K||||B08TWPCT6P|0|158|0|0|s
+Master MasterAir MA612 Stealth ARGB 158mm|K||||B08TWMYQJB|0|158|0|1|s
+Master MasterAir MA620M 165mm Black|K||||B07YLKPWL5|0|165|0|0|d
+Master MasterAir MA624 Stealth 160mm Black|K||||B08XLMD79G|0|160|0|0|s
+Master MasterAir MA824 Stealth 166mm Black|K||||B0C7LG725W|0|166|0|0|s
+Master MasterLiquid 120L Core 120mm Black|K||||B0CDF9343N|120|0|0|0
+Master MasterLiquid 120mm|||||B06WRRDS73|120|0|0|0
+Master MasterLiquid 240 240mm|||||B01N1KKKO5|240|0|0|0
+Master MasterLiquid 240L Core 240mm ARGB White|W||||B0C285H79V|240|0|0|1
+Master MasterLiquid 240L Core 240mm Black|K||||B0C8TQJH75|240|0|0|0
+Master MasterLiquid 360 Core II 360mm White|W||||B0DQ2N7YPK|360|0|0|0
+Master MasterLiquid Core 240mm ARGB Black|K||||B0C4BZQG8P|240|0|0|1
+Master MasterLiquid Core 360mm ARGB Black|K||||B0C4C421RZ|360|0|0|1
+Master MasterLiquid Core 360mm ARGB White|W||||B0C4BQYN6Z|360|0|0|1
+Master MasterLiquid Core II 240mm White|W||||B0DQ2KYVT4|240|0|0|0
+Master MasterLiquid Lite 240mm Black|K||||B0763PS24T|240|0|0|0
+Master MASTERLIQUID ML120L RGB V2 120mm RGB Black|K||||B086C1PK2Y|120|0|0|1
+Master MasterLiquid ML240 Illusion 240mm Black|K||||B09463GC4H|240|0|0|0
+Master MasterLiquid ML240 Illusion 240mm White|W||||B0924NWHW4|240|0|0|0
+Master MasterLiquid ML240 Mirror 240mm Black|K||||B08G8VN6NV|240|0|0|0
+Master MasterLiquid ML240L 240mm RGB|||||B075YPG52N|240|0|0|1
+Master MASTERLIQUID ML240L 240mm RGB V2 Black|K||||B086BYYFG5|240|0|0|1
+Master MasterLiquid ML240L V2 240mm RGB White / Black|WK||||B08X51PYY5|240|0|0|1
+Master MasterLiquid ML240R RGB 240mm|||||B079K244KZ|240|0|0|1
+Master MasterLiquid ML280 Mirror 280mm Black|K||||B08BV2RHZW|280|0|0|0
+Master MasterLiquid ML360 Illusion 360mm Black / Silver|KG||||B08YKC7BFN|360|0|0|0
+Master MasterLiquid ML360 Mirror 360mm Black|K||||B08BV4XVV8|360|0|0|0
+Master MasterLiquid ML360L ARGB V2 360mm White|W||||B08LM9B3QR|360|0|0|1
+Master MasterLiquid ML360R 360mm RGB Black|K||||B07DV29GYN|360|0|0|1
+Master MasterLiquid PL240 FLUX 240mm Black|K||||B09PWHJ19J|240|0|0|0
+Master MASTERLIQUID PL240 FLUX 240mm White|W||||B0BD8PT98J|240|0|0|0
+Master MasterLiquid PL360 FLUX 360mm Black|K||||B09PWVN9TP|360|0|0|0
+Montech METAL DT24 PREMIUM 158mm Black/Silver|KG||||B0BNKRCJP6|0|158|0|0|s
+MSI Core Frozr XL 170mm Black / Red|KR||||B074DCSV9S|0|170|0|0|s
+MSI MAG CORELIQUID 240R V2 240mm Black|K||||B09QFYX1KX|240|0|0|0
+MSI MAG CORELIQUID 240R V2 240mm White|W||||B09QFYX1KX|240|0|0|0
+MSI MAG CORELIQUID 360mm Black|K||||B0C4WVDCSG|360|0|0|0
+MSI MAG CORELIQUID 360R V2 360mm Black|K||||B09CQFD4JG|360|0|0|0
+MSI MAG CORELIQUID 360R V2 360mm White|W||||B0B45MDFXH|360|0|0|0
+MSI MAG CORELIQUID C240 240mm Black|K||||B09931G795|240|0|0|0
+MSI MAG CORELIQUID C240 240mm EVA e-PROJECT Black|K||||B09Y7B8DQS|240|0|0|0
+MSI MAG CORELIQUID C280 280mm Black|K||||B0991KX57D|280|0|0|0
+MSI MAG CORELIQUID C360 360mm Black|K||||B0992176M7|360|0|0|0
+MSI MAG CORELIQUID E360 360mm Black|K||||B0CJ62LQ8J|360|0|0|0
+MSI MAG CORELIQUID E360 WHITE 360mm White|W||||B0DC7SJVBM|360|0|0|0
+MSI MAG CORELIQUID I240 240mm Black|K||||B0BSLKXRPC|240|0|0|0
+MSI MAG CORELIQUID I240 240mm White|W||||B0BSN9JW7Z|240|0|0|0
+MSI MAG CORELIQUID I360 360mm Black|K||||B0DC7JJN2V|360|0|0|0
+MSI MAG CORELIQUID I360 360mm White|W||||B0DC7Q3W9R|360|0|0|0
+MSI MAG CORELIQUID M240 240mm Black|K||||B0C4WJ8C9X|240|0|0|0
+MSI MAG CORELIQUID P240 240mm Black|K||||B09931VWWM|240|0|0|0
+MSI MAG CORELIQUID P360 360mm Black|K||||B09Q7GTTGG|360|0|0|0
+MSI MAG CORELIQUID R 280mm Black|K||||B096FMJ26Z|280|0|0|0
+MSI MEG CORELIQUID S280 280mm Black|K||||B09CQCX4VM|280|0|0|0
+MSI MEG CORELIQUID S360 360mm Black|K||||B09CQCK1N2|360|0|0|0
+Noctua NH-D14 160mm|||||B002VKVZ1A|0|160|0|0|d
+Noctua NH-D9L chromax.black 110mm Black|K||||B0CKVYP3PJ|0|110|0|1|d
+Noctua NH-L12 Ghost S1 66mm Silver / Beige|GW||||B08B41TV7S|0|66|0|0|l
+Noctua NH-L9a-AM4 37mm Brown|M||||B01N27QWFA|0|37|0|0|l
+Noctua NH-L9a-AM4 Black|K||||B083LQVX5W|0|37|0|0|l
+Noctua NH-L9i 37mm Brown|M||||B009VCAJ7W|0|37|0|0|l
+Noctua NH-L9x65 chromax.black 65mm Black|K||||B0CKVZ2NZ1|0|65|0|1|l
+Noctua NH-L9x65 SE-AM4 65mm|||||B01N27QWFA|0|65|0|0|l
+Noctua NH-U12DXi4 158mm|||||B00DWFQ42I|0|158|0|0|s
+Noctua NH-U12S SE-AM4 158mm|||||B01N9X2YYN|0|158|0|0|s
+Noctua NH-U9B SE2 125mm|||||B0065SFEE8|0|125|0|0|s
+Noctua NH-U9DXi4 125mm|||||B00E1JGFA0|0|125|0|0|s
+Noua Jotun 133mm Black / Silver|KG||||B09LZ94YYT|0|133|0|0|s
+NZXT Kraken 120 120mm Black|K||||B09GKQ4KYP|120|0|0|0
+NZXT Kraken M22 120mm Black|K||||B079JF6NDC|120|0|0|0
+NZXT Kraken X63 280mm Black|K||||B082DYR132|280|0|0|0
+NZXT Kraken X73 360mm Black|K||||B082DYKB1F|360|0|0|0
+NZXT Kraken X73 RGB 360mm White / Black|WK||||B0983347T1|360|0|0|1
+NZXT Kraken Z53 240mm Black|K||||B08MB4YPK3|240|0|0|0
+NZXT Kraken Z53 RGB 240mm White / Black|WK||||B09GKTJKC7|240|0|0|1
+NZXT Kraken Z63 280mm Black|K||||B082DYSQVF|280|0|0|0
+NZXT Kraken Z63 RGB 280mm RGB Black|K||||B09GKR95F9|280|0|0|1
+NZXT Kraken Z73 360mm Black|K||||B082DYPF57|360|0|0|0
+NZXT Kraken Z73 RGB 360mm White / Black|WK||||B09GKPTYG6|360|0|0|1
+Ocypus Delta A40 ARGB 157mm Black|K||||B08G4BLG4Y|0|157|0|1|s
+Ocypus Delta A62 ARGB 156mm Black|K||||B08G3Z98MT|0|156|0|1|s
+Ocypus Iota 240mm Black|K||||B0DKX2L923|240|0|0|0
+Ocypus Iota 360mm White|W||||B0DKXLZVV8|360|0|0|0
+Ocypus Iota A40 157mm Black|K||||B0DF7DH932|0|157|0|0|s
+Ocypus Iota A62 158mm Black|K||||B08G4PMFST|0|158|0|0|s
+Ocypus Iota A62 158mm White|W||||B08G49FSDG|0|158|0|0|s
+Ocypus Iota L24 240mm White|W||||B0DKX21NHY|240|0|0|0
+PC DS360 360mm Black|K||||B0D5H3Y9GB|360|0|0|0
+PC DS360 360mm White|W||||B0DCM794KF|360|0|0|0
+PC RZ400 V2 155mm Black|K||||B0CY2N17F6|0|155|0|0|s
+PC RZ400 V2 155mm White|W||||B0CY2NK9P4|0|155|0|0|s
+PC RZ620 158mm Black / Silver|KG||||B0CLLG75HP|0|158|0|0|d
+PC RZ620 158mm White|W||||B0CR9TCLJK|0|158|0|0|d
+Phanteks Glacier One 240mm MPH White / Black|WK||||B092G4XR1K|240|0|0|0
+Phanteks Glacier One 240mm T30 Gray|G||||B09B2KBSH3|240|0|0|0
+Phanteks Glacier One 280MPH 280mm Black|K||||B092GK51Z6|280|0|0|0
+Phanteks Glacier One 360 T30 Gen2 360mm Black / Gray|KG||||B0BXH3L1VW|360|0|0|0
+Phanteks Glacier One 360M25 G2 360mm Black|K||||B0819NDVX4|360|0|0|0
+Phanteks Glacier One 360M25 G2 360mm White|W||||B0819N5VQ4|360|0|0|0
+Phanteks Glacier One 360MPH 360mm White|W||||B095XQC8VS|360|0|0|0
+Phanteks GLACIER ONE 420D30 420mm Black|K||||B0CL1CWJL8|420|0|0|0
+Phanteks GLACIER ONE 420D30 420mm White|W||||B0CL12225D|420|0|0|0
+Phanteks GLACIER ONE D30 360mm White|W||||B0CCY1DLMX|360|0|0|0
+Phanteks Glacier One D30 X2 360mm Black|K||||B0F4QGP9RX|360|0|0|0
+Phanteks Glacier One D30 X2 360mm White|W||||B0F4QGPFBJ|360|0|0|0
+RAIJINTEK DELOS RBW 136mm Black|K||||B07NQ1M1N6|0|136|0|0|s
+RAIJINTEK JUNO-X 58mm Black|K||||B074RY5MK3|0|58|0|0|l
+RAIJINTEK JUNO-X 58mm Blue / Black|BK||||B0734ZK3Q2|0|58|0|0|l
+RAIJINTEK LETO PRO RGB RGB 155mm Black / Silver|KG||||B077Z9BSYY|0|155|0|1|s
+RAIJINTEK THEMIS 158mm Black|KG||||B00GOW4EH8|0|158|0|0|s
+Rosewill ROCC-16002 141mm Blue / Black|BK||||B01N2W66ZB|0|141|0|0|s
+SAMA SM360 360mm LCD Black|K||||B0C72D7Y3H|360|0|1|0
+SAMA SM360 360mm LCD White|W||||B0CB5X51HB|360|0|1|0
+Scythe Big Shuriken 3 Rev.B 67mm Black / Silver|KG||||B09SH4R8VV|0|67|0|0|l
+Scythe Big Shuriken 4 67mm Black / Silver|KG||||B0FJS27CNM|0|67|0|0|l
+Scythe Fuma 2 Rev.B 154mm Black / Silver|KG||||B07QMK5R45|0|154|0|0|d
+Scythe Fuma 3 154mm Black/Silver|KG||||B0C9PXRK1C|0|154|0|0|d
+Scythe Kotetsu Mark 3 154mm Black / Silver|KG||||B0BWSDYC2T|0|154|0|0|s
+Scythe Kotetsu Mark II 154mm|||||B072PWL5YF|0|154|0|0|s
+Scythe Mugen 6 154mm Black|K||||B0CV272LQ4|0|154|0|0|s
+Scythe Mugen 6 Dual Fan 154mm Black|K||||B0CV3NFPKW|0|154|0|0|d
+Scythe Ninja 5 155mm Black|K||||B079X3DBH8|0|155|0|0|s
+Scythe Shuriken 2 58mm Black / Silver|KG||||B0069CQ7BE|0|58|0|0|l
+Scythe SHURIKEN 3 39mm Black|K||||B0DK1BJ7L9|0|39|0|0|l
+SilverStone AR08 134mm Blue / Silver|BG||||B01BVC8J1W|0|134|0|0|s
+SilverStone AR12 RGB 154mm Silver / Black|KG||||B085VLHKNJ|0|154|0|1|s
+SilverStone AR12-TUF 154mm Black / Orange|KO||||B0B6CTDNQF|0|154|0|0|s
+SilverStone Hydrogon D120 ARGB 153mm Black / Silver|KG||||B08WWRS9GD|0|153|0|1|s
+SilverStone Hydrogon D120 ARGB V2 153mm Black / Silver|KG||||B0BCV5Z32K|0|153|0|1|s
+SilverStone Hydrogon H90 ARGB 48mm Black / Silver|KG||||B0B2GJXZ4S|0|48|0|1|l
+SilverStone IceGem 280mm Black|K||||B08LR2CX48|280|0|0|0
+SilverStone IceMyst 240 240mm Silver / Black|KG||||B0CMYVHSS3|240|0|0|0
+SilverStone IceMyst 280mm Silver / Black|KG||||B0CMZFZ7S3|280|0|0|0
+SilverStone IceMyst 360 360mm Silver / Black|KG||||B0CMYYJVWJ|360|0|0|0
+SilverStone IceMyst 420mm Silver / Black|KG||||B0CMZBKSV1|420|0|0|0
+SilverStone Krypton KR01 54mm Black / Silver|KG||||B07G4TRNLS|0|54|0|0|l
+SilverStone Krypton KR02 125mm Black / Silver|KG||||B07S6CYK7Y|0|125|0|0|s
+SilverStone NovaPeak 240mm ARGB Black|K||||B0DC2Q76PJ|240|0|0|1
+SilverStone NovaPeak 240mm Black|K||||B0DPH5DXHD|240|0|0|0
+SilverStone NovaPeak 360 360mm Black|K||||B0DQ9ZVDTX|360|0|0|0
+SilverStone NovaPeak 360mm ARGB Black|K||||B0DC2RY97M|360|0|0|1
+SilverStone NT06-PRO-V2 82mm Silver / Black|KG||||B0722KC7BD|0|82|0|0|s
+SilverStone PF360-ARGB 360mm Black|K||||B07XPKTHFG|360|0|0|1
+SilverStone VIDA 120mm SLIM Black|K||||B0BFCDCB6B|120|0|0|0
+SilverStone VIDA 240mm SLIM Black|K||||B0BFCHZ1VP|240|0|0|0
+TCOMAS LE200 360 BLACK|K||||B0DRTZLKQR|360|0|0|0
+TCOMAS LE200 360 WHITE|W||||B0DRV311LY|360|0|0|0
+TeamGroup SIREN GD360E 360mm White|W||||B09Z28L36X|360|0|0|0
+Thermalright Aqua Elite 240mm ARGB White|W||||B0CMYX97W9|240|0|0|1
+Thermalright AQUA ELITE ARGB V4 240mm Black|K||||B0DHZ5LSNP|240|0|0|1
+Thermalright AQUA ELITE ARGB V4 240mm White|W||||B0DHZ5HGYP|240|0|0|1
+Thermalright AQUA ELITE ARGB V4 360mm Black|K||||B0DHX795DV|360|0|0|1
+Thermalright AQUA ELITE ARGB V4 360mm White|W||||B0DHZ4Q72T|360|0|0|1
+Thermalright Assassin King 120 Mini 135mm ARGB V3 White/Silver|WG||||B0CP8QLN8Q|0|135|0|1|d
+Thermalright Assassin King 120 MINI V2 135mm Black / Silver|KG||||B0CJF42G83|0|135|0|0|d
+Thermalright Assassin King 90 125mm Black / Silver|KG||||B0BVBCN1H3|0|125|0|0|d
+Thermalright Assassin King SE 148mm Silver / Gray|G||||B09YY5LQV9|0|148|0|0|d
+Thermalright Assassin King SE ARGB 148mm Silver / Gray|GW||||B0B1H1B9TV|0|148|0|1|d
+Thermalright Assassin King SE ARGB 148mm White|W||||B0C6V3SC1Y|0|148|0|1|d
+Thermalright AXP120-X67 67mm Black|K||||B0B1DHVJG8|0|67|0|0|l
+Thermalright AXP120-X67 67mm Gray|G||||B09T32WQCB|0|67|0|0|l
+Thermalright AXP120-X67 67mm White|W||||B0G4GWDDZL|0|67|0|0|l
+Thermalright Burst Assassin 120 EVO DARK 156mm Black|K||||B0D4HJN7Y2|0|156|0|0|d
+Thermalright Burst Assassin 120 SE 148mm Black / Silver|KG||||B0D93TNVHC|0|148|0|0|d
+Thermalright Burst Assassin 120 SE ARGB 148mm Black / Silver|KG||||B0D93X1TKG|0|148|0|1|d
+Thermalright Burst Assassin 120 Vision 156mm Black|K||||B0DN1LGVCD|0|156|0|0|d
+Thermalright Burst Assassin ARGB 154mm Black / Silver|KG||||B09SDGBJ55|0|154|0|1|d
+Thermalright Core Vision ARGB 360mm ARGB Black|K||||B0DK3K2NXZ|360|0|0|1
+Thermalright Core Vision ARGB 360mm Black|K||||B0DK3JS5QT|360|0|0|1
+Thermalright Core Vision ARGB 360mm White|W||||B0DK3KPLZC|360|0|0|1
+Thermalright Frost Commander 140 140mm Gray|G||||B0C6D3QBPW|0|158|0|0|d
+Thermalright Frost Spirit 140 158mm Gray|G||||B0C68GQNSH|0|158|0|0|d
+Thermalright Frost Spirit 140 V3 158mm Black|K||||B0C6CSVFCM|0|158|0|0|d
+Thermalright Frost Tower 120 154mm|W||||B0BR84PRP8|0|154|0|0|s
+Thermalright Frozen Magic Scenic V2 280mm White|W||||B0BBLY7KQH|280|0|0|0
+Thermalright Frozen Prism 240mm Black|K||||B0BWD59L4K|240|0|0|0
+Thermalright Frozen Prism 360mm Black|K||||B0C4SS8STM|360|0|0|0
+Thermalright Frozen Prism 360mm RGB White|W||||B0BWD9JS9Y|360|0|0|1
+Thermalright Frozen Prism ARGB 240mm Black|K||||B0BWD69S96|240|0|0|1
+Thermalright Frozen Prism ARGB 360mm Black|K||||B0BWJS56BF|360|0|0|1
+Thermalright Frozen Prism ARGB Liquid|||||B0C4DBPVH5|240|0|0|1
+Thermalright Macho Direct 159mm|||||B019CRDELS|0|159|0|0|d
+Thermalright Mjolnir Vision 360mm ARGB Black|K||||B0DK4L3ZLF|360|0|0|1
+Thermalright Mjolnir Vision 360mm ARGB White|W||||B0DK4KFFMX|360|0|0|1
+Thermalright RK120 SE 155mm Black / Silver|KG||||B0DCNV5NHP|0|155|0|0|s
+Thermalright Royal Knight 120 156mm Black|K||||B0DJZ9KWFZ|0|156|0|0|s
+Thermalright Royal Pretor 130 158mm Black|K||||B0FNJWQ5C2|0|158|0|0|s
+Thermalright Royal Pretor 130 158mm Black / Silver|KG||||B0DJXK3D3N|0|158|0|0|s
+Thermalright SI-100 100mm Black|K||||B0BT9PQHRF|0|100|0|0|s
+Thermalright SI-100 100mm Gray / Silver|GW||||B0D48W7D4W|0|100|0|0|s
+Thermalright SI-100 White ARGB White|W||||B0BVBQD96H|0|100|0|1|s
+Thermalright Silver Arrow 130mm Silver|G||||B07TFX446Y|0|130|0|0|s
+Thermalright Silver Soul 110 110mm White|W||||B0CC4TYHKG|0|110|0|0|s
+Thermalright Silver Soul 135mm Black|K||||B09M3HTQ8B|0|135|0|0|s
+Thermalright Silver Soul 135mm Silver|G||||B0C5QDLLH8|0|135|0|0|s
+Thermalright TRUE Spirit 140 Direct 161mm|||||B01MQCK1PJ|0|161|0|0|s
+Thermalright Ultra120EX REV.4 157mm Black|K||||B09KZV9K2G|0|157|0|0|s
+Thermaltake 3.0 120mm ARGB Sync Black|K||||B086VR1KR6|120|0|0|1
+Thermaltake 3.0 360mm ARGB Sync Edition Black|K||||B07MLXKN25|360|0|0|1
+Thermaltake 3.0 Riing RGB 280mm RGB Black / Red|KR||||B071D4K96C|280|0|0|1
+Thermaltake ASTRIA 200 ARGB 160mm White|W||||B0DYKRQT8L|0|160|0|1|s
+Thermaltake ASTRIA 200 ARGB Black|K||||B0D4X3TCNC|0|160|0|1|s
+Thermaltake ASTRIA 400 ARGB Black|K||||B0D4X3BKFG|0|160|0|1|s
+Thermaltake ASTRIA 600 ARGB 160mm Black|K||||B0D4WVY49P|0|160|0|1|s
+Thermaltake ASTRIA 600 ARGB 160mm White|W||||B0DWVB32W8|0|160|0|1|s
+Thermaltake Contac Silent 12 153mm|||||B06X9Q1K88|0|153|0|0|s
+Thermaltake Contact 9 SE 131mm Black / Silver|KG||||B09XGF9DYP|0|131|0|0|s
+Thermaltake Floe DX RGB 280 TT Premium Edition 280mm Black / Gray|KG||||B07WCN8M3W|280|0|0|1
+Thermaltake Floe DX RGB 360 TT Premium Edition 360mm Black / Gray|KG||||B07WF72JZT|360|0|0|1
+Thermaltake Floe DX RGB TT Premium Edition 240mm RGB Black|K||||B07VL7F7DF|240|0|0|1
+Thermaltake Floe Riing RGB 240 TT Premium Edition 240mm RGB|||||B074SD6LH3|240|0|0|1
+Thermaltake Floe Riing RGB 280 TT Premium Edition 280mm|||||B074ZQXBBM|280|0|0|1
+Thermaltake Floe Riing RGB TT Premium Edition 360mm RGB|||||B07537Q8LV|360|0|0|1
+Thermaltake Gravity A2 60mm Silver / Black|KG||||B08T1NMSVX|0|60|0|0|l
+Thermaltake Gravity i3 65mm Silver / Black|KG||||B09XGHQVFJ|0|65|0|0|l
+Thermaltake MAGFloe 360 Ultra 360mm ARGB Sync White|W||||B0FDBP4DSD|360|0|0|1
+Thermaltake MAGFloe 360 Ultra ARGB Sync 360mm Black|K||||B0FDBNPGF4|360|0|0|1
+Thermaltake MAGFloe 420 Ultra ARGB Sync 420mm Black|K||||B0FDC4KZ46|420|0|0|1
+Thermaltake MAGFloe Ultra 420mm ARGB Sync White|W||||B0FDBPRCD6|420|0|0|1
+Thermaltake Riing Silent 12 RGB Sync Edition 159mm Black|K||||B07CQCR584|0|159|0|1|s
+Thermaltake TH120 ARGB Sync 120mm Black|K||||B088R143R6|120|0|0|1
+Thermaltake TH120 ARGB Sync 120mm White|W||||B09LXCSF4Z|120|0|0|1
+Thermaltake TH360 360mm ARGB Sync White|W||||B08NF5NY9Q|360|0|0|1
+Thermaltake TH420 420mm ARGB Sync White|W||||B0BV893KCX|420|0|0|1
+Thermaltake TOUGHAIR 110 114mm Black / Silver|KG||||B08XN5FKLQ|0|114|0|0|s
+Thermaltake TOUGHAIR 310 160mm Black / Gray|KG||||B08YK8MFGL|0|160|0|0|s
+Thermaltake TOUGHAIR 510 160mm Black / Gray|KG||||B08XN6LLJG|0|160|0|0|s
+Thermaltake TOUGHAIR 510 160mm Green|N||||B09VCDZMCD|0|160|0|0|s
+Thermaltake TOUGHAIR 710 165mm Black|K||||B0C718CWZ3|0|165|0|0|s
+Thermaltake TOUGHAIR 710 165mm Gray|G||||B0C7DF2RNC|0|165|0|0|s
+Thermaltake TOUGHLIQUID ARGB 280mm Black|K||||B097PY58RV|280|0|0|1
+Thermaltake TOUGHLIQUID ARGB 360mm Black|K||||B09436YBNX|360|0|0|1
+Thermaltake TOUGHLIQUID Ultra 240mm Black|K||||B09FSM4B51|240|0|0|0
+Thermaltake TOUGHLIQUID Ultra 280mm Black|K||||B0BV8FD8NY|280|0|0|0
+Thermaltake TOUGHLIQUID Ultra 360mm Black|K||||B09FS3Y1GS|360|0|0|0
+Thermaltake TOUGHLIQUID Ultra RGB 280mm Black|K||||B0BV8S5413|280|0|0|1
+Thermaltake TOUGHLIQUID Ultra RGB 420mm Black|K||||B0BV8QHSS7|420|0|0|1
+Thermaltake UX 210 ARGB Black / Silver|KG||||B08WNWHFXX|0|153|0|1|s
+Thermaltake UX200 SE 156mm ARGB Black|K||||B09XFKW431|0|156|0|1|s
+Thermaltake UX200 SE ARGB 156mm White|W||||B0C7MT48CF|0|156|0|1|s
+upHere E240KC 240mm Black|K||||B0DSK8P5Z2|240|0|0|0
+Valkyrie Vind 125 SL 158mm Black|K||||B0C8Z1PWBJ|0|158|0|0|s
+Valkyrie Vind 125 SL 158mm White|W||||B0C91GRDZJ|0|158|0|0|s
+Vetroo U6 Pro 152mm Black|K||||B09GTN6ZRR|0|152|0|0|s
+Vetroo V240 240mm Black|K||||B08L8PQ3ZF|240|0|0|0
+Vetroo V240 240mm Pink|P||||B0CDKKS5S1|240|0|0|0
+Vetroo V240 240mm White / Gray|WG||||B08L8PSMDS|240|0|0|0
+Vetroo V360 360mm Black|K||||B08L8NLD4D|360|0|0|0
+Vetroo V360 360mm Pink|P||||B0CDPH17WQ|360|0|0|0
+Vetroo V360 360mm White / Gray|WG||||B08L8MM6G5|360|0|0|0
+Vetroo V5 148mm Black|K||||B08F21X2VP|0|148|0|0|s
+Vetroo V5 148mm Pink|P||||B09XH8WQD9|0|148|0|0|s
+Vetroo V5 White|W||||B08F2FS7SR|0|148|0|0|s
+Xilence A200 69mm Black / Silver|KG||||B01L6PYKC6|0|69|0|0|l
+Xilence A250PWM 69mm Red / Black|RK||||B01L6PND6U|0|69|0|0|l
+Xilence A404T 55mm Red / Black|RK||||B074HZHQB6|0|55|0|0|l
+Xilence I404T 55mm Red / Black|RK||||B074J1QXNG|0|55|0|0|l
+Xilence LQ240 240mm Red / Black|RK||||B07W5SN5FJ|240|0|0|0
+Xilence LQ240PRO 240mm Black|K||||B0BS9BQ555|240|0|0|0
+Xilence LQ360 360mm Red / Black|RK||||B08LZPKJRD|360|0|0|0
+Xilence M504D 105mm Red / Black|RK||||B074J4D2X3|0|105|0|0|s
+YEYIAN VATN ARGB 360mm Black|K||||B0CF78QMBS|360|0|0|1
+Zalman CNPS10X Performa 155mm Black|K||||B09888CB92|0|155|0|0|s
+Zalman CNPS16X 165mm White|W||||B084ZX4ZSQ|0|165|0|0|s
+ASUS Prime LC II 360 ARGB LCD Black|K|||||360|0|1|1
+ASUS Prime LC II 360 ARGB LCD White|W|||||360|0|1|1
+ASUS ROG Strix LC IV 360 ARGB LCD Black|K|||||360|0|1|1
+ASUS ROG Strix LC IV 360 ARGB LCD White Edition|W|||||360|0|1|1
+ASUS ROG Strix SLC IV 360 ARGB LCD Black|K|||||360|0|1|1
+ASUS ROG Strix SLC IV 360 ARGB LCD White Edition|W|||||360|0|1|1
+be quiet! Dark Rock Pro 6|K|||||0|169|0|0|d
+darkFlash DV360S MAX|K|||||360|0|0|1
+darkFlash DV360S MAX White|W|||||360|0|0|1
+darkFlash EXPLORE E400 White|W|||||0|155|0|1|s
+Formula V Line Ice Jet Vision 360 Black|K|||||360|0|0|1
+Formula V Line Ice Jet Vision 360 White|W|||||360|0|0|1
+Lian Li HydroShift II OLED Curved 360Fanless White|W|||||360|0|1|1
+Lian Li HydroShift II OLED Curved 360TL Black|K|||||360|0|1|1
+Lian Li HydroShift II OLED Curved 360TL White|W|||||360|0|1|1
+MSI MEG CORELIQUID E15 360|DK|||||360|0|0|1
+MSI MEG CORELIQUID E15 DRACO EPIC EDITION|KB|||||360|0|0|1
+NZXT Kraken Core 360 (2026) Black|K|||||360|0|0|0
+NZXT Kraken Core 420 (2026) Black|K|||||420|0|0|0
+TCOMAS WA300 BLACK|K|||||360|0|0|1
+TCOMAS WA300 WHITE|W|||||360|0|0|1
+TCOMAS WG600 360 BLACK|K|||||360|0|0|0
+TCOMAS WG600 360 WHITE|W|||||360|0|0|0
+Thermalright Frost Tower 140|KG|||||0|158|0|0|s
+Thermalright Frost Tower 140 Black|K|||||0|158|0|0|s
+Thermalright Frost Tower 140 White|W|||||0|158|0|0|s
+TRYX HOLO ARGB 360mm Black|K|||||360|0|0|1
+TRYX HOLO ARGB 360mm White|W|||||360|0|0|1
+Zalman ALPHA2 A24 240mm Black|K|||||240|0|0|1
+Zalman ALPHA2 A24 240mm White|W|||||240|0|0|1
+Zalman ALPHA2 A36 360mm Black|K|||||360|0|0|1
+Zalman Alpha2 DS A24 240mm Black|K|||||240|0|0|1
+Zalman Alpha2 DS A36 360mm Black|K|||||360|0|0|1
+Zalman Alpha2 DS A36 360mm White|W|||||360|0|0|1
+ASUS ROG RYUO IV 360 ARGB Hatsune Miku Edition|K|||||360|0|0|1
+ASUS ROG Ryuo IV SLC 360 ARGB MIKU Edition All-in-one AIO|B|||||360|0|0|1
+DeepCool AK400 G2 Black|K|||||0|156|0|0|s
+DeepCool AK400 G2 DIGITAL NYX Black|K|||||0|156|1|0|s
+DeepCool AK400 G2 White|W|||||0|156|0|0|s
+Lian Li Hydroshift II LCD-C TL 360mm Black|K|||||360|0|1|1
+Lian Li Hydroshift II LCD-C TL 360mm White|W|||||360|0|1|1
+Master MasterLiquid Atmos II 240mm Black|K|||||240|0|0|1
+Master MasterLiquid Atmos II 240mm White|W|||||240|0|0|1
+Master MasterLiquid Atmos II 360mm Black|K|||||360|0|0|1
+Master MasterLiquid Atmos II 360mm White|W|||||360|0|0|1
+TCOMAS LG700 PRO 360 BLACK|K|||||360|0|0|1
+Thermalright Peerless Assassin 120 Digital 162mm Black|K|||||0|162|1|0|d
+Thermalright Peerless Assassin 120 Digital 162mm White|W|||||0|162|1|0|d
+Thermalright Peerless Assassin 120 Digital ARGB 162mm Black|K|||||0|162|1|1|d
+Thermalright Peerless Assassin 120 Digital ARGB 162mm White|W|||||0|162|1|1|d
+Thermalright Wonder Vision 360 Turbo ARGB White|W|||||360|0|0|1
+Zalman ALPHA2 SE A24 240mm AIO BLACK|K|||||240|0|0|1
+Zalman ALPHA2 SE A24 240mm AIO WHITE|W|||||240|0|0|1
+Zalman ALPHA2 SE A36 360mm AIO BLACK|K|||||360|0|0|1
+Zalman ALPHA2 SE A36 360mm WHITE|W|||||360|0|0|1
+Zalman CNPS9X ECO DS|K|||||0|155|0|0|s
+ZALMAN ZET 5 BLACK|K|||||0|158|0|1|s
+ZALMAN ZET 5 WHITE|W|||||0|158|0|1|s
+DeepCool AK400 155mm Pink / White|PW|||||0|155|0|0|s
+DeepCool AK400 Digital Pro Black|K|||||0|159|1|1|s
+DeepCool MYSTIQUE 360 LCD 360mm, 5th Gen Pump 3400RPM AIO 2.8" 640x480 TFT|GK|||||360|0|1|0
+ID-COOLING FROZN A410 DW 152mm White|W|||||0|152|0|0|s
+ID-COOLING FROZN A620 PRO SE ARGB WHITE|W|||||0|157|0|1|d
+ID-COOLING FROZN A620 PRO XE ARGB SNOW|W|||||0|157|0|1|d
+ID-COOLING FX240 ARGB ARGB White|W|||||240|0|0|1
+ID-COOLING FX240ARGB 240mm Black|K|||||240|0|0|1
+ID-COOLING FX360 ARGB 360mm Black|K|||||360|0|0|1
+ID-COOLING FX360 ARGB 360mm White|W|||||360|0|0|1
+ID-COOLING SE-214-XT-D 150mm Gray / Black|GK|||||0|150|0|0|s
+ID-COOLING SE-214-XT-RN 150mm Black / Red|KR|||||0|150|0|0|s
+ID-COOLING SE-214-XT-RX 150mm Red / Black|RK|||||0|150|0|0|s
+ID-COOLING SE-903-XT|K|||||0|123|0|0|s
+ID-COOLING SE-903-XT 123mm Black FRGB|K|||||0|123|0|1|s
+ID-COOLING SE-903-XT-ARGB White|W|||||0|123|0|1|s
+MSI MAG Coreliquid C360 V2 - AIO ARGB - 360mm Radiator|KG|||||360|0|0|1
+Thermalright Assassin X 120 R Digital White|W|||||0|151|1|0|d
+Thermalright Frozen Warframe 240mm ARGB White|W|||||240|0|0|1
+Thermalright Frozen Warframe 240mm Black|K|||||240|0|0|0
+Thermalright Frozen Warframe 280 ARGB Black|K|||||280|0|0|1
+Thermalright Frozen Warframe 280 ARGB White|W|||||280|0|0|1
+Thermalright Frozen Warframe 420mm ARGB White|W|||||420|0|0|1
+Thermalright Frozen Warframe ARGB 420mm Black|K|||||420|0|0|1
+Thermalright Frozen Warframe PRO 360 ARGB MEW|WP|||||360|0|0|1
+Thermalright Frozen Warframe PRO 360mm Black|K|||||360|0|0|0
+Thermalright Peerless Assassin 140 158mm Black|K|||||0|158|0|0|d
+Thermalright Peerless Assassin 140 SE ARGB Black|K|||||0|158|0|1|d
+Thermalright Peerless Assassin MINI 135mm White|W|||||0|135|0|0|d
+Thermaltake TH240 V2 Ultra EX 240mm ARGB Sync Black|K|||||240|0|0|1
+Thermaltake TH280 V2 Ultra EX 280mm ARGB Sync Black|K|||||280|0|0|1
+Thermaltake TH360 V2 Ultra EX 360mm ARGB Sync Black|K|||||360|0|0|1
+Thermaltake TH420 V2 Ultra EX ARGB Sync 420mm Black|K|||||420|0|0|1
+TRYX PANORAMA ARGB AIO 240mm Black|K|||||240|0|0|1
+be quiet! Dark Rock 5 Pro|K|||||0|168|0|0|s
+Corsair iCUE H100i ELITE CAPELLIX XT 240mm Black|K|||||240|0|0|1
+Corsair iCUE LINK H150i 360mm LCD White|W|||||360|0|1|1
+Corsair iCUE LINK H150i LCD 360mm Black|K|||||360|0|1|1
+DeepCool AK400 DIGITAL 156mm White|W|||||0|156|1|1|s
+DeepCool AK400 ZERO DARK Performance, 4 Copper Heat Pipes, 120mm Fluid|M|||||0|155|0|0|s
+DeepCool LS720 SE 360mm 4th Gen Dual-Chamber Pump 3100RPM 300w TDP Anti-Leak|K|||||360|0|0|1
+GA II Trinity SL-INF 360 GA2T36INB Liquid||||||360|0|0|0
+ID-COOLING SE-214-XT BASIC 150mm Gray / Silver|GW|||||0|150|0|0|s
+ID-COOLING SE-214-XT PRO 151mm Black / Silver|KG|||||0|151|0|0|s
+ID-COOLING SE-214-XT RING 150mm White / Black|WK|||||0|150|0|0|s
+ID-COOLING ZOOMFLOW 280 XT LITE White CPU 280mm Radiator, Dual 140mm PWM Fan|W|||||280|0|0|1
+Lian Li Galahad II Trinity Performance 360mm Black|K|||||360|0|0|1
+Master Hyper 212 Halo SF6 Ryu 154mm White / Orange|WO|||||0|154|0|1|s
+Master MasterLiquid 360 Atmos White|W|||||360|0|0|1
+Thermalright Assassin Spirit 120 Plus 154mm Gray / Silver|GW|||||0|154|0|0|d
+Thermalright Assassin Spirit V2 Plus 154mm Gray|G|||||0|154|0|0|d
+Thermalright Phantom Spirit 157mm Black / Silver|KG|||||0|157|0|0|d
+upHere P5K CPU 230w TDP 6mm x 5 Copper Heat Pipes with 120mm Fan PWM 1800RPM|M|||||0|153|0|0|s
+Zalman CNPS9X Performa ARGB White|W|||||0|157|0|1|s
+DeepCool AK400 155mm Black / Silver|KG|||||0|155|0|0|s
+DeepCool AK400 AirCooler ZERO DARK PLUS Black|K|||||0|155|0|0|s
+DeepCool AK400 Performance White|W|||||0|155|0|0|s
+ID-COOLING IS-55 ARGB White|W|||||0|55|0|1|l
+ID-COOLING SE-214-XT-WL 150mm White|W|||||0|150|0|0|s
+Thermalright Assassin X 120 154mm Black / Silver|KG|||||0|154|0|0|d
+Thermalright AssassinX120 SE WHITE ARGB CPU Air, 4 Heat Pipes, TL-C12CW-S PWM|W|||||0|148|0|1|d
+Zalman CNPS9X Performa 157mm Black|K|||||0|157|0|0|s`;

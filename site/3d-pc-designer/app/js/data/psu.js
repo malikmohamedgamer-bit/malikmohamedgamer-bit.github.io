@@ -1,0 +1,1201 @@
+// Product facts: BuildCores OpenDB, CC BY-NC-SA 4.0 (https://github.com/buildcores/buildcores-open-db), shortened and joined to shop listings. This file is shared under the same licence.
+export const cols = ["w", "form", "eff", "mod", "len"], seen = '2026-12-27';
+export default `ADATA XPG Core Reactor II 1000W Gold|K|249|L|668770|B0CBQXGJ9F|1000|ATX|Gold|F|160
+ADATA XPG Core Reactor II 850W Gold - White|W|169|L|679291|B0CVBNWW96|850|ATX|Gold|F|140
+ADATA XPG Cybercore II 1300W Platinum|K|269|M|670358|B0CB97PPVJ|1300|ATX|Platinum|F|160
+ADATA XPG Kyber 750W Gold|K|99|L|678738|B0CW3WNJXY|750|ATX|Gold|N|140
+ASUS ROG Loki 1200W Titanium SFX-L|G|479|M|665858|B0DHFVYNZC|1200|SFX|Titanium|F|125
+ASUS ROG Strix 850W Platinum|K|299|L|667853|B09T9HPLK1|850|ATX|Platinum|F|160
+ASUS ROG THOR 1000W Platinum III w/ Magnetic OLED Display|W|349|L|672731|B0FFYF6H6J|1000|ATX|Platinum|F|190
+ASUS ROG THOR Gaming 1600W Titanium III|G|1199|M|686105|B08H21WHLJ|1600|ATX|Titanium|F|200
+ASUS TUF Gaming 1000W Gold (White)|W|269|L|665655|B0DHYRB6C3|1000|ATX|Gold|F|150
+ASUS TUF GAMING 1200W Gold|K|319|L|659360|B0CTXR7M69|1200|ATX|Gold|F|150
+ASUS TUF Gaming 850W Gold|K|229|L|655829|B0BZX42XX2|850|ATX|Gold|F|150
+be quiet! DARK POWER 13 850W Titanium|G|389|M|655007|B0BV6CX5PL|850|ATX|Titanium|F|175
+Corsair HX1000i - 1000W Platinum|K|399|L|659731|B0BZ2CRW8H|1000|ATX|Platinum|F|180
+Corsair HX1200i - 1200W Platinum|K|429|M|674396|B0F1NF61BQ|1200|ATX|Platinum|F|200
+Corsair RM1000e - 1000W Gold|K|229|L|672030|B0DPR5RZ1T|1000|ATX|Gold|F|140
+Corsair RM1000e - 1000W Gold (White)|W|245|L|674368|B0DZXKYWSH|1000|ATX|Gold|F|140
+Corsair RM1000x - 1000W Gold|K|245|M|666522|B0DJ1M9C62|1000|ATX|Gold|F|160
+Corsair RM650e - 650W Gold|K|105|L|672027|B0DPR6YG4V|650|ATX|Gold|F|140
+Corsair RM750e - 750W Gold|K|125|L|672028|B0DPR6X7JX|750|ATX|Gold|F|140
+Corsair RM750e - 750W Gold (White)|W|129|L|674366|B0DZXKXYGY|750|ATX|Gold|F|140
+Corsair RM750x - 750W Gold|K|189|M|666520|B0DJ1M18CY|750|ATX|Gold|F|160
+Corsair RM850e - 850W Gold|K|199|L|672029|B0DPR86ZC8|850|ATX|Gold|F|140
+Corsair RM850e - 850W Gold (White)|W|149|M|674367|B0DZXLK5BY|850|ATX|Gold|F|140
+Corsair RM850x - 850W Gold|K|189|L|666521|B0DJ1JL3MK|850|ATX|Gold|F|160
+Corsair RM850x SHIFT - Side Cable 850W Gold|K|219|L|656890|B0BP8BJ7X4|850|ATX|Gold|F|160
+Corsair SF1000 - 1000W Platinum SFX|K|359|L|666932|B0D45RN3KZ|1000|SFX|Platinum|F|100
+Corsair SF750 - 750W Platinum SFX|K|269|M|666600|B0D45QCZHX|750|SFX|Platinum|F|100
+Corsair SF850 - 850W Platinum SFX|K|269|M|666931|B0D45PQ8C4|850|SFX|Platinum|F|100
+FSP Vita GM 850W Gold|K|179|M|667655|B0DMR2FB12|850|ATX|Gold|F|140
+Gigabyte AORUS ELITE 1000W Platinum|K|229|M|668677|B0DL7LNS2H|1000|ATX|Platinum|F|140
+Gigabyte AORUS ELITE 1000W Platinum (White)|W|279|L|668678|B0DL78MJMY|1000|ATX|Platinum|F|150
+Gigabyte AORUS ELITE 850W Platinum (White)|W|219|L|668676|B0DJFL1JW6|850|ATX|Platinum|F|140
+Gigabyte UD1000GM PG5 V2 1000W Gold - Black|K|219|M|678240|B0BTJYYTGM|1000|ATX|Gold|F|140
+Lian Li Edge 1200W Gold w/ Edge Hub (White)|W|299|M|675685|B0DN1492LG|1200|ATX|Gold|F|182
+Lian Li SX 1000W Platinum|K|249|L|684162|B0FPCF4H5W|1000|ATX|Platinum|F|140
+Lian Li SX 1000W Platinum (White)|W|249|L|684163|B0FPCDJYBW|1000|ATX|Platinum|F|140
+Lian Li SX 1200W Platinum|K|275|M|684013|B0FPCFQ8TP|1200|ATX|Platinum|F|140
+Lian Li SX 1200W Platinum (White)|W|275|L|684014|B0FPCH3SY1|1200|ATX|Platinum|F|140
+Montech CENTURY II 1050W Gold|KG|249|L|674659|B0F3XRMZBM|1050|ATX|Gold|F|140
+Montech CENTURY II 1200W Gold|KG|299|L|674660|B0F3XV451X|1200|ATX|Gold|F|140
+Montech CENTURY II 850W Gold|KG|179|M|674658|B0F3XW1J16|850|ATX|Gold|F|140
+Montech TITAN PLA 1000W Platinum (White)|W|259|L|674650|B0DKVBFVL6|1000|ATX|Platinum|F|160
+MSI MAG A650BN - 650W Bronze|K|75|M|661838|B0991TZ399|650|ATX|Bronze|N|140
+MSI MAG A650BNL - 650W Bronze - White|W|89|L|681524|B0BSLL996M|650|ATX|Bronze|N|140
+MSI MAG A750BN PCIE5 III - 750W Bronze|GK|84|L|683067|B0G3CXRQ67|750|ATX|Bronze|N|140
+MSI MAG A750GLS - 750W Gold|K|139|M|686598|B0FF8K7CLD|750|ATX|Gold|F|150
+MSI MAG A850GL - 850W Gold|K|159|M|660871|B0C3MC57D5|850|ATX|Gold|F|140
+MSI MAG A850GL - 850W Gold (White)|W|169|M|662465|B0CT41HW5J|850|ATX|Gold|F|140
+MSI MEG Ai1600T - 1600W Titanium 15A|G|699|L|675271|B0DT2Y6RSD|1600|ATX|Titanium|F|190
+Seasonic FOCUS GX-750 V4 750W Gold (White)|W|254|L|689367|B0DWDTQB37|750|ATX|Gold|F|140
+Seasonic FOCUS SGX-750 750W Gold SFX|K|289|L|689368|B09TDV18HG|750|SFX|Gold|F|100
+Seasonic FOCUS V4 GX 1000W Gold|K|314|L|668778|B0DLFKRJDC|1000|ATX|Gold|F|140
+Seasonic FOCUS V4 GX 1000W Gold (White)|W|329|L|668794|B0DWDTQB37|1000|ATX|Gold|F|140
+Seasonic FOCUS V4 GX 750W Gold|K|229|L|668776|B0DLFM4YNM|750|ATX|Gold|F|140
+Seasonic FOCUS V4 GX 850W Gold|K|269|L|668777|B0DLFMTX12|850|ATX|Gold|F|140
+Seasonic G12 GM-650 650W Gold||144|L|689369|B07WTXYHY5|650|ATX|Gold|F|140
+Seasonic G12 GM-750 750W Gold|KB|164|L|689370|B0B7BFHVSD|750|ATX|Gold|F|140
+Seasonic G12 GM-850 850W Gold||189|L|689371|B084TSBB2R|850|ATX|Gold|F|140
+Seasonic PRIME GX 1000W Gold|K|329|L|674389|B075M4FVPT|1000|ATX|Gold|F|170
+Seasonic PRIME PX 1600W Platinum 15A|KG|739|L|668339|B0C57132H5|1600|ATX|Platinum|F|210
+Seasonic PRIME TX 1600W Titanium 15A|G|799|L|677699|B09RTFBK1K|1600|ATX|Titanium|F|210
+Seasonic PRIME TX 1600W Titanium 15A (Noctua Edition)|G|899|L|671372|B0DMW5F3GG|1600|ATX|Titanium|F|210
+Seasonic VERTEX GX 1000W Gold|KG|369|L|668324|B0BQRCD834|1000|ATX|Gold|F|160
+Seasonic VERTEX PX 1000W Platinum|KG|409|L|668330|B0C571R3V8|1000|ATX|Platinum|F|160
+SilverStone Extreme 500W Bronze SFX|KW|99|L|673086|B09FXWG1DY|500|SFX|Bronze|N|100
+ADATA XPG Core Reactor II VE 750W Gold|D|129|L|670304||750|ATX|Gold|F|140
+ADATA XPG Core Reactor II VE 850W Gold|D|139|M|670305||850|ATX|Gold|F|140
+ADATA XPG Pylon II 650W Bronze||69|L|684859||650|ATX|Bronze|N|150
+ADATA XPG Pylon II 750W Bronze||99|L|679838||750|ATX|Bronze|N|150
+ADATA XPG Pymcore 750W Gold SFX||179|L|685431||750|SFX|Gold|F|100
+ADATA XPG Pymcore 850W Gold SFX||199|L|685432||850|SFX|Gold|F|100
+ASUS PRIME 750W Bronze|K|99|L|675273||750|ATX|Bronze|N|150
+ASUS PRIME- 750W Gold||139|M|681914||750|ATX|Gold|F|150
+ASUS PRIME- 850W Gold||169|L|681913||850|ATX|Gold|F|150
+ASUS Pro WS 1600W Platinum 15A||699|L|680992||1600|ATX|Platinum|F|160
+ASUS Pro WS 2200W Platinum 15A||899|M|679283||2200|ATX|Platinum|F|160
+ASUS Pro WS 3000W Platinum 20A||1099|M|680991||3000|ATX|Platinum|F|160
+ASUS ROG Strix Gaming Evo 1000W Platinum w/ Equalizer Cable|W|399|M|686111||1000|ATX|Platinum|F|160
+ASUS ROG Strix Gaming Evo 1000W Platinum w/ Equalizer Cable - White|W|429|L|686110||1000|ATX|Platinum|F|160
+ASUS ROG Strix Gaming Evo 1200W Platinum w/ Equalizer Cable|W|469|M|686109||1200|ATX|Platinum|F|160
+ASUS ROG Strix Gaming Evo 850W Platinum w/ Equalizer Cable|W|369|M|686112||850|ATX|Platinum|F|150
+ASUS ROG THOR Gaming Evo 1000W Platinum III w/ Equalizer Cable|W|759|L|686108||1000|ATX|Platinum|F|160
+ASUS ROG THOR Gaming Evo 1200W Platinum III w/ Equalizer Cable|W|799|L|686107||1200|ATX|Platinum|F|160
+ASUS ROG THOR Gaming Evo 1200W Platinum III w/ Equalizer Cable - White|W|799|M|686106||1200|ATX|Platinum|F|160
+ASUS ROG THOR Gaming Evo 1600W Titanium III w/ Equalizer Cable|GW|1199|M|686104||1600|ATX|Titanium|F|160
+ASUS TUF Gaming 1000W Platinum||369|M|686114||1000|ATX|Platinum|F|160
+ASUS TUF Gaming 1200W Platinum|K|399|M|686113||1200|ATX|Platinum|F|150
+ASUS TUF Gaming 850W Platinum||299|M|686115||850|ATX|Platinum|F|150
+ASUS TUF Gaming Evo 1000W Gold||299|M|686117||1000|ATX|Gold|F|160
+ASUS TUF Gaming Evo 1200W Gold||369|L|686116||1200|ATX|Gold|F|160
+ASUS TUF Gaming Evo 650W Bronze||99|M|686119||650|ATX|Bronze|F|150
+ASUS TUF Gaming Evo 750W Bronze||129|M|686118||750|ATX|Bronze|F|150
+ASUS TUF Gaming EVO 750W Gold||129|L|681912||750|ATX|Gold|F|150
+ASUS TUF Gaming EVO 850W Gold||189|L|681911||850|ATX|Gold|F|150
+be quiet! DARK POWER 14 1000W Titanium|G|419|L|676469||1000|ATX|Titanium|F|160
+be quiet! DARK POWER 14 1200W Titanium|G|469|M|676470||1200|ATX|Titanium|F|160
+be quiet! DARK POWER 14 850W Titanium|G|369|L|676468||850|ATX|Titanium|F|150
+be quiet! POWER ZONE 2 1000W Platinum||279|L|672292||1000|ATX|Platinum|F|160
+be quiet! POWER ZONE 2 1200W Platinum||359|L|685175||1200|ATX|Platinum|F|160
+be quiet! POWER ZONE 2 750W Platinum||209|M|672290||750|ATX|Platinum|F|150
+be quiet! POWER ZONE 2 850W Platinum||239|M|672291||850|ATX|Platinum|F|150
+be quiet! PURE POWER 13 M 1000W Gold||249|L|674313||1000|ATX|Gold|F|160
+be quiet! PURE POWER 13 M 1200W Gold||309|L|685176||1200|ATX|Gold|F|160
+be quiet! PURE POWER 13 M 650W Gold||149|L|674310||650|ATX|Gold|F|150
+be quiet! PURE POWER 13 M 750W Gold||159|L|674311||750|ATX|Gold|F|150
+be quiet! PURE POWER 13 M 850W Gold||189|L|674312||850|ATX|Gold|F|150
+be quiet! SFX L POWER 600W Gold SFX-L||189|L|654947||600|SFX|Gold|F|100
+be quiet! STRAIGHT POWER 12 1500W Platinum 15A||509|M|659031||1500|ATX|Platinum|F|160
+Cooler Master Elite Gold 750W||129|M|679755||750|ATX|Gold|F|150
+Cooler Master Elite Gold 850W||139|M|679756||850|ATX|Gold|F|150
+Cooler Master MWE Gold V2 750W||149|L|666461||750|ATX|Gold|F|150
+Cooler Master MWE Gold V2 850W||179|L|666463||850|ATX|Gold|F|150
+Cooler Master MWE V3 650W Bronze|K|99|L|666459||650|ATX|Bronze|N|140
+Cooler Master MWE V3 650W Gold (White)|W|99|L|673896||650|ATX|Gold|N|150
+Cooler Master MWE V3 750W Gold|K|109|L|673897||750|ATX|Gold|N|140
+Cooler Master MWE V3 750W Gold (White)|W|109|L|673898||750|ATX|Gold|N|150
+Cooler Master MWE V3 850W Gold (White)|W|129|L|673900||850|ATX|Gold|N|150
+Cooler Master V SFX Gold 850W|D|239|L|667872||850|SFX|Gold|F|100
+Corsair HX1500i - 1500W Platinum||569|M|674397||1500|ATX|Platinum|F|160
+EVGA 850 GQ - 850W Gold||199|L|654417||850|ATX|Gold|S|150
+Fractal Design Ion 3 1000W Gold (Black)|K|259|L|679611||1000|ATX|Gold|F|160
+Fractal Design Ion 3 1000W Gold (White)|W|209|L|679612||1000|ATX|Gold|F|160
+FSP Dagger PRO 850W Gold SFX||229|M|660776||850|SFX|Gold|F|100
+FSP Dagger PRO 850W Gold SFX (White)|W|239|M|662310||850|SFX|Gold|F|100
+FSP Hydro G PRO 1200W Gold||239|L|669386||1200|ATX|Gold|F|160
+FSP Hydro K PRO 600W Bronze|K|65|L|662567||600|ATX|Bronze|N|140
+FSP Hydro M PRO 800W Bronze||109|L|662581||800|ATX|Bronze|S|150
+FSP Hydro PRO 700W Bronze||64|L|668293||700|ATX|Bronze|N|150
+FSP Hydro PRO 800W Bronze||99|L|668292||800|ATX|Bronze|N|150
+FSP VIC GM 750W Gold||99|M|680997||750|ATX|Gold|F|150
+FSP VIC GM 850W Gold||109|M|680996||850|ATX|Gold|F|150
+FSP VIC-BD 550W Bronze||54|L|681083||550|ATX|Bronze|N|150
+FSP VIC-BD 650W Bronze||59|L|681082||650|ATX|Bronze|N|150
+FSP Vita GD 750W Gold||109|M|667665||750|ATX|Gold|N|150
+FSP Vita GD 850W Gold||129|L|667666||850|ATX|Gold|N|150
+FSP Vita GM 1000W Gold|K|249|L|675321||1000|ATX|Gold|F|140
+FSP Vita GM 1000W Gold (White)|W|179|L|675322||1000|ATX|Gold|F|160
+FSP Vita GM 750W Gold|K|149|M|667653||750|ATX|Gold|F|140
+FSP Vita GM 750W Gold (White)|W|129|L|667654||750|ATX|Gold|F|150
+FSP Vita GM 850W Gold (White)|W|189|L|667656||850|ATX|Gold|F|150
+Geometric Future Alpha 1000W Platinum (Grey/Green)|GN|219|L|687030||1000|ATX|Platinum|F|160
+Geometric Future Alpha 1000W Platinum (Grey/Yellow)|GY|219|L|687027||1000|ATX|Platinum|F|160
+Geometric Future Alpha 1000W Platinum (White/Grey)|WG|219|L|687035||1000|ATX|Platinum|F|160
+Geometric Future Alpha 1200W Platinum (Grey/Green)|GN|249|L|687031||1200|ATX|Platinum|F|160
+Geometric Future Alpha 1200W Platinum (Grey/Yellow)|GY|249|L|687028||1200|ATX|Platinum|F|160
+Geometric Future Alpha 1200W Platinum (White/Grey)|WG|249|L|687036||1200|ATX|Platinum|F|160
+Geometric Future Alpha 850W Platinum (Grey/Green)|GN|189|L|687029||850|ATX|Platinum|F|150
+Geometric Future Alpha 850W Platinum (Grey/Yellow)|GY|189|L|687026||850|ATX|Platinum|F|150
+Geometric Future Alpha 850W Platinum (White/Grey)|WG|189|L|687034||850|ATX|Platinum|F|150
+Gigabyte Gaming 1000GM ICE PG5 1000W Gold - White|W|239|L|686156||1000|ATX|Gold|F|160
+Gigabyte Gaming 1000GM PG5 1000W Gold||229|L|686157||1000|ATX|Gold|F|160
+Gigabyte Gaming 750GM ICE PG5 750W Gold|W|159|L|686161||750|ATX|Gold|F|150
+Gigabyte Gaming 750GM PG5 750W Gold||149|L|686162||750|ATX|Gold|F|150
+Gigabyte Gaming 850GM ICE PG5 850W Gold - White|W|189|L|686159||850|ATX|Gold|F|150
+Gigabyte Gaming 850GM PG5 850W Gold||179|M|686160||850|ATX|Gold|F|150
+Gigabyte P650G PG5 650W Gold||95|M|679106||650|ATX|Gold|N|150
+Gigabyte P650SS 650W Silver|K|75|L|667010||650|ATX|Silver|N|140
+Gigabyte P650SS ICE 650W Silver - White|W|79|L|674381||650|ATX|Silver|N|140
+Gigabyte P750BS 750W Bronze||79|L|674523||750|ATX|Bronze|N|150
+Gigabyte UD1000GM PG5 ICE 1000W Gold - White|W|166|L|679103||1000|ATX|Gold|F|160
+Gigabyte UD1300GM PG5 1300W Gold 15A||399|M|679102||1300|ATX|Gold|F|160
+Gigabyte UD750GM PG5 V2 ICE 750W Gold - White|W|149|L|678049||750|ATX|Gold|F|150
+Gigabyte UD850GM PG5 ICE 850W Gold - White|W|139|M|679105||850|ATX|Gold|F|150
+Lian Li Edge 1000W Gold w/ Edge Hub (Black)|WK|259|L|675682||1000|ATX|Gold|F|160
+Lian Li Edge 1000W Gold w/ Edge Hub (White)|W|259|M|675683||1000|ATX|Gold|F|160
+Lian Li Edge 1200W Gold w/ Edge Hub (Black)|WK|299|L|675684||1200|ATX|Gold|F|160
+Lian Li Edge V2 1000W Gold w/ Edge Hub (Black)|WK|219|L|687929||1000|ATX|Gold|F|160
+Lian Li Edge v2 1000W Platinum w/ Edge Hub (Black)|WK|258|M|689016||1000|ATX|Platinum|F|160
+Lian Li RB 750W Bronze||94|L|678929||750|ATX|Bronze|N|150
+Lian Li RS 1000W Gold Rotational Shift||249|L|678938||1000|ATX|Gold|F|160
+Lian Li RS 1000W Gold Rotational Shift (White)|W|259|L|678939||1000|ATX|Gold|F|160
+Lian Li RS 1000W Gold Rotational Shift w/ USB Hub|W|259|L|678940||1000|ATX|Gold|F|160
+Lian Li RS 1000W Gold Rotational Shift w/ USB Hub (White)|W|269|L|678941||1000|ATX|Gold|F|160
+Lian Li RS 1200W Gold Rotational Shift w/ USB Hub|W|289|M|678942||1200|ATX|Gold|F|160
+Lian Li RS 1200W Gold Rotational Shift w/ USB Hub (White)|W|299|L|678943||1200|ATX|Gold|F|160
+Montech BETA 2 550W Bronze||69|L|685274||550|ATX|Bronze|N|150
+Montech BETA 2 650W Bronze||79|L|685275||650|ATX|Bronze|N|150
+Montech BETA 2 750W Bronze||89|L|685276||750|ATX|Bronze|N|150
+Montech BETA 2 850W Bronze||99|L|685277||850|ATX|Bronze|N|150
+Montech TITAN PLA 1200W Platinum (White)|W|399|L|674651||1200|ATX|Platinum|F|160
+MSI MAG A1000PLS - 1000W Platinum|K|279|M|689141||1000|ATX|Platinum|F|150
+MSI MAG A1200PLS - 1200W Platinum||309|M|689140||1200|ATX|Platinum|F|160
+MSI MAG A750BN PCIE5 II - 750W Bronze||119|M|689142||750|ATX|Bronze|N|150
+MSI MPG Ai1600TS - 1600W Titanium|G|699|M|689139||1600|ATX|Titanium|F|160
+MSI PRO A1000PL - 1000W Platinum||239|L|682894||1000|ATX|Platinum|F|160
+MSI PRO A850PL - 850W Platinum||189|M|682895||850|ATX|Platinum|F|150
+Seasonic CORE GX 650W Gold||164|L|674382||650|ATX|Gold|F|150
+Seasonic CORE GX 650W Gold (White)|W|99|L|674385||650|ATX|Gold|F|150
+Seasonic CORE GX 750W Gold||189|L|674383||750|ATX|Gold|F|150
+Seasonic CORE GX 850W Gold||229|L|674384||850|ATX|Gold|F|150
+Seasonic CORE GX 850W Gold (White)|W|199|L|674387||850|ATX|Gold|F|150
+Seasonic FOCUS GX 750W Gold (White)|W|149|L|668313||750|ATX|Gold|F|150
+Seasonic FOCUS SPX 750W Platinum SFX||299|L|668316||750|SFX|Platinum|F|100
+Seasonic PRIME PX 2200W (2024) Platinum 15A||879|L|668410||2200|ATX|Platinum|F|160
+SilverStone Decathlon R 750W Gold|K|111|L|662845||750|ATX|Gold|F|140
+SilverStone Decathlon R 750W Gold (White)|W|119|L|662846||750|ATX|Gold|F|140
+SilverStone Decathlon R 850W Gold (White)|W|155|L|662848||850|ATX|Gold|F|140
+SilverStone Extreme Rz 1000W Platinum SFX 4.1||279|L|684651||1000|SFX|Platinum|F|100
+SilverStone HELA R 1200W Platinum||279|L|681934||1200|ATX|Platinum|F|160
+SilverStone HELA R 850W Platinum||184|L|669784||850|ATX|Platinum|F|150
+SilverStone Strider 400W||49|L|638693||400|ATX||N|150
+SilverStone Strider 550W||59|L|669700||550|ATX||N|150
+SilverStone Strider 650W||55|L|669701||650|ATX||N|150
+SilverStone Strider 650W (White)|W|60|L|673082||650|ATX||N|150
+SilverStone Strider 750W||75|L|669702||750|ATX||N|150
+SilverStone TR1000R 1000W Gold|K|179|L|677862||1000|ATX|Gold|F|140
+SilverStone Triton Rx 650W Gold||105|L|673088||650|ATX|Gold|N|150
+SilverStone Triton Rx 750W Gold|K|99|L|673089||750|ATX|Gold|N|140
+SilverStone Triton Rx 850W Gold|K|125|M|673090||850|ATX|Gold|N|140
+SilverStone Triton Rz 850W Gold||139|L|684692||850|ATX|Gold|F|150
+Thermaltake Dockpower FI 1000W Gold PCIe Gen 5.1||239|M|688530||1000|ATX|Gold|F|160
+Thermaltake Dockpower FI 1200W Gold PCIe Gen 5.1||269|M|688532||1200|ATX|Gold|F|160
+Thermaltake Dockpower FI 850W Gold PCIe Gen 5.1||189|M|688528||850|ATX|Gold|F|150
+Thermaltake Dockpower FI Snow 1000W Gold PCIe Gen 5.1|W|239|M|688531||1000|ATX|Gold|F|160
+Thermaltake Dockpower FI Snow 1200W Gold PCIe Gen 5.1|W|269|M|688533||1200|ATX|Gold|F|160
+Thermaltake Dockpower FI Snow 850W Gold PCIe Gen 5.1|W|189|M|688529||850|ATX|Gold|F|150
+Thermaltake Litepower GEN3 - 650W||79|L|666563||650|ATX||N|150
+Thermaltake Litepower GEN3 - 750W||89|M|666564||750|ATX||N|150
+Thermaltake Litepower RGB - 550W||69|L|634887||550|ATX||N|150
+Thermaltake Litepower RGB - 650W||69|M|634888||650|ATX||N|150
+Thermaltake Smart BX3 Pro SE - 650W Bronze||69|L|685472||650|ATX|Bronze|N|150
+Thermaltake Smart BX3 Pro SE 750W PCIE5.1 Bronze||89|M|688526||750|ATX|Bronze|N|150
+Thermaltake Toughpower GT - 750W Gold||139|L|671877||750|ATX|Gold|F|150
+Thermaltake Toughpower GT - 750W Gold (Snow)|W|149|L|671876||750|ATX|Gold|F|150
+Thermaltake Toughpower GT - 850W Gold||159|L|671589||850|ATX|Gold|F|150
+Thermaltake Toughpower GT - 850W Gold (Snow)|W|169|L|671875||850|ATX|Gold|F|140
+Thermaltake Toughpower PT 850W Platinum PCIe Gen 5.1||219|M|688536||850|ATX|Platinum|F|150
+Thermaltake Toughpower SFX - 750W Platinum||189|M|675318||750|SFX|Platinum|F|100
+Thermaltake Toughpower SFX - 850W Platinum||289|M|675319||850|SFX|Platinum|F|100
+ASUS ROG Thor Platinum III Gaming White 1200W|W||||B09BJPXRWZ|1200|ATX|Platinum|F|190
+NZXT C850 (2026) SFX Gold|K||||B0GFVSV779|850|SFX|Gold|F|100
+Rosewill VNG 650W Gold|K||||B0GFH7L16Y|650|ATX|Gold|N|140
+be quiet! DARK POWER 14 1200W|K||||B0FW57CZK1|1200|ATX|Titanium|F|175
+be quiet! Pure Power 13 M - 1000 Watts - Black|K||||B0F9YY3R57|1000|ATX|Gold|F|160
+be quiet! Pure Power 13 M - 850 Watts - Black|K||||B0FBY3F1NT|850|ATX|Gold|F|160
+Lian Li SP Platinum 1000W Black SP1000P|K||||B0FN7FJ2CM|1000|SFX|Platinum|F|100
+Lian Li SP Platinum 1000W White SP1000P|W||||B0FN7G2BWB|1000|SFX|Platinum|F|100
+Lian Li SP Platinum 850W Black SP0850P|K||||B0FN7JS7LZ|850|SFX|Platinum|F|100
+Lian Li SP Platinum 850W White SP0850P|W||||B0FN7GB798|850|SFX|Platinum|F|100
+Lian Li SX Platinum 850W SXP Compact Form Factor w/ 12V-2x6 Cable - &|K||||B0FPCGCFLD|850|ATX|Platinum|F|140
+Lian Li SX Platinum 850W SXP Compact Form Factor w/ 12V-2x6 Cable - &|W||||B0G2MNQWCL|850|ATX|Platinum|F|140
+MSI MAG A1000GL PCIE5 WHITE|WG||||B0FXNV6Y7H|1000|ATX|Gold|F|150
+MSI MAG A1000GLS PCIE5 Black 1000W Gold|K||||B0DMSWJL8G|1000|ATX|Gold|F|150
+MSI MAG A650GLS PCIE5|K||||B0FF7RW48D|650|ATX|Gold|F|150
+MSI MAG A850GLS PCIE5|KG||||B0FF7TGMD2|850|ATX|Gold|F|150
+MSI MPG A1000GS PCIE5 II|KG||||B0FXNTC1S8|1000|ATX|Gold|F|150
+MSI MPG A1250GS PCIE5 II|KG||||B0FXNSVSLD|1250|ATX|Gold|F|150
+Rosewill VMG 1000W Gold|K||||B0FFQRCM37|1000|ATX|Gold|F|140
+Rosewill VMG 750W Gold|K||||B0FFQC5VGM|750|ATX|Gold|F|140
+Rosewill VMG Black 850W Gold|K||||B0FFQN6344|850|ATX|Gold|F|140
+Rosewill VSB 750W Bronze|K||||B0FFPWFLFH|750|ATX|Bronze|S|140
+Rosewill VSB 850W Bronze|K||||B0FFPHTC8V|850|ATX|Bronze|S|140
+Rosewill VSB Black 650W Bronze|K||||B0FFPQ38QV|650|ATX|Bronze|S|140
+Thermaltake Toughpower GT 1000W Black|K||||B0FK3826VH|1000|ATX|Gold|F|140
+Thermaltake Toughpower GT 1000W White|W||||B0FK3921YR|1000|ATX|Gold|F|140
+Thermaltake Toughpower GT 1200W Black|K||||B0FK36N2T3|1200|ATX|Gold|F|140
+Thermaltake Toughpower GT 1200W White|W||||B0FK37CP83|1200|ATX|Gold|F|140
+ASUS ROG Thor P3 Gaming 1200W Platinum|K||||B0FFYB49YH|1200|ATX|Platinum|F|190
+Enermax PlatiGemini - 1200 Watts - Black|K||||B0CZS4LRJ1|1200|ATX|Platinum|F|150
+Gigabyte AORUS ELITE P850 Black 850W Platinum|K||||B0DL717JPS|850|ATX|Platinum|F|140
+Lian Li EDGE Black 1300W Platinum|K||||B0D8SN6MP1|1300|ATX|Platinum|F|182
+Lian Li EDGE Black 850W Platinum|K||||B0D8SNGWWD|850|ATX|Platinum|F|182
+Lian Li EDGE White 1000W Platinum|W||||B0D8SPDPRY|1000|ATX|Platinum|F|182
+Lian Li EDGE White 1300W Platinum|W||||B0D8SPL2FJ|1300|ATX|Platinum|F|182
+MSI MAG A1000GL PCIE5 Black 1000W Gold|K||||B0CT3XNCZ9|1000|ATX|Gold|F|150
+MSI MAG A1250GL PCIE5 Black 1250W Gold|K||||B0CT41F6FV|1250|ATX|Gold|F|150
+MSI MAG A750BN PCIE5 Black 750W Bronze|K||||B0CT3Z4HFH|750|ATX|Bronze|N|140
+NZXT C1000 - 1000 Watts - Black|K||||B0D1VC8C4S|1000|ATX|Gold|F|150
+NZXT C1000 - 1000 Watts - White|W||||B0D1VFVG11|1000|ATX|Gold|F|150
+NZXT C1200 - 1200 Watts - White|W||||B0D1VDQ8KP|1200|ATX|Gold|F|150
+NZXT C850 (2024) Black 850W Gold|K||||B0D1VDTX8B|850|ATX|Gold|F|160
+NZXT C850 - 850 Watts - Black|K||||B0D1VDTX8B|850|ATX|Gold|F|150
+NZXT C850 - 850 Watts - White|W||||B0D1VCY51R|850|ATX|Gold|F|150
+Seasonic Focus V4 GX-1000 - 1000 Watts - White|W||||B0DP4JRTST|1000|ATX|Gold|F|140
+Thermaltake Toughpower GT 750W Black|K||||B0DJ6BM9X8|750|ATX|Gold|F|140
+Thermaltake Toughpower GT 750W White|W||||B0DM9XPQVK|750|ATX|Gold|F|140
+Thermaltake Toughpower GT 850W Black|K||||B0DJ6DGHCP|850|ATX|Gold|F|140
+Thermaltake Toughpower GT 850W White|W||||B0DMBBV4BD|850|ATX|Gold|F|140
+ADATA XPG FUSION 1600 1600W Titanium|GK||||B0C8447F53|1600|ATX|Titanium|F|210
+ASUS ROG LOKI SFX-L 750W Platinum|KG||||B0BZFQZR81|750|SFX|Platinum|F|125
+ASUS ROG LOKI SFX-L White / Silver 850W Platinum|WG||||B0BZFFHXDF|850|SFX|Platinum|F|125
+ASUS ROG LOKI Silver / Black SFX-L 1000W Platinum|KG||||B0BZJ5WNJS|1000|SFX|Platinum|F|125
+ASUS ROG Thor 850W Platinum II|S||||B07JZLGPCB|850|ATX|Platinum|F|160
+ASUS TUF Gaming 1000G 1000W Gold|K||||B0BZWZYTWJ|1000|ATX|Gold|F|150
+be quiet! Dark Power 13 - 1000 Watts - Black|KG||||B0BV6CWS2Z|1000|ATX|Titanium|F|175
+be quiet! Straight Power 12 Black 1200W Platinum|K||||B0CC88BCG9|1200|ATX|Platinum|F|180
+be quiet! Straight Power 12 Black 750W Platinum|K||||B0CC8H91K8|750|ATX|Platinum|F|160
+be quiet! Straight Power 12 Black 850W Platinum|K||||B0CC7R91V7|850|ATX|Platinum|F|160
+Corsair RM1000x SHIFT Side Interface 1000W Gold|K||||B0BP8B6M7Y|1000|ATX|Gold|F|180
+Corsair RM750x SHIFT Black Side Interface 750W Gold|K||||B0C61XRJBG|750|ATX|Gold|F|160
+EVGA SuperNOVA 850 G3 850W Gold|D||||B01LY4OJYJ|850|ATX|Gold|F|150
+FSP Hydro G PRO 850 W Gold|WD||||B0BVD7QWGD|850|ATX|Gold|F|150
+MSI MAG A650GL Black 650W Gold|K||||B0CGFZVGF9|650|ATX|Gold|F|140
+MSI MAG A750GL PCIE5 Black 750W Gold|K||||B0CC3QBGDL|750|ATX|Gold|F|140
+ASUS ROG LOKI Black / Silver SFX-L 850W Platinum|KG||||B0BZFPPT6C|850|SFX|Platinum|F|125
+ASUS TUF Gaming 750G Black 750W Gold|K||||B0BZX15RDX|750|ATX|Gold|F|150
+MPG A750GF WHITE|W||||B09RK4BXMS|750|ATX|Gold|F|160
+MSI MEG Ai1000P PCIE5 Black / Copper 1000W Platinum|KD||||B0B433KXLJ|1000|ATX|Platinum|F|160
+MSI MEG Ai1300P PCIE5 Black / Copper 1300W Platinum|KD||||B0B433ZCRP|1300|ATX|Platinum|F|160
+MSI MPG A1000G - 1000 Watts - Black|K||||B0B434DB7Y|1000|ATX|Gold|F|150
+SeaSonic Electronics Prime Snow Silent 750 Titanium SSR-750TR 750W Titanium|WG||||B07BYX1SL9|750|ATX|Titanium|F|170
+Segotep GM 850 W Gold (CP-ST-GM850)|WD||||B09TR6ZRWP|850|ATX|Gold|F|140
+ASUS ROG THOR 1200P2 1200W Platinum Silver / Black|KG||||B0BWGWV29G|1200|ATX|Platinum|F|190
+ASUS ROG THOR 1600T2 Gaming Silver / Black 1600W Titanium|KG||||B0BWH7LDN5|1600|ATX|Titanium|F|190
+ASUS ROG Thor P2 1000W Silver / Black|KG||||B09SGQ9PPC|1000|ATX|Platinum|F|190
+ASUS ROG THOR P2 Gaming 850W Platinum Black / Silver|KG||||B0C3ZLPNPM|850|ATX|Platinum|F|160
+Corsair RM550x (2021) 550 W Gold|WD||||B08R4WJR15|550|ATX|Gold|F|160
+CV SeriesTM CV750 - 750 Watt Bronze|M||||B09234R344|750|ATX|Bronze|N|125
+EVGA 600 W3, WHITE 600W, 3 Year Warranty|W||||B08WYHVCRP|600|ATX||N|140
+EVGA SuperNOVA 850 P6, Platinum 850W, Eco Mode with FDB Fan, 10 Year|S||||B09CRLXL76|850|ATX|Platinum|F|140
+Fractal Design Ion+ 2 Platinum 860W Platinum 860W Full Compact|S||||B07VVRQRN7|860|ATX|Platinum|F|150
+GameMax RGB Rainbow 850 W Gold|WD||||B088QYVBBH|850|ATX|Gold|F|165
+MSI MAG A550BN Black 550W Bronze|K||||B0991W1HKT|550|ATX|Bronze|N|140
+RMx SeriesTM RM650x - 650 Watt Gold|D||||B08R5Q1W7R|650|ATX|Gold|F|160
+SilverStone HELA 2050 Platinum Cybenetics Platinum 2050W|S||||B09P8CSLVD|2050|ATX||F|180
+SilverStone Technology ST1300-TI, Titanium 1300W/PS2, SST-ST1300-TI-X|G||||B09237VRR5|1300|ATX|Titanium|F|180
+Cooler Master MWE GOLD 750 V2 FULL|D||||B08M9LDLXH|750|ATX|Gold|F|140
+Corsair CX-F RGB Series CX550F RGB 550W Bronze|M||||B08FVHGKDY|550|ATX|Bronze|F|140
+Corsair CX-F RGB SeriesTM CX650F RGB Bronze|M||||B08FVFDYFD|650|ATX|Bronze|F|140
+CX SeriesTM CX750F RGB - 750 Watt Bronze RGB|M||||B08FVJ7MGK|750|ATX|Bronze|F|140
+Gigabyte GP-P450B 450W Bronze|M||||B08DK7YPX4|450|ATX|Bronze|N|140
+be quiet! Straight Power 11 750W Gold|D||||B085WVQD1Z|750|ATX|Gold|F|160
+Corsair CV Series CV550 CP-9020210-NA 550 W ATX12V BRONZE|WM||||B0838YKLCS|550|ATX|Bronze|N|125
+Corsair RM850 (2019) 850 W Gold|WD||||B07RCKG95L|850|ATX|Gold|F|160
+Corsair SF Series SF750 - 750 Watt Platinum High Performance SFX|K||||B07M63H81H|750|SFX|Platinum|F|100
+EVGA SuperNOVA 1000 PQ, PLATINUM 1000W, EVGA ECO Mode, 10 Year Warranty|S||||B07BVQKWYH|1000|ATX|Platinum|S|180
+EVGA SuperNOVA 650 G5, Gold 650W, Eco Mode with FDB Fan, 10 Year Warranty|D||||B07WDLTKNM|650|ATX|Gold|F|150
+Fractal Design Ion SFX 500G 500 W Gold SFX (FD-ION-SFX-500G-BK)|WD||||B07ZQVSNF8|500|SFX|Gold|F|125
+Fractal Design Ion+ 660W - Platinum 860w Full with UltraFlex DC Wires-140 mm|SK||||B07VWXGVSQ|660|ATX|Platinum|F|150
+Seasonic PRIME Ultra 650 Platinum SSR-650PD2|S||||B075M3Q4N6|650|ATX|Platinum|F|140
+SilverStone Strider Platinum series SST-ST1200-PTS 1200 W|SW||||B091SVHBZC|1200|ATX|Platinum|F|140
+be quiet! Straight Power 11 750W Quiet Performance / Gold Efficiency|D||||B085ZBT81N|750|ATX|Gold|F|160
+Corsair SF Series SF450 CP-9020181-NA 450 W SFX PLATINUM Full|K||||B07F7SGJ82|450|SFX|Platinum|F|100
+Corsair SF600 (2018) 600 W Platinum SFX|K||||B07F84FJ1G|600|SFX|Platinum|F|100
+EVGA 500 BR, BRONZE 500W, 3 Year Warranty|M||||B07DTMXD83|500|ATX|Bronze|N|140
+EVGA SuperNOVA 1000 G+ 1000 W Gold|WD||||B0797D5WHH|1000|ATX|Gold|F|180
+EVGA SuperNOVA 650 G+|||||B0797CDK7J|650|ATX|Gold|F|170
+EVGA SuperNOVA 750 G+|||||B0797HL9Z4|750|ATX|Gold|F|170
+EVGA Supernova 750 PQ, Platinum 750W, EVGA ECO Mode, 10 Year Warranty|S||||B07BVZXW55|750|ATX|Platinum|S|150
+SeaSonic FOCUS Plus Gold 1000 W Gold|DW||||B078T1XSJ1|1000|ATX|Gold|F|140
+SeaSonic PRIME PX-1300 1300 W Platinum|WS||||B0788DL6VN|1300|ATX|Platinum|F|170
+SilverStone Strider 650 W Gold|WD||||B07K64NGSN|650|ATX|Gold|F|140
+Thermaltake Smart 430W|K||||B07BFJ91TY|430|ATX|Standard|N|140
+SeaSonic FOCUS Plus Platinum 750 W Platinum|SW||||B07W4PLZWH|750|ATX|Platinum|F|140
+SilverStone PS-ST1500-TI 1500 W|W||||B09235XTKH|1500|ATX|Titanium|F|180
+SilverStone Strider ST1100-TI|||||B09234BWHV|1100|ATX|Titanium|F|180
+Thermaltake Smart RGB 700W|||||B0754S3TXS|700|ATX|Standard|N|140
+Thermaltake Toughpower 550W Gold 12V/EPS 12V PS-TPD-0550MPCGUS-1|D||||B00J2FD6JQ|550|ATX|Gold|S|150
+EVGA SuperNOVA 550 G3 550 W Gold|WD||||B01LWTS2UL|550|ATX|Gold|F|150
+EVGA SuperNOVA G2 650W|||||B0106RDIN2|650|ATX|Gold|F|165
+Thermaltake Smart 500W|||||B014W3EM2W|500|ATX||N|140
+Thermaltake Smart 600W|||||B014W3EMAO|600|ATX||N|140
+Thermaltake Smart 700W|K||||B014W3EAX8|700|ATX||N|140
+Thermaltake Toughpower 1500W Gold|D||||B00M2UIN6Y|1500|ATX|Gold|S|86
+EVGA SuperNOVA 1000 P2, PLATINUM 1000W, EVGA ECO Mode, 10 Year Warranty|S||||B00EKJQM5E|1000|ATX|Platinum|F|200
+ADATA XPG CORE Reactor 650 Black 650W Gold|K||||B07Z8J1973|650|ATX|Gold|F|140
+ADATA XPG CORE Reactor 750 Black 750W Gold|K||||B07ZRWYMNW|750|ATX|Gold|F|140
+ADATA XPG CORE Reactor 850 Black 850W Gold|K||||B07Z8J5JJ5|850|ATX|Gold|F|140
+ADATA XPG Core Reactor II Black 650W Gold|K||||B0CBQW8NNR|650|ATX|Gold|F|140
+ADATA XPG Core Reactor II Black 750W Gold|K||||B0CLNS4RQM|750|ATX|Gold|F|140
+ADATA XPG Core Reactor II Black 850W Gold|K||||B0CBQVP6SS|850|ATX|Gold|F|140
+ADATA XPG CYBERCORE II Black 1000W Platinum|K||||B0CB97LPYX|1000|ATX|Platinum|F|160
+ADATA XPG KYBER Black 650W Gold|K||||B0CW3VVHTF|650|ATX|Gold|N|140
+ADATA XPG KYBER Black 850W Gold|K||||B0CW3V188X|850|ATX|Gold|N|140
+ADATA XPG PYLON 550W Bronze|K||||B08G7SX67L|550|ATX|Bronze|N|140
+ADATA XPG PYLON Black 650W Bronze|K||||B08G7Q7TL2|650|ATX|Bronze|N|140
+ADATA XPG PYLON Black 750W Bronze|K||||B08G7SGCZR|750|ATX|Bronze|N|140
+Aerocool Integrator Black 500W Bronze|K||||B00JKVHKSU|500|ATX|Bronze|N|140
+Aerocool Integrator MOD XT Black / Red 750W Bronze|KR||||B010Q3BT2I|750|ATX|Bronze|S|140
+Antec CSK 650W Bronze|KY||||B091DRZQ5D|650|ATX|Bronze|N|140
+Antec CSK 750W Bronze|KY||||B09JJRCSX3|750|ATX|Bronze|S|140
+Antec CSK Black / Yellow 550W Bronze|KY||||B091DS1MM6|550|ATX|Bronze|N|140
+Antec Earthwatts 500W Bronze|M||||B002VLYKDO|500|ATX|Bronze|N|139
+Antec EARTHWATTS GOLD PRO 750W Gold|K||||B077GFQVR4|750|ATX|Gold|S|140
+Antec Earthwatts Green 430W Bronze|NM||||B002VLYJRG|430|ATX|Bronze|N|139
+Antec Earthwatts Green 500W|N||||B0084EQRKG|500|ATX||N|140
+Antec NE1000G M ATX3.0 Black 1000W Gold|K||||B0CD3RFL9Z|1000|ATX|Gold|F|140
+Antec NE1000G White 1000W Gold|W||||B000050ZOX|1000|ATX|Gold|F|140
+Antec NE1300G Black ATX3.0 1300W Gold|K||||B00BO1MADE|1300|ATX|Gold|F|140
+Antec NeoECO Gold 850W Gold|D||||B0BDRGX2ZV|850|ATX|Gold|F|140
+Antec NeoECO Gold ZEN Black / Gold 500W Gold|KD||||B0817DXRPX|500|ATX|Gold|N|140
+Antec NeoECO Gold ZEN Black / Gold 600W Gold|KD||||B07XDHXTB3|600|ATX|Gold|N|140
+Antec Signature 1000W Titanium|GK||||B0895CR5X8|1000|ATX|Titanium|F|170
+Antec Signature Black 1000W Platinum|K||||B0895DBGH9|1000|ATX|Platinum|F|170
+Antec Signature Platinum 1300W Platinum|K||||B0895BNTKK|1300|ATX|Platinum|F|170
+Antec True Power 850W Bronze|M||||B000QW5X5Y|850|ATX|Bronze|F|180
+Apevia CAPTAIN Black 550W|K||||B089PZCB7X|550|ATX||N|140
+Apevia Galaxy 1000W Gold|K||||B0941WP4XB|1000|ATX|Gold|S|160
+Apevia Galaxy 650W Gold|K||||B094278HKG|650|ATX|Gold|S|160
+Apevia Galaxy Black 850W Gold|K||||B094282KV4|850|ATX|Gold|S|160
+Apevia Premier 650W Gold|K||||B09425ZHVZ|650|ATX|Gold|S|160
+Apevia Prestige Black 1000W Gold|K||||B08XMZSK3W|1000|ATX|Gold|N|160
+Apevia Prestige Black 600W Gold|K||||B07NWZQX1J|600|ATX|Gold|N|160
+Apevia Prestige Black 800W Gold|K||||B07NWZZXHQ|800|ATX|Gold|N|160
+Apevia Prestige White 600W Gold|W||||B0D1HDXC7W|600|ATX|Gold|N|160
+Apevia Signature Black 1050W Bronze|K||||B0741RKRY5|1050|ATX|Bronze|S|160
+Apevia-ES700-RGB Black 700W|K||||B08ZBT29WY|700|ATX||S|160
+Apevia-PR850W PCIE5.0 850W Gold|K||||B0BTK946JB|850|ATX|Gold|N|158
+Apex AG-M Black 750W Gold|K||||B0B1QBT9YN|750|ATX|Gold|F|160
+Apex AG-M Black 850W Gold|K||||B075XGBBBS|850|ATX|Gold|F|160
+Apex AL-A400ATX 400W|||||B00008ZPNA|400|ATX||N|140
+ARESGAME AGK Black / Red 850W Gold|KR||||B09BNBWSWJ|850|ATX|Gold|F|140
+ARESGAME AGT Black 1000W Gold|K||||B0BDKRZM62|1000|ATX|Gold|F|140
+ARESGAME AGV 650W Bronze|K||||B0B4MVDRX4|650|ATX|Bronze|N|140
+ARESGAME AGV 750W Bronze|K||||B0B4N4T8VW|750|ATX|Bronze|S|140
+ARESGAME AGV Black 500W Bronze|K||||B0BDCKFJJT|500|ATX|Bronze|N|140
+ASRock Challenger Black 650W Gold|K||||B0DG9V1ZTQ|650|ATX|Gold|N|140
+ASRock Challenger CL-550B Black 550W Bronze|K||||B0DG9TJZ3Y|550|ATX|Bronze|N|140
+ASRock Challenger CL-650B Black 650W Bronze|K||||B0DNNZ87NS|650|ATX|Bronze|N|140
+ASRock Challenger CL-750B Black 750W Bronze|K||||B0DNNYV42R|750|ATX|Bronze|N|140
+ASRock Challenger CL-750G Black 750W Gold|K||||B0DNNH1Q1K|750|ATX|Gold|N|140
+ASRock Challenger CL-850G Black 850W Gold|K||||B0DNNKX2S8|850|ATX|Gold|N|140
+ASRock Phantom Gaming PG-1000G Black 1000W Gold|K||||B0DNNTT6NX|1000|ATX|Gold|F|150
+ASRock Phantom Gaming PG-1300G Black 1300W Gold|K||||B0DNNY5C8M|1300|ATX|Gold|F|180
+ASRock Phantom Gaming PG-1600G Black 1600W Gold|K||||B0DNNZ9G46|1600|ATX|Gold|F|180
+ASRock Phantom Gaming PG-750G Black 750W Gold|K||||B0DG78SHF2|750|ATX|Gold|F|150
+ASRock Phantom Gaming PG-850G Black 850W Gold|K||||B0DNNVCV9F|850|ATX|Gold|F|150
+ASRock Steel Legend SL-1000G Black 1000W Gold|K||||B0DNL6G97H|1000|ATX|Gold|F|150
+ASRock Steel Legend SL-1000GW White 1000W Gold|W||||B0DNLPGGDT|1000|ATX|Gold|F|150
+ASRock Steel Legend SL-650G 650W Gold|K||||B0DG9ZZ44S|650|ATX|Gold|F|150
+ASRock Steel Legend SL-750G Black 750W Gold|K||||B0DNKVQR6V|750|ATX|Gold|F|150
+ASRock Steel Legend SL-850G Black 850W Gold|K||||B0DNLDJJ96|850|ATX|Gold|F|150
+ASRock Steel White 850W Gold|W||||B0DGB1HF7C|850|ATX|Gold|F|150
+ASRock Taichi TC-1300T Black / Silver 1300W Titanium|KG||||B0DG7612X3|1300|ATX|Titanium|F|180
+ASRock Taichi TC-1650T Black / Silver 1650W Titanium|KG||||B0DNLP39SR|1650|ATX|Titanium|F|180
+ASUS Prime AP-750G White / Black 750W Gold|WK||||B0CPR1FR7H|750|ATX|Gold|F|150
+ASUS Prime AP-850G White / Black 850W Gold|WK||||B0CPR29L4K|850|ATX|Gold|F|150
+ASUS ROG STRIX 1000G Black 1000W Gold|K||||B08HKW637R|1000|ATX|Gold|F|160
+ASUS ROG STRIX 1200P Gaming 1200W Platinum|KG||||B0DJ1SW3S1|1200|ATX|Platinum|F|160
+ASUS ROG Strix Aura Edition 750W Gold|K||||B0BPM8PHDY|750|ATX|Gold|F|180
+ASUS ROG Strix Aura Edition Black 1000W Gold|K||||B0CCG8S1VL|1000|ATX|Gold|F|180
+ASUS ROG Strix Aura Edition Black 1200W Gold|K||||B0C65T6F8N|1200|ATX|Gold|F|180
+ASUS ROG Strix Aura Edition Black 850W Gold|K||||B0BPM6JXZJ|850|ATX|Gold|F|180
+ASUS ROG Strix Aura Edition White Aura Edition 1000W Gold|W||||B0D38H1L99|1000|ATX|Gold|F|180
+ASUS ROG Strix Black / Red 550W Gold|KR||||B08461YPSD|550|ATX|Gold|F|160
+ASUS ROG Strix Black / Red 750W Gold|KR||||B07YXKMGX7|750|ATX|Gold|F|160
+ASUS ROG Strix Black 1000W Platinum|K||||B09T9NQZY7|1000|ATX|Platinum|F|150
+ASUS ROG Strix White 850W Gold|W||||B08BX7JXC3|850|ATX|Gold|F|160
+ASUS ROG THOR P2 EVA Edition 1000W Platinum Black / Silver|KGR||||B0BB6BJW27|1000|ATX|Platinum|F|190
+ASUS ROG Thor P3 Hatsune Miku Edition Blue / Pink 1200W Platinum|BP||||B0FWDSTSDL|1200|ATX|Platinum|F|190
+ASUS ROG-STRIX-850G 850W Gold|K||||B08BPLJQMP|850|ATX|Gold|F|160
+ASUS TUF Gaming B Black 450W Bronze|K||||B08SC2ZYY4|450|ATX|Bronze|N|150
+ASUS TUF Gaming B Black 550W Bronze|K||||B08MV9694K|550|ATX|Bronze|N|150
+ASUS TUF Gaming Black 650B 650W Bronze|K||||B08MV7FBPS|650|ATX|Bronze|N|150
+ASUS TUF Gaming Black 750W Bronze|K||||B08SBY73C2|750|ATX|Bronze|N|150
+Athena Power APOLLO 600 Black SFX 600W Bronze|K||||B073JXZSCM|600|SFX|Bronze|N|130
+Azza ARGB 650W Bronze|K||||B084RWV5R8|650|ATX|Bronze|N|165
+Azza PSAZ-550W Black 550W Bronze|K||||B084RW7L6G|550|ATX|Bronze|N|165
+Azza PSAZ-650W Black 650W Bronze|K||||B0BVKXD1VB|650|ATX|Bronze|N|165
+Azza PSAZ-750W Black 750W Bronze|K||||B08P3269LQ|750|ATX|Bronze|N|165
+be quiet! Dark Power 12 Black 750W Titanium|K||||B08Y5GB5V4|750|ATX|Titanium|F|175
+be quiet! Dark Power 12 Black 850W Titanium|K||||B08XXXVCS2|850|ATX|Titanium|F|175
+be quiet! Dark Power 13 Black 750W Titanium|K||||B0BV6FSFL9|750|ATX|Titanium|F|175
+be quiet! Dark Power Pro 11 650W Platinum|S||||B06W51YGX5|650|ATX|Platinum|S|180
+be quiet! Dark Power Pro 12 Black 1200W Titanium|K||||B08HGQKBQZ|1200|ATX|Titanium|F|200
+be quiet! Dark Power Pro 12 Black 1500W Titanium|K||||B08HGVZXLP|1500|ATX|Titanium|F|200
+be quiet! Dark Power Pro 13 1600W Titanium|K||||B0C6FY4JXF|1600|ATX|Titanium|F|200
+be quiet! Dark Power Pro 13 Black 1300W Titanium|K||||B0C6FYQC81|1300|ATX|Titanium|F|200
+be quiet! Power Zone 2 1000W Platinum|K||||B0DVJNVW8P|1000|ATX|Platinum|F|160
+be quiet! Power Zone 2 750W Platinum|K||||B0DVJGSK2W|750|ATX|Platinum|F|160
+be quiet! Power Zone 2 Black 850W Platinum|K||||B0DVJNMCR1|850|ATX|Platinum|F|160
+be quiet! Pure Black 1000W Gold|K||||B09V4M84NS|1000|ATX|Gold|F|160
+be quiet! Pure Power 11 500W Gold|K||||B07JJH9XLP|500|ATX|Gold|N|150
+be quiet! Pure Power 11 550W Gold|K||||B0948R8MZB|550|ATX|Gold|F|165
+be quiet! Pure Power 11 650W Gold|K||||B0948R8Y9F|650|ATX|Gold|F|165
+be quiet! Pure Power 11 750W Gold|K||||B0948RJG1C|750|ATX|Gold|F|165
+be quiet! Pure Power 11 Black 400W Gold|K||||B07JJKPNRH|400|ATX|Gold|N|150
+be quiet! Pure Power 11 Black 600W Gold|K||||B07JJL3QRG|600|ATX|Gold|N|150
+be quiet! Pure Power 11 Black 850W Gold|K||||B09V43FNX6|850|ATX|Gold|F|160
+be quiet! Pure Power 11 CM 700W Gold|K||||B07JJ76PFM|700|ATX|Gold|S|160
+be quiet! Pure Power 12 Black 1000W Gold|K||||B0DLHB1QVR|1000|ATX|Gold|N|160
+be quiet! Pure Power 12 Black 650W Gold|K||||B0DLH776YJ|650|ATX|Gold|N|160
+be quiet! Pure Power 12 Black 750W Gold|K||||B0DLH798TM|750|ATX|Gold|N|160
+be quiet! Pure Power 12 Black 850W Gold|K||||B0DLH73G3W|850|ATX|Gold|N|160
+be quiet! Pure Power 12 M 1200W Gold|K||||B0C6F2LM22|1200|ATX|Gold|F|160
+be quiet! Pure Power 12 M 750W Gold|K||||B0BVXYF78D|750|ATX|Gold|F|160
+be quiet! Pure Power 12 M Black 1000W Gold|K||||B0BVYCXQY4|1000|ATX|Gold|F|160
+be quiet! Pure Power 12 M Black 550W Gold|K||||B0BVXTHGGN|550|ATX|Gold|F|160
+be quiet! Pure Power 12 M Black 650W Gold|K||||B0BVYGNLM7|650|ATX|Gold|F|160
+be quiet! Pure Power 12 M Black 850W Gold|K||||B0BVY62M5F|850|ATX|Gold|F|160
+be quiet! Pure Power 13 M Black 750W Gold|K||||B0FBX9VS3B|750|ATX|Gold|F|160
+be quiet! Pure Power 9 CM Black 600W Bronze|K||||B07V5MHC17|600|ATX|Bronze|S|140
+be quiet! SFX L Power Black SFX 500W Gold|K||||B07MCGSFN9|500|SFX|Gold|F|130
+be quiet! SFX L Power Black SFX 600W Gold|K||||B07MT3VFMB|600|SFX|Gold|F|130
+be quiet! SFX Power 3 Black 450W Bronze|K||||B0937H4WJW|450|SFX|Bronze|N|100
+be quiet! Straight Power 11 1000W Gold|D||||B078WZSN2W|1000|ATX|Gold|F|170
+be quiet! Straight Power 11 450W Gold|D||||B078X22YBS|450|ATX|Gold|F|160
+be quiet! Straight Power 11 550W Gold|D||||B07CX3225B|550|ATX|Gold|F|160
+be quiet! Straight Power 11 650W Gold|D||||B07CX2MR8H|650|ATX|Gold|F|160
+be quiet! Straight Power 11 650W, BN618, Gold|D||||B085WW5WJH|650|ATX|Gold|F|160
+be quiet! Straight Power 11 850W Gold|D||||B078X22YBR|850|ATX|Gold|F|170
+be quiet! Straight Power 12 1500 W Platinum|K||||B0CC8JMDVH|1500|ATX|Platinum|F|180
+be quiet! Straight Power 12 Black 1000W Platinum|K||||B0CC821H5S|1000|ATX|Platinum|F|160
+be quiet! System Power 10 550W Bronze|K||||B0BJVMJ887|550|ATX|Bronze|N|140
+be quiet! System Power 10 750W Bronze|K||||B0BJVPWRXY|750|ATX|Bronze|N|140
+be quiet! System Power 10 Black 450W Bronze|K||||B0BJVKGCDP|450|ATX|Bronze|N|140
+be quiet! System Power 10 Black 650W Bronze|K||||B0BJVL2PWD|650|ATX|Bronze|N|140
+be quiet! System Power 10 Black 850W Gold|K||||B0BJVKQVCF|850|ATX|Gold|N|160
+be quiet! System Power 9 500 CM Black 500W Bronze|K||||B07V8RNCH6|500|ATX|Bronze|S|140
+be quiet! System Power 9 Black 700W Bronze|K||||B07V6MCGG5|700|ATX|Bronze|S|140
+be quiet! System Power 9 CM 400W Bronze|K||||B07V2D48JF|400|ATX|Bronze|S|140
+BitFenix BFG GOLD ATX3.0 Black 750W Gold|K||||B0C8STPNY8|750|ATX|Gold|F|140
+BitFenix BFG GOLD ATX3.0 Black 850W Gold|K||||B0C8SSVQYD|850|ATX|Gold|F|140
+Chieftec ATMOS Black 750W Gold|K||||B0CLWJ2SX6|750|ATX|Gold|F|140
+Chieftec ATMOS Black 850W Gold|K||||B0CLWKDH4M|850|ATX|Gold|F|140
+Chieftec Polaris Black 1050W Gold|K||||B08VGZZCKR|1050|ATX|Gold|F|160
+Chieftec Vega Black / Blue 750W Gold|KB||||B0F2G2M4SL|750|ATX|Gold|N|150
+Chieftec Vega M Black / Blue 750W Gold|KB||||B0F2GQBD7F|750|ATX|Gold|F|150
+Chieftec Vita 850W Bronze|KB||||B0DBVGFX9V|850|ATX|Bronze|N|140
+Chieftec Vita Black / Blue 750W Bronze|KB||||B0DBVG96X5|750|ATX|Bronze|N|140
+Chieftec Vita SM3 Black / Blue 850W Bronze|KB||||B0FFLJ5WXG|850|ATX|Bronze|S|140
+Cooler Master Elite 400 V3 400W|K||||B07B6Q4B3M|400|ATX||N|140
+Cooler Master Elite V3 Black 500W|K||||B07CZ1LY3K|500|ATX||N|140
+Cooler Master Elite V3 Black 600W|K||||B07BDPXVMF|600|ATX||N|140
+Cooler Master G600 Black 600W Gold|K||||B09HZD4MXK|600|ATX|Gold|N|140
+Cooler Master G700 Black 700W Gold|K||||B09HZFCFKY|700|ATX|Gold|N|140
+Cooler Master G800 Black 800W Gold|K||||B09JPKXGH5|800|ATX|Gold|N|140
+Cooler Master M2000 Black 2000W Platinum|K||||B09BHPYZ9H|2000|ATX|Platinum|F|180
+Cooler Master MasterWatt 550 550 W Bronze|WM||||B074ZDLGMK|550|ATX|Bronze|S|140
+Cooler Master MasterWatt 650 W Bronze (MPX-6501-AMAAB-US)|WM||||B074ZKXM72|650|ATX|Bronze|S|139
+Cooler Master MasterWatt 750W Bronze|K||||B074ZLQZH6|750|ATX|Bronze|S|140
+Cooler Master MWE Black 700W|K||||B07RWJMQW9|700|ATX||N|140
+Cooler Master MWE Bronze 500W Bronze|K||||B074ZDLGM3|500|ATX|Bronze|N|140
+Cooler Master MWE Bronze V2 450W Bronze|K||||B08GTF8224|450|ATX|Bronze|N|140
+Cooler Master MWE Bronze V2 750W Bronze|K||||B07RZM3P3S|750|ATX|Bronze|N|140
+Cooler Master MWE Bronze V2 Black 550W Bronze|K||||B08H5QR9FL|550|ATX|Bronze|N|140
+Cooler Master MWE Bronze V2 Black 600W Bronze|K||||B07S1PRCKP|600|ATX|Bronze|N|140
+Cooler Master MWE Bronze V2 Black 650W Bronze|K||||B07S2SRLX7|650|ATX|Bronze|N|140
+Cooler Master MWE Gold 650 V2, 650W, Gold Efficiency, 2 EPS Connectors, 120mm|D||||B08M9DQN8Q|650|ATX|Gold|F|140
+Cooler Master MWE Gold 850 V3 850W Gold|K||||B0D68VH8DR|850|ATX|Gold|F|160
+Cooler Master MWE Gold Black 550W Gold|K||||B07DVLFK78|550|ATX|Gold|F|160
+Cooler Master MWE Gold Black 650W Gold|K||||B07JFLBN3K|650|ATX|Gold|F|160
+Cooler Master MWE Gold V2 1250W Gold|K||||B09HLD1PF6|1250|ATX|Gold|F|180
+Cooler Master MWE Gold V2 850W Gold|K||||B08M9M6DB9|850|ATX|Gold|F|160
+Cooler Master MWE Gold V2 ATX3.0 1050W Gold|K||||B0BVRTCD7M|1050|ATX|Gold|F|180
+Cooler Master MWE Gold V2 ATX3.0 1250W Gold|K||||B0BVRS87FL|1250|ATX|Gold|F|180
+Cooler Master MWE Gold V3 Black 750W Gold|K||||B0D68TLYKR|750|ATX|Gold|F|160
+Cooler Master MWE White V2 230V Black 650W|K||||B083LBPS4K|650|ATX||N|140
+Cooler Master V Platinum V2 Black / Purple 1600W Platinum|KV||||B0D3T16NVZ|1600|ATX|Platinum|F|160
+Cooler Master V SFX 1100W Platinum|K||||B0BTQN4Q13|1100|SFX|Platinum|F|100
+Cooler Master V SFX 850W Gold|K||||B0CFCZYC2Q|850|SFX|Gold|F|100
+Cooler Master V SFX Platinum 1300W Platinum|K||||B0BS9WKYJP|1300|SFX|Platinum|F|100
+Cooler Master V1300 Platinum Black 1300W Platinum|K||||B07NQT1FBT|1300|ATX|Platinum|F|201
+Cooler Master V550 SFX 550W Gold|K||||B08LP6LPQN|550|SFX|Gold|F|100
+Cooler Master V550 V2 White 550W Gold|W||||B08G38N88V|550|ATX|Gold|F|160
+Cooler Master V650 650W Gold|D||||B0185C5XXS|650|ATX|Gold|F|140
+Cooler Master V650 SFX 650W Gold|K||||B00FBBQERG|650|SFX|Gold|F|100
+Cooler Master V650 V2 White 650W Gold|W||||B08FKRZ2SK|650|ATX|Gold|F|160
+Cooler Master V750 Gold V2 Black 750W Gold|K||||B08FJHF9RG|750|ATX|Gold|F|160
+Cooler Master V750 SFX 750W Gold|W||||B08DCRW8C4|750|SFX|Gold|F|100
+Cooler Master V850 SFX GOLD 850W Gold|K||||B08LP6WS35|850|SFX|Gold|F|100
+Cooler Master V850 V2 White 850W Gold|W||||B00FZSIALI|850|ATX|Gold|F|160
+Cooler Master X Silent Edge Platinum Fanless 850W Platinum|K||||B0D62X3Y39|850|ATX|Platinum|F|180
+Cooler Master XG750 Plus 750W Platinum|K||||B09WP6CC23|750|ATX|Platinum|F|160
+Cooler Master XG850 Plus 850W Platinum|K||||B09WPBD741|850|ATX|Platinum|F|160
+CoolMax CL-500B 500W|||||B002PZTIV0|500|ATX||N|160
+CoolMax CL-700B 700W|||||B002R04DMW|700|ATX||N|160
+CoolMax CUG-950B 950W|||||B001BTWJYE|950|ATX||F|160
+CoolMax I-500 500W|||||B0081H7EDK|500|ATX||N|143
+CoolMax RM-1000B 1000W|||||B003AVMYGY|1000|ATX||N|142
+CoolMax V-400 400W|||||B000BKBVT8|400|ATX||N|142
+CoolMax ZX-500 500W|||||B0075WFDYO|500|ATX||N|165
+CoolMax ZX-600 600W|||||B0075WFE3Y|600|ATX||N|165
+CoolMax ZX-700 700W|||||B0075WFEAM|700|ATX||N|165
+Corsair AX1000 1000W Titanium|GK||||B07M9TP7VM|1000|ATX|Titanium|F|170
+Corsair AX1200 1200W Gold|D||||B003PJ6QVU|1200|ATX|Gold|F|185
+Corsair AX1200i 1200W Platinum|S||||B008Q7HUR0|1200|ATX|Platinum|F|200
+Corsair AX1500i 1500W Titanium|G||||B00MFJ4OBA|1500|ATX|Titanium|F|225
+Corsair AX1600i 1600W Titanium|G||||B0787G1Z74|1600|ATX|Titanium|F|200
+Corsair AX650 650W Gold|D||||B00539M628|650|ATX|Gold|F|160
+Corsair AX760 760W Platinum|S||||B00A0HZMEM|760|ATX|Platinum|F|160
+Corsair AX850 850W Gold|D||||B003PJ6QW4|850|ATX|Gold|F|160
+Corsair CV450 Black 450W Bronze|K||||B07YVVXYFN|450|ATX|Bronze|N|125
+Corsair CV650 Black 650W Bronze|K||||B0838YDBP3|650|ATX|Bronze|N|125
+Corsair CX (2023) 750W Bronze|K||||B0CQMJN49P|750|ATX|Bronze|N|125
+Corsair CX (2023) Black 550W Bronze|K||||B0CQMQY2V2|550|ATX|Bronze|N|125
+Corsair CX (2023) Black 650W Bronze|K||||B0CQMSTN94|650|ATX|Bronze|N|125
+Corsair CX450 (2017) 450W Bronze|M||||B01MTZ96RU|450|ATX|Bronze|N|140
+Corsair CX450M (2015) 450W Bronze|M||||B01B72VXE6|450|ATX|Bronze|S|140
+Corsair CX500 500W Bronze|M||||B0092ML0MY|500|ATX|Bronze|N|139
+Corsair CX500M 500W Bronze|M||||B00ALK3HF4|500|ATX|Bronze|S|140
+Corsair CX550 (2017) 550W Bronze|M||||B01MRW2K79|550|ATX|Bronze|N|140
+Corsair CX550M 550W Bronze|M||||B01B72W0A2|550|ATX|Bronze|S|140
+Corsair CX600 600W Bronze|M||||B0092ML0OC|600|ATX|Bronze|N|139
+Corsair CX600M 600W Bronze|M||||B00ALYOPSS|600|ATX|Bronze|S|140
+Corsair CX650 (2017) 650W Bronze|M||||B01MRW2K7E|650|ATX|Bronze|N|140
+Corsair CX650M Black (2021) 650W Bronze|K||||B093NTQJSF|650|ATX|Bronze|S|140
+Corsair CX750 (2017) 750W Bronze|M||||B01N9KIFWF|750|ATX|Bronze|N|160
+Corsair CX750F Black 750W Bronze|K||||B08FVCD21D|750|ATX|Bronze|F|140
+Corsair CX750M (2021) 750W Bronze|K||||B093ND8LML|750|ATX|Bronze|S|140
+Corsair CX750M V2 (2017 Edition) Black / White 750W Bronze|KW||||B078M6D5CJ|750|ATX|Bronze|S|140
+Corsair CXM 750W Bronze|M||||B00ALK3KEM|750|ATX|Bronze|S|160
+Corsair HX1000 1000W Platinum|S||||B01N5NWKHH|1000|ATX|Platinum|F|180
+Corsair HX1000i (2022) Black 1000W Platinum|K||||B0B3S8HR8M|1000|ATX|Platinum|F|180
+Corsair HX1000i 1000W Platinum|S||||B00M2UINT6|1000|ATX|Platinum|F|180
+Corsair HX1200 Platinum 1200W Platinum|S||||B01MZ8A8NW|1200|ATX|Platinum|F|200
+Corsair HX1200i (2024) 1200W Platinum|K||||B0CTR6PK19|1200|ATX|Platinum|F|200
+Corsair HX1200i 1200W Platinum|S||||B00U6GTONM|1200|ATX|Platinum|F|200
+Corsair HX1500i (2022) Black 1500W Platinum|K||||B0B3S8GMCK|1500|ATX|Platinum|F|200
+Corsair HX1500i (2023) Black 1500W Platinum|K||||B0BZ1JPSF7|1500|ATX|Platinum|F|180
+Corsair HX1500i (2025) Black 1500W Platinum|K||||B0F1NGKBK3|1500|ATX|Platinum|F|200
+Corsair HX750 Platinum 750W Platinum|S||||B01N6PEBNL|750|ATX|Platinum|F|180
+Corsair HX850 Platinum 850W Platinum|S||||B01NARQ2QU|850|ATX|Platinum|F|180
+Corsair HX850i 850W Platinum|S||||B00M2UIXX2|850|ATX|Platinum|F|180
+Corsair RM1000 1000W Gold|D||||B00EB7UIZU|1000|ATX|Gold|F|180
+Corsair RM1000e (2023) Black 1000W Gold|K||||B0BYQHWJXC|1000|ATX|Gold|F|140
+Corsair RM1000e Black 1000W Gold|K||||B0B7237XFJ|1000|ATX|Gold|F|140
+Corsair RM1000x (2021) 1000W Gold|K||||B08R5PH1VY|1000|ATX|Gold|F|180
+Corsair RM1000x 1000W Gold|D||||B015YEI7LK|1000|ATX|Gold|F|180
+Corsair RM1000x SHIFT Side Interface 1000W Gold|W||||B0CWLV29D7|1000|ATX|Gold|N|160
+Corsair RM1200e 1200W Gold|K||||B0DXVPBJJ2|1200|ATX|Gold|F|150
+Corsair RM1200x SHIFT Side Interface 1200W Gold|K||||B0BP88MYM4|1200|ATX|Gold|N|180
+Corsair RM1200x SHIFT Side Interface 1200W Gold|W||||B0CWLV1635|1200|ATX|Gold|N|160
+Corsair RM550x 550W Gold|D||||B079HGL413|550|ATX|Gold|F|160
+Corsair RM650 (2019) 650W Gold|K||||B07RFZPN8G|650|ATX|Gold|F|160
+Corsair RM650 Black 650W Gold|K||||B093NGBKKD|650|ATX|Gold|F|160
+Corsair RM650x 650W Gold|D||||B015YEIBJ8|650|ATX|Gold|F|160
+Corsair RM650x 650W Gold|KG||||B079H6111J|650|ATX|Gold|F|160
+Corsair RM750 (2019) Black 750W Gold|K||||B07RF237B1|750|ATX|Gold|F|160
+Corsair RM750 750W Gold|K||||B093NL61FB|750|ATX|Gold|F|160
+Corsair RM750 White / Black 750W Gold|WK||||B093R3HVCK|750|ATX|Gold|F|160
+Corsair RM750e (2022) 750W Gold|K||||B0BN234QRZ|750|ATX|Gold|F|140
+Corsair RM750e (2023) 750W Gold|K||||B0BYR1BXC6|750|ATX|Gold|F|140
+Corsair RM750x (2018) 750W Gold|K||||B079HGN5QS|750|ATX|Gold|F|160
+Corsair RM750x (2021) Black 750W Gold|K||||B08R5W27JS|750|ATX|Gold|F|160
+Corsair RM750x 750W Gold|D||||B015YEI9NQ|750|ATX|Gold|F|180
+Corsair RM750x SHIFT White Side Interface 750W Gold|W||||B0CWLTQD5K|750|ATX|Gold|N|160
+Corsair RM750x White (2018) 750W Gold|WK||||B07JHRLXWG|750|ATX|Gold|F|150
+Corsair RM850 Black 850W Gold|K||||B0974WJY2Y|850|ATX|Gold|F|160
+Corsair RM850e (2022) Black 850W Gold|K||||B0B7XM98VK|850|ATX|Gold|F|140
+Corsair RM850e Black 850W Gold|K||||B0BYQPH5J3|850|ATX|Gold|F|140
+Corsair RM850x (2018) 850W Gold|WK||||B07JWT8YV3|850|ATX|Gold|F|150
+Corsair RM850x (2018) Black 850W Gold|K||||B079H5WNXN|850|ATX|Gold|F|160
+Corsair RM850x 850W Gold|D||||B015YEI8JG|850|ATX|Gold|F|180
+Corsair RM850x Black 850W Gold|K||||B08R5JPTMZ|850|ATX|Gold|F|160
+Corsair RM850x SHIFT Side Interface 850W Gold|W||||B0CWLWGM67|850|ATX|Gold|N|160
+Corsair SF Series SF600 CP-9020182-NA 600 W SFX PLATINUM Full|WS||||B01CGI5M24|600|SFX|Platinum|F|100
+Corsair SF1000L Black SFX 1000W Gold|K||||B0BW9TG9ZY|1000|SFX|Gold|F|130
+Corsair SF450 (2016) SFX Black 450W Gold|K||||B01CGGOXWQ|450|SFX|Gold|F|100
+Corsair SF850L Black SFX 850W Gold|K||||B0BW9SV8HQ|850|SFX|Gold|F|130
+Corsair TX-M Series TX550M CP-9020133-NA/RF 550 W ATX12V v2.4 / EPS 2.92 GOLD|WD||||B01MSEYY23|550|ATX|Gold|S|140
+Corsair TX650 650W|||||B000X24ISU|650|ATX||N|150
+Corsair TX650M Gold 650W Gold|D||||B01N18J52E|650|ATX|Gold|S|140
+Corsair TX750 750W|||||B000X2677A|750|ATX||N|150
+Corsair TX750 V2 750W Bronze|M||||B004MYFODI|750|ATX|Bronze|N|160
+Corsair TX750M Gold 750W Gold|D||||B00FZLD2O0|750|ATX|Gold|S|140
+Corsair TX850M Gold 850W Gold|D||||B01N5WW9GQ|850|ATX|Gold|S|160
+Corsair Vengeance 750M 750W Silver|S||||B07F7X53NC|750|ATX|Silver|S|140
+Corsair VS500 (2020) Black 500W Bronze|K||||B08FNYM6T2|500|ATX|Bronze|N|125
+Corsair VS500 500W|||||B01N2HRRH4|500|ATX||N|140
+Corsair VS550 (2018) 550W|||||B078XXNC3J|550|ATX||N|125
+Corsair VS600 (2020) Black 600W Bronze|K||||B08FNLGGQ2|600|ATX|Bronze|N|125
+Corsair VS650 (2018) 650W|||||B078HJ2RCW|650|ATX||N|125
+Cougar GEX 850W Gold|K||||B08DF7892F|850|ATX|Gold|F|160
+Cougar GEX Black 1050W Gold|K||||B0993VVFJH|1050|ATX|Gold|F|180
+Cougar POLAR 1200W Platinum|W||||B0B3DGC4ZT|1200|ATX|Platinum|F|180
+Cougar VTE Black 600W Bronze|K||||B071RV6FPX|600|ATX|Bronze|N|150
+CV Series CV650 - 650 Watt Bronze|M||||B08MBBQBRB|650|ATX|Bronze|N|125
+DeepCool DA500 Black / Gold 500W Bronze|KD||||B00N2QIML8|500|ATX|Bronze|N|140
+DeepCool DA600N Black 600W Bronze|K||||B01N6NXK9Q|600|ATX|Bronze|N|140
+DeepCool DQ-M-V2L Black / Green 850W Gold|KN||||B089K8DDSS|850|ATX|Gold|F|160
+DeepCool DQ750-M-V2L Black / Green 750W Gold|KN||||B089KC4V63|750|ATX|Gold|F|160
+DeepCool PF400 Black 230V 400W|K||||B005UFIVPQ|400|ATX||N|140
+DeepCool PF550 Black 230V 550W|K||||B09PQD3VS5|550|ATX||N|140
+DeepCool PF600 Black 230V 600W|K||||B0B21WT35Z|600|ATX||N|140
+DeepCool PF650 Black 230V 650W|K||||B09PQGJ1ZP|650|ATX||N|140
+DeepCool PF700 Black 230V 700W|K||||B0B21XYZRM|700|ATX||N|140
+DeepCool PK550D Black 550W Bronze|K||||B09TSRJ85N|550|ATX|Bronze|N|140
+DeepCool PK650D Black 650W Bronze|K||||B09TSQ4PQT|650|ATX|Bronze|N|140
+DeepCool PK750D Black 750W Bronze|K||||B09TSRCJTH|750|ATX|Bronze|N|140
+DeepCool PM750D Black 750W Gold|K||||B09Y5M2422|750|ATX|Gold|N|140
+DeepCool PM850D 850W Gold|K||||B09Y5LRPKZ|850|ATX|Gold|N|140
+DeepCool PQ1000M Black 1000W Gold|K||||B09Y5LS58G|1000|ATX|Gold|F|140
+DeepCool PQ650M 650W Gold|K||||B005VBGRZK|650|ATX|Gold|F|140
+DeepCool PQ750M Black 750W Gold|K||||B09Y5LMRZL|750|ATX|Gold|F|140
+DeepCool PQ850M 850W Gold|K||||B09Y5LJ63M|850|ATX|Gold|F|140
+DeepCool PX1000G Black 1000W Gold|K||||B0BRXWWTBX|1000|ATX|Gold|F|160
+DeepCool PX1200G 1200W Gold|K||||B0BRXTBXJD|1200|ATX|Gold|F|160
+DeepCool PX850G Black 850W Gold|K||||B0C84GQCX6|850|ATX|Gold|F|160
+DeepCool PX850G White 850W Gold|W||||B0CHHQT9L1|850|ATX|Gold|F|160
+ENDORFY Supremo FM5 Black 750W Gold|K||||B0BM4R2Q9V|750|ATX|Gold|F|140
+ENDORFY Vero L5 600W Bronze|K||||B0BXGZLWKH|600|ATX|Bronze|N|140
+ENDORFY Vero L5 Black 500W Bronze|K||||B0C65Q8D19|500|ATX|Bronze|N|140
+Enermax CYBERBRON Black / Silver 600W Bronze|KG||||B08K1TH6HT|600|ATX|Bronze|N|140
+Enermax MAXREVO SLI 1350W Gold|KD||||B0051VVU6G|1350|ATX|Gold|F|180
+Enermax Revolution D.F. 12 850W Gold|W||||B0CWPWM4Y9|850|ATX|Gold|F|122
+Enermax Revolution D.F. 12 Black 850W Gold|K||||B0CWPY6JN4|850|ATX|Gold|F|122
+Enermax REVOLUTION D.F. 2 1050W Gold|K||||B0BYBQGR9S|1050|ATX|Gold|F|140
+Enermax REVOLUTION D.F. 2 1200W Gold|K||||B0BYB75CYX|1200|ATX|Gold|F|140
+Enermax REVOLUTION D.F. 2 850W Gold|K||||B0BVTBT25B|850|ATX|Gold|F|140
+Enermax Revolution D.F. 650W Gold|K||||B07PB67ZS7|650|ATX|Gold|F|160
+Enermax Revolution D.F. Black / Silver 750W Gold|KG||||B07P6SJJN6|750|ATX|Gold|F|160
+Enermax Revolution D.F. Black / Silver 850W Gold|KG||||B07P7XLVJG|850|ATX|Gold|F|160
+Enermax Revolution D.F. X 1200W Gold|K||||B0C9LB2S1Q|1200|ATX|Gold|F|140
+Enermax Revolution D.F. X Black 1050W Gold|K||||B0C9L3259S|1050|ATX|Gold|F|140
+Enermax Revolution D.F. X Black 1350W Gold|K||||B0CQZ97R7Z|1350|ATX|Gold|F|170
+Enermax Revolution D.F. X Black 850W Gold|K||||B0C9L8YDN1|850|ATX|Gold|F|140
+Enermax REVOLUTION III Black / Gold 1000W Gold|KD||||B0DT2YZ775|1000|ATX|Gold|F|140
+Enermax REVOLUTION III Black / Gold 650W Gold|KD||||B0DT29S761|650|ATX|Gold|F|140
+Enermax REVOLUTION III Black / Gold 750W Gold|KD||||B0DSLRQYF8|750|ATX|Gold|F|140
+Enermax REVOLUTION III Black / Gold 850W Gold|KD||||B0DT2DVGFR|850|ATX|Gold|F|140
+Enermax REVOLUTION SFX Black 650W Gold|K||||B01MS0A71O|650|SFX|Gold|F|100
+EVGA 1000 GQ 1000W Gold|D||||B017ICWP82|1000|ATX|Gold|S|180
+EVGA 400 N1 400W|||||B00LV8TZAG|400|ATX||N|140
+EVGA 450 BR 450W Bronze|M||||B07DTP6SLJ|450|ATX|Bronze|N|140
+EVGA 450 BT 450 W Bronze|WM||||B01N9X3F8F|450|ATX|Bronze|N|142
+EVGA 450 W3 Black 450W|K||||B0B16GMLGN|450|ATX||N|140
+EVGA 460 BP Black 460W Bronze|K||||B08N3XBX19|460|ATX|Bronze|N|120
+EVGA 500 BA Black 500W Bronze|K||||B08BNLL2SJ|500|ATX|Bronze|N|140
+EVGA 500 BQ, BRONZE 500W, FDB Fan, 3 Year Warranty|M||||B01N3OAFHD|500|ATX|Bronze|S|140
+EVGA 500 GD Black 500W Gold|K||||B07WC79PPN|500|ATX|Gold|N|140
+EVGA 500 W1 500W|||||B00H33SFJU|500|ATX||N|139
+EVGA 550 B5 550W Bronze|K||||B084RGH8W4|550|ATX|Bronze|F|150
+EVGA 550 BP 550W Bronze|K||||B0B1S1PN6H|550|ATX|Bronze|N|120
+EVGA 600 B1 600W Bronze|M||||B00EON40CS|600|ATX|Bronze|N|139
+EVGA 600 BA Black 600W Bronze|K||||B08BNRGWXZ|600|ATX|Bronze|N|140
+EVGA 600 BQ 600W Bronze|M||||B01MTJTO2O|600|ATX|Bronze|S|140
+EVGA 600 BR 600W Bronze|M||||B07DTP6QKG|600|ATX|Bronze|N|140
+EVGA 600 GD 600W Gold|K||||B07W5WZCTR|600|ATX|Gold|N|140
+EVGA 600 W1 600W|||||B0160XJAQK|600|ATX||N|140
+EVGA 610 BP Black 610W Bronze|K||||B08N436KGR|610|ATX|Bronze|N|120
+EVGA 650 B5 Black 650W Bronze|K||||B084R9M19S|650|ATX|Bronze|F|150
+EVGA 650 BQ, BRONZE 650W, 5 Year Warranty, Includes FREE Power On Self Tester|M||||B01FYDU8X6|650|ATX|Bronze|S|165
+EVGA 650 GQ 650W Gold|D||||B017HA3SQ8|650|ATX|Gold|S|165
+EVGA 650 N1 650W|||||B01LYRXRDI|650|ATX||N|140
+EVGA 650BP Black 650W Bronze|K||||B0C65TTNS5|650|ATX|Bronze|N|120
+EVGA 700 BQ Black 700W Bronze|K||||B0877B3TJJ|700|ATX|Bronze|S|140
+EVGA 700 BR 700W Bronze|M||||B07DTP6MWS|700|ATX|Bronze|N|140
+EVGA 700 GD 700W Gold|K||||B07W956JBC|700|ATX|Gold|N|140
+EVGA 750 B5 750W Bronze|K||||B084R89CJ5|750|ATX|Bronze|F|150
+EVGA 750 BP Black 750W Bronze|K||||B0C2VHVW6D|750|ATX|Bronze|N|120
+EVGA 750 BQ 750W Bronze|M||||B01FYDUDJ0|750|ATX|Bronze|S|140
+EVGA 750 GQ 750W Gold|D||||B017HA3RGE|750|ATX|Gold|S|165
+EVGA 750 N1 750W|||||B01LZ3WDQG|750|ATX||N|140
+EVGA 850 B5 Black 850W Bronze|K||||B084R8FT1X|850|ATX|Bronze|F|150
+EVGA 850 BQ 850W Bronze|M||||B01FYDUCA0|850|ATX|Bronze|S|140
+EVGA 850 GQ 850W Gold|D||||B017HA3SO0|850|ATX|Gold|S|180
+EVGA GE 600W Gold|K||||B0C1ZX644C|600|ATX|Gold|N|140
+EVGA GE Black 500W Gold|K||||B0C1ZXGT67|500|ATX|Gold|N|140
+EVGA GE Black 700W Gold|K||||B0C1ZX7P1W|700|ATX|Gold|N|140
+EVGA GE Black 800W Gold|K||||B0C1ZXDZF2|800|ATX|Gold|N|140
+EVGA N1 550W|||||B01LYGJL0E|550|ATX||N|140
+EVGA SuperNOVA 1000 G3 1000W Gold|D||||B01LZ3SFB3|1000|ATX|Gold|F|150
+EVGA SuperNOVA 1000 G5 1000W Gold|KN||||B07WMTD41Z|1000|ATX|Gold|F|150
+EVGA SuperNOVA 1000 G6 1000W Gold|K||||B0997XYF3R|1000|ATX|Gold|F|140
+EVGA SuperNOVA 1000 G7 1000W Gold|KB||||B0B2J3B6KN|1000|ATX|Gold|F|130
+EVGA SuperNOVA 1000 GT 1000W Gold|K||||B09CRH8YPV|1000|ATX|Gold|F|150
+EVGA SuperNOVA 1000 P3 1000W Platinum|KG||||B09J5FC6CC|1000|ATX|Platinum|F|180
+EVGA SuperNOVA 1000 P5 1000W Platinum|BK||||B09C2QJ5W6|1000|ATX|Platinum|F|150
+EVGA SuperNOVA 1000 T2 1000W Titanium|G||||B018JYHGQE|1000|ATX|Titanium|F|180
+EVGA SuperNOVA 1000G XC Black 1000W Gold|K||||B0CD9TNG2C|1000|ATX|Gold|F|150
+EVGA SuperNOVA 1200 P2 1200W Platinum|S||||B00KYK1CKI|1200|ATX|Platinum|F|200
+EVGA SuperNOVA 1200 P3 1200W Platinum|KG||||B09GQM6CW3|1200|ATX|Platinum|F|180
+EVGA SuperNOVA 1300 G+ 1300W Gold|K||||B08DZY15CW|1300|ATX|Gold|F|200
+EVGA SuperNOVA 1300 G2 1300W Gold|D||||B00COIZTZM|1300|ATX|Gold|F|200
+EVGA SuperNOVA 1300 GT 1300W Gold|K||||B09JL3TWTF|1300|ATX|Gold|F|180
+EVGA SuperNOVA 1300 P+ 1300W Platinum|K||||B099816R9C|1300|ATX|Platinum|F|200
+EVGA SuperNOVA 1600 G+ 1600W Gold|K||||B08F1DKWX5|1600|ATX|Gold|F|200
+EVGA SuperNOVA 1600 G2 1600W Gold|D||||B00MMLUIE8|1600|ATX|Gold|F|220
+EVGA SuperNOVA 1600 P+ Black 1600W Platinum|K||||B09M9639VW|1600|ATX|Platinum|F|200
+EVGA SuperNOVA 1600 P2 1600W Platinum|S||||B00NJG61JQ|1600|ATX|Platinum|F|220
+EVGA SuperNOVA 1600 T2 1600W Titanium|G||||B00R33ZBQU|1600|ATX|Titanium|F|220
+EVGA SuperNOVA 450 GM SFX 450W Gold|K||||B07JFLNG3B|450|SFX|Gold|F|100
+EVGA SuperNOVA 550 G2 550W Gold|D||||B0106RDI3W|550|ATX|Gold|F|165
+EVGA SuperNOVA 550 GA 550W Gold|K||||B07WNXY6T5|550|ATX|Gold|F|150
+EVGA SuperNOVA 550 GM SFX 550W Gold|K||||B07JFLGGQ6|550|SFX|Gold|F|100
+EVGA SuperNOVA 650 G3 650W Gold|D||||B01LYGFRL6|650|ATX|Gold|F|150
+EVGA SuperNOVA 650 G6 650W Gold|K||||B08WJJQRGB|650|ATX|Gold|F|140
+EVGA SuperNOVA 650 GA 650W Gold|K||||B07WW1XK45|650|ATX|Gold|F|150
+EVGA SuperNOVA 650 GM SFX 650W Gold|K||||B07JG5M5TW|650|SFX|Gold|F|100
+EVGA SuperNOVA 650 GT, Gold 650W, Auto Eco Mode with FDB Fan, 7 Year|D||||B088SSX883|650|ATX|Gold|F|150
+EVGA SuperNOVA 650 P2 650W Platinum|S||||B010HWDPKW|650|ATX|Platinum|F|165
+EVGA SuperNOVA 650 P5 Black / Teal 650W Platinum|KN||||B08TRR3LG2|650|ATX|Platinum|F|150
+EVGA SuperNOVA 650 P6 650 W Platinum|WS||||B09D8T9WWJ|650|ATX|Platinum|F|140
+EVGA SuperNOVA 750 G2 750W Gold|D||||B00IKDETOW|750|ATX|Gold|F|180
+EVGA SuperNOVA 750 G3 750W Gold|D||||B005BE058W|750|ATX|Gold|F|150
+EVGA SuperNOVA 750 G5 750W Gold|KN||||B07WGQT8CC|750|ATX|Gold|F|150
+EVGA SuperNOVA 750 G6 750W Gold|K||||B0998KZ8SP|750|ATX|Gold|F|140
+EVGA SuperNOVA 750 GA 750W Gold|K||||B07WW1XF51|750|ATX|Gold|F|150
+EVGA SuperNOVA 750 GM SFX 750W Gold|K||||B0939VN9QT|750|SFX|Gold|F|100
+EVGA SuperNOVA 750 GT Black 750W Gold|K||||B088SV1FH9|750|ATX|Gold|F|150
+EVGA SuperNOVA 750 P2, PLATINUM 750W, EVGA ECO Mode, 10 Year Warranty|S||||B010HWDP48|750|ATX|Platinum|F|165
+EVGA SuperNOVA 750 P6, Platinum 750W, Eco Mode with FDB Fan, 10 Year|S||||B09D8TBT6T|750|ATX|Platinum|F|140
+EVGA SuperNOVA 750 T2 750W Titanium|G||||B018JYHB2S|750|ATX|Titanium|F|180
+EVGA SuperNOVA 850 G+ 850W Gold|D||||B0797D6G5R|850|ATX|Gold|F|180
+EVGA SuperNOVA 850 G2 850W Gold|D||||B00IKDETOC|850|ATX|Gold|F|177
+EVGA SuperNOVA 850 G5 850W Gold|KN||||B07WDLTGC1|850|ATX|Gold|F|150
+EVGA SuperNOVA 850 G6 850W Gold|K||||B099821FWG|850|ATX|Gold|F|140
+EVGA SuperNOVA 850 GA 850W Gold|D||||B01LXH982W|850|ATX|Gold|F|180
+EVGA SuperNOVA 850 GA 850W Gold|K||||B07WSXQTD9|850|ATX|Gold|F|150
+EVGA SuperNOVA 850 GM SFX 850W Gold|K||||B093B5G7XD|850|SFX|Gold|F|100
+EVGA SuperNOVA 850 GT 850W Gold|K||||B08X1C8TK9|850|ATX|Gold|F|150
+EVGA SuperNOVA 850 P2, PLATINUM 850W, EVGA ECO Mode, 10 Year Warranty|S||||B010HWDOH6|850|ATX|Platinum|F|165
+EVGA SuperNOVA 850 P5 Black / Teal 850W Platinum|KN||||B09NB4PC6K|850|ATX|Platinum|F|150
+EVGA SuperNOVA 850 T2 850W Titanium|G||||B018JYHGOQ|850|ATX|Titanium|F|180
+EVGA SuperNOVA 850G XC Black 850W Gold|K||||B0CD9DW4MV|850|ATX|Gold|F|150
+EVGA SuperNOVA Black / Silver 1000 P6 1000W Platinum|KG||||B09CRLRPBD|1000|ATX|Platinum|F|140
+Fractal Design Anode Black 750W Bronze|K||||B09NMG5G9M|750|ATX|Bronze|S|140
+Fractal Design Ion Black 850W Gold|K||||B08X249F7T|850|ATX|Gold|F|150
+Fractal Design Ion Gold 650W Gold|K||||B08X1LS7WG|650|ATX|Gold|F|150
+Fractal Design Ion Gold 750W Gold|K||||B08X1V6G2M|750|ATX|Gold|F|150
+Fractal Design Ion Gold Black 550W Gold|K||||B08X25JG5X|550|ATX|Gold|F|150
+Fractal Design Ion SFX 500W Gold|K||||B07ZJS68CC|500|SFX|Gold|F|125
+Fractal Design Ion+ 2 Platinum 760W Platinum|K||||B094D36XMH|760|ATX|Platinum|F|150
+Fractal Design Ion+ 2 Platinum 860W Platinum|K||||B094D1T74K|860|ATX|Platinum|F|150
+Fractal Design Ion+ 2 Platinum Black 560W Platinum|K||||B094D2L9NJ|560|ATX|Platinum|F|150
+Fractal Design Ion+ 560P Black 560W Platinum|K||||B07VXX4GMV|560|ATX|Platinum|F|150
+Fractal Design Ion+ 760P Platinum 760W Full Compact with UltraFlex Cables|S||||B07VWXJQD5|760|ATX|Platinum|F|150
+FSP Dagger Pro Black SFX 650W Gold|K||||B07SYSLZDR|650|SFX|Gold|F|100
+FSP Hydro G Pro Black 1000W Gold|K||||B07VKQRZBY|1000|ATX|Gold|F|150
+FSP Hydro GE 550W Gold|D||||B077V9SVSK|550|ATX|Gold|F|170
+FSP Hydro GE 650W Gold|D||||B077VJDWZ1|650|ATX|Gold|F|170
+FSP Hydro PTM X PRO Gen5 1200W Platinum|K||||B0BTTX8J4H|1200|ATX|Platinum|F|130
+FSP Hydro PTM X PRO Gen5 Black 1000W Platinum|K||||B0BTTV6RXH|1000|ATX|Platinum|F|130
+FSP Hydro PTM X PRO Gen5 Black 850W Platinum|K||||B0BT1B13H1|850|ATX|Platinum|F|130
+FSP Hydro Ti PRO Gen 5 Black 1000W Titanium|K||||B0D467S15T|1000|ATX|Titanium|F|150
+G.Skill MB850G Black 850W Gold|K||||B09D2N8C6Y|850|ATX|Gold|F|140
+GAMDIAS HELIOS P2-1000G Black 1000W Gold|K||||B0C2Z263FT|1000|ATX|Gold|N|150
+GAMDIAS HELIOS P2-850G 850W Gold|K||||B0CLQZB7JL|850|ATX|Gold|N|140
+GAMDIAS KRATOS M1 B Black 750W Bronze|K||||B07NRN6FNJ|750|ATX|Bronze|N|160
+GAMDIAS KRATOS P1 G 750W Gold|K||||B08W56VRL5|750|ATX|Gold|N|140
+GAMEMAX 750W RGB, Gold, RGB-750|D||||B083RR7GBT|750|ATX|Gold|F|170
+GameMax GP 650W Bronze|K||||B08722X8PG|650|ATX|Bronze|N|158
+GameMax GP Black 400W Bronze|K||||B097C76N6J|400|ATX|Bronze|N|140
+GameMax GP Black 500W Bronze|K||||B08MFND5WY|500|ATX|Bronze|N|158
+GameMax GX Pro Rampage White 1050W Platinum|W||||B0BX22RZHX|1050|ATX|Platinum|F|160
+GameMax GX Pro Rampage White 850W Gold|W||||B0BP2785GW|850|ATX|Gold|F|160
+GameMax RGB Pro White 1050W Gold|W||||B0CLGK2794|1050|ATX|Gold|F|170
+GameMax RGB Pro White 850W Gold|W||||B0CLGLYDHM|850|ATX|Gold|F|170
+GameMax RGB Rainbow 750W Gold|K||||B0C6T6XB36|750|ATX|Gold|F|170
+Gigabyte AORUS ELITE P850W Platinum ICE|W||||B0DJFL1JW6|850|ATX|Platinum|F|150
+Gigabyte AORUS P GM Black / Silver 750W Gold|KG||||B09VK3TVK2|750|ATX|Gold|F|160
+Gigabyte AORUS P1200W 1200W Platinum|K||||B09VKFM255|1200|ATX|Platinum|F|150
+Gigabyte P1000GM 1000W Gold|K||||B08T3VBD2X|1000|ATX|Gold|F|140
+Gigabyte P550B Black 550W Bronze|K||||B08DK7MVKX|550|ATX|Bronze|N|140
+Gigabyte P550SS Black 550W Silver|K||||B0CY8Y4QYJ|550|ATX|Silver|N|140
+Gigabyte P650B GP-P650B 650 W|W||||B079SSKYWB|650|ATX|Bronze|N|140
+Gigabyte P650G (US) Black 650W Gold|K||||B09VK3W3Y3|650|ATX|Gold|N|140
+Gigabyte P650G Black 650W Gold|K||||B0CSKPMKGW|650|ATX|Gold|N|140
+Gigabyte P850GM 850W Gold|K||||B08JGPBML2|850|ATX|Gold|F|140
+Gigabyte UD-GM PG5 750W Gold|K||||B0CPFSJT4R|750|ATX|Gold|F|140
+Gigabyte UD-GM PG5 850W Gold|W||||B0CKM1JX4S|850|ATX|Gold|F|140
+Gigabyte UD-GM PG5 Black 850W Gold|K||||B0BVBH33TP|850|ATX|Gold|F|140
+Gigabyte UD1000GM Black 1000W Gold|K||||B09VKF3CFC|1000|ATX|Gold|F|140
+Gigabyte UD1000GM PG5 1000W Gold|K||||B09VK35VYJ|1000|ATX|Gold|F|140
+Gigabyte UD1300GM PG5 Black 1300W Gold|K||||B0CDCMVGJ4|1300|ATX|Gold|F|160
+Gigabyte UD750GM Black 750W Gold|K||||B09VK3TVK2|750|ATX|Gold|F|140
+Gigabyte UD850GM 850W Gold|K||||B09RK7GFQL|850|ATX|Gold|F|140
+Gigabyte UD850GM PG5 (rev. 2.0) 850 W Gold|WD||||B0BVBH33TP|850|ATX|Gold|F|140
+HEC XP1080 1080W|||||B003UATE4K|1080|ATX||F|165
+In Win P105II 1050W Platinum|K||||B0CJN3WSND|1050|ATX|Platinum|F|150
+In Win P130II Black 1300W Platinum|K||||B0CJN2WHCM|1300|ATX|Platinum|F|150
+In Win P65 650W Gold|K||||B08LL6D766|650|ATX|Gold|F|160
+In Win P85 Black 850W Gold|K||||B089QWV81T|850|ATX|Gold|F|160
+Inter-Tech Argus Black RGB II 700W Bronze|K||||B08P22XK5W|700|ATX|Bronze|N|160
+Inter-Tech Argus RGB CM II 650W Gold|K||||B089VWCQB6|650|ATX|Gold|S|160
+Inter-Tech Argus RGB CM II RGB 750W Gold|K||||B0897W7HBW|750|ATX|Gold|S|160
+Inter-Tech Argus RGB II 600W Bronze|K||||B097DRWP2T|600|ATX|Bronze|N|160
+Inter-Tech Argus RGB II Black 500W Bronze|K||||B097DRSGZR|500|ATX|Bronze|N|160
+Ion SFX 650G|||||B07ZJT1ZGT|650|SFX|Gold|F|125
+ION+ 560W Platinum|S||||B07VXX4GMV|560|ATX|Platinum|F|150
+iStarUSA TC-1200PD8G Gray 1200W|G||||B0GY91WWHP|1200|ATX||F|180
+iTek GF EVO Black 650W Gold|K||||B07L9RTXD5|650|ATX|Gold|F|160
+KOLINK Classic Black / Red 600W Bronze|KR||||B07ZK29K8M|600|ATX|Bronze|N|160
+KOLINK Classic Black/Red 400W Bronze|KR||||B07ZK1Z8Y7|400|ATX|Bronze|N|160
+KOLINK Classic Power Black / Red 500W Bronze|KR||||B07ZJYY59T|500|ATX|Bronze|N|160
+KOLINK Classic Power Black / Red 700W Bronze|KR||||B07ZJZ56T4|700|ATX|Bronze|N|160
+KOLINK Core RGB 500W|K||||B08M3PNMN1|500|ATX||N|140
+KOLINK ENCLAVE 600W Gold|KY||||B07X8S6XJ1|600|ATX|Gold|F|160
+KOLINK ENCLAVE Black / Yellow 500W Gold|KY||||B07X9XCQ4M|500|ATX|Gold|F|160
+KOLINK ENCLAVE Black / Yellow 700W Gold|KY||||B07X9W4M57|700|ATX|Gold|F|160
+Lian Li EDGE GOLD 750W Gold|K||||B0DKWTHLGW|750|ATX|Gold|F|182
+Lian Li EDGE GOLD 850W Gold|K||||B0DKXCRVGP|850|ATX|Gold|F|182
+Lian Li EDGE White 850W Gold|W||||B0DKWWP452|850|ATX|Gold|F|182
+Lian Li SP SFX 750W Gold|K||||B09HJND3Q4|750|SFX|Gold|F|100
+Lian Li SP750 SFX 750W Gold|W||||B09HMCZ551|750|SFX|Gold|F|100
+Lian Li SP850 SFX 850W Gold|K||||B0BCV9JCCH|850|SFX|Gold|F|100
+Lian Li SP850 SFX 850W Gold|W||||B0BDXR34FT|850|SFX|Gold|F|100
+Logisys PS480D 480W|||||B000F0DUT8|480|ATX||N|150
+Logisys PS480D2 480W|||||B000N519KC|480|ATX||N|150
+Mars Gaming MPIII750 White 750W|W||||B0B38W37WL|750|ATX||N|145
+Montech APX Black 550W|K||||B0D825SCWX|550|ATX||N|140
+Montech APX Black 650W|K||||B0D81NWX43|650|ATX||N|140
+Montech APX Black 750W|K||||B0D7ZCT11Q|750|ATX||N|140
+Montech CENTURY G5 Black 750W Gold|K||||B0CJXG1HJ4|750|ATX|Gold|F|140
+Montech CENTURY G5 Black 850W Gold|K||||B0CJWYHNDW|850|ATX|Gold|F|140
+Montech CENTURY MINI Black SFX 750W Gold|K||||B0CR5WS3P9|750|SFX|Gold|F|100
+Montech TITAN GOLD 1000W Gold|K||||B0BPXQZJV4|1000|ATX|Gold|F|160
+Montech TITAN Gold 850W Gold|K||||B0BPXRBJR6|850|ATX|Gold|F|160
+Montech TITAN GOLD Black 1200W Gold|K||||B0BPXVJQ8W|1200|ATX|Gold|F|160
+Montech TITAN PLA 750W Platinum|W||||B0DKVMPKZ7|750|ATX|Platinum|F|160
+Montech TITAN White 850W Platinum|W||||B0DKVT2HFQ|850|ATX|Platinum|F|160
+MSI A850GLS MLG EDITION|KR||||B0FWSSNJ39|850|ATX|Gold|F|150
+MSI MAG A-GL PCIE5 II Black 1000W Gold|K||||B0FC2J85S3|1000|ATX|Gold|F|150
+MSI MAG A650BE Black 650W Bronze|K||||B0CZWTS2CL|650|ATX|Bronze|S|140
+MSI MAG A650BN PCIE5 III|K||||B0G3CNY2VW|650|ATX|Bronze|N|140
+MSI MAG A750BE Black 750W Bronze|K||||B0CZWCZ138|750|ATX|Bronze|S|140
+MSI MAG A750GN PCIE5 Black 750W Gold|K||||B0FPDD9DGD|750|ATX|Gold|N|140
+MSI MPG A1000G Black 1000W Gold|K||||B09NTQ8TZJ|1000|ATX|Gold|F|150
+MSI MPG A1000GS PCIE5 Black 1000W Gold|K||||B0BZNQ38Y9|1000|ATX|Gold|F|150
+MSI MPG A1250GS PCIE5 Black 1250W Gold|K||||B0DT2Q53TH|1250|ATX|Gold|F|150
+MSI MPG A650GF Black 650W Gold|K||||B08PDV45F8|650|ATX|Gold|F|160
+MSI MPG A750G PCIE5 750W Gold|K||||B0B434JDXG|750|ATX|Gold|F|150
+MSI MPG A750GF Black 750W Gold|K||||B08PDZ5ZLT|750|ATX|Gold|F|160
+MSI MPG A850G PCIE5 Black 850W Gold|K||||B0B4345YV7|850|ATX|Gold|F|150
+MSI MPG A850GF 850W Gold|K||||B08PDZQZN2|850|ATX|Gold|F|160
+MSI MPG A850GS PCIE5 Black 850W Gold|K||||B0DT2V39K4|850|ATX|Gold|F|150
+MWE GOLD 750 V2 FULL 750 W Gold|DW||||B08M9LDLXH|750|ATX|Gold|F|160
+NE600G ZEN|||||B07XDHHTX8|600|ATX|Gold|N|140
+NOX URANO VX Black / Orange 650W Bronze|KO||||B076D1WYM9|650|ATX|Bronze|N|140
+NZXT C (2019) 750W Gold|K||||B082DYTR5Z|750|ATX|Gold|F|150
+NZXT C (2019) Black 650W Gold|K||||B082DYQCZC|650|ATX|Gold|F|150
+NZXT C1200 (2024) Black 1200W Gold|K||||B0D1VDNCT7|1200|ATX|Gold|F|160
+NZXT C1200 (2024) White 1200W Gold|W||||B0D1VDQ8KP|1200|ATX|Gold|F|160
+NZXT C1200 1200W Gold|K||||B0BQX19J1R|1200|ATX|Gold|F|150
+NZXT C1500 1500W Platinum|K||||B0D1VDZST3|1500|ATX|Platinum|F|180
+NZXT C550 550W Bronze|K||||B09H3KR6PV|550|ATX|Bronze|S|140
+NZXT C650 (2022) 650W Gold|K||||B09H3KMQZ6|650|ATX|Gold|F|150
+NZXT C750 (2022) Black 750W Gold|K||||B09YZ25M7L|750|ATX|Gold|F|150
+PC Power & Cooling Silencer 1050W Platinum 1050W Platinum|S||||B077YXBMTC|1050|ATX|Platinum|F|180
+PC Power & Cooling Silencer 1200W Platinum|S||||B075SMMWRK|1200|ATX|Platinum|F|180
+PC Power & Cooling Silencer MK III 750W Gold|D||||B00AXX0MZM|750|ATX|Gold|S|180
+Phanteks AMP Black 650W Gold|K||||B07W8ZS9HF|650|ATX|Gold|F|140
+Phanteks AMP Black 750W Gold|K||||B07W5RSX99|750|ATX|Gold|F|140
+Phanteks AMP White 1000W Gold|W||||B0BWQ5V6RR|1000|ATX|Gold|F|140
+Phanteks Revolt Black SFX 850W Platinum|K||||B0BVNY4LKY|850|SFX|Platinum|F|100
+Phanteks Revolt Pro Silver / Black 850W Gold|KG||||B07JVC234Z|850|ATX|Gold|F|170
+Phanteks Revolt SFX 650W Gold|K||||B09ZGNZTTX|650|SFX|Gold|F|100
+Phanteks Revolt X Black / Silver 1200W Platinum|KG||||B0CCV7LSQV|1200|ATX|Platinum|F|170
+PowerSpec GFM Black 750W Gold|K||||B07FB38B8R|750|ATX|Gold|F|160
+PowerSpec PS 650BF Black 650W Bronze|K||||B097BKYBXL|650|ATX|Bronze|N|140
+PowerSpec PS 650BSM Black 650W Bronze|K||||B08YYJJC23|650|ATX|Bronze|S|160
+PowerSpec PS Black 750W Bronze|K||||B08YYJHNMH|750|ATX|Bronze|S|160
+Pure Power 10 / 600W CM|||||B07CX32252|600|ATX|Silver|S|160
+Raidmax Cobra 700W Bronze|M||||B01056KUJ4|700|ATX|Bronze|N|165
+Raidmax RX-530SS 530W|||||B000TYN2PC|530|ATX||S|158
+Raidmax RX-730SS 730W|||||B0055EIIXW|730|ATX||S|158
+Raidmax Vortex Black 600W Gold|K||||B0849MMKW1|600|ATX|Gold|N|140
+Raidmax XT 400W|||||B01M0RI9J4|400|ATX||N|146
+RAIJINTEK AMPERE Black 1200W Platinum|K||||B0CYTLX52X|1200|ATX|Platinum|F|140
+Razer Katana Chroma 1200W Platinum|K||||B0B6YFBMVW|1200|ATX|Platinum|F|160
+Razer Katana Chroma Black 850W Platinum|K||||B0B6Y8Y1RL|850|ATX|Platinum|F|160
+ROG Strix 650 Full Gold 650W with 0dB Axial Tech Fan and 10 Year Warranty|D||||B07YXKM3KZ|650|ATX|Gold|F|160
+Rosewill ARC 550W Bronze|M||||B00KJMD272|550|ATX|Bronze|N|165
+Rosewill Capstone 650W Gold|D||||B00822BTLC|650|ATX|Gold|S|169
+Rosewill CFZ 600W Bronze|K||||B00S8NOAJ8|600|ATX|Bronze|S|140
+Rosewill CMG1000G5 1000W Gold|K||||B0C4MLW83L|1000|ATX|Gold|F|140
+Rosewill CMG1200G5 Black 1200W Gold|K||||B0C4M3SBX5|1200|ATX|Gold|F|140
+Rosewill CMG850G5 850W Gold|K||||B0B6FLCK56|850|ATX|Gold|F|140
+Rosewill Green 430W|N||||B004GLBID2|430|ATX||N|139
+Rosewill Green 530W|N||||B004GL4UZK|530|ATX||N|139
+Rosewill HIVE 650W Bronze|M||||B005ILWYJQ|650|ATX|Bronze|S|160
+Rosewill HIVE 850W Bronze|M||||B00N2KAOW4|850|ATX|Bronze|F|160
+Rosewill HIVE S 1000W Bronze|M||||B00N2KAQLI|1000|ATX|Bronze|F|160
+Rosewill HIVE S 650W Bronze|M||||B005ILWYT6|650|ATX|Bronze|F|160
+Rosewill PHOTON-550 550W Gold|D||||B08RQPSNM4|550|ATX|Gold|F|160
+Rosewill PMG750 Black 750W Gold|K||||B08RQWTZV8|750|ATX|Gold|F|165
+Rosewill VALENS-600 600W Gold|D||||B00PGV4Q62|600|ATX|Gold|N|160
+SeaSonic 1000FX White 1000W Gold|W||||B08P4WSXQJ|1000|ATX|Gold|F|140
+SeaSonic B12 BC 650W Bronze|M||||B093H2PVQP|650|ATX|Bronze|N|140
+SeaSonic B12 BC 750W Bronze|M||||B093H2DQVK|750|ATX|Bronze|N|140
+SeaSonic B12 BC 850W Bronze|M||||B093H19YYB|850|ATX|Bronze|N|140
+SeaSonic Core GC Black 650W Gold|K||||B07WVMT2RZ|650|ATX|Gold|N|140
+SeaSonic CORE GC-500 500W Gold|KY||||B07WRDQ2H7|500|ATX|Gold|N|140
+SeaSonic FOCUS 550W Platinum|K||||B074N8YBK9|550|ATX|Platinum|F|140
+SeaSonic FOCUS 650W Platinum|K||||B07W7YD7D1|650|ATX|Platinum|F|140
+SeaSonic FOCUS Black 750W Gold|K||||B0778XF1HL|750|ATX|Gold|S|140
+SeaSonic FOCUS Gold 550W Gold|D||||B084TSDNKT|550|ATX|Gold|S|140
+SeaSonic FOCUS Gold 650W Gold|D||||B07793TFW8|650|ATX|Gold|S|140
+SeaSonic FOCUS GX 750W Gold|K||||B077J9G9CH|750|ATX|Gold|F|140
+SeaSonic FOCUS GX 850W Gold|K||||B07WVMDZMZ|850|ATX|Gold|F|140
+SeaSonic FOCUS GX Black 1000W Gold|K||||B07WVWJW8N|1000|ATX|Gold|F|140
+SeaSonic FOCUS GX Black 650W Gold|K||||B077J9QTDR|650|ATX|Gold|F|140
+SeaSonic Focus GX V4 3 (2024) 850W Gold|W||||B0DP66HG7W|850|ATX|Gold|F|140
+SeaSonic FOCUS GX-750 Black 750W Gold|K||||B0C5B6PXJ7|750|ATX|Gold|F|140
+SeaSonic FOCUS GX-850 850W Gold|K||||B0C5B888CM|850|ATX|Gold|F|140
+SeaSonic FOCUS Plus 550W Gold|D||||B073GY89G5|550|ATX|Gold|F|140
+SeaSonic FOCUS Plus 750W Gold|D||||B073GWKDVM|750|ATX|Gold|F|140
+SeaSonic FOCUS PLUS Gold 850W Gold|D||||B073H3ZZQZ|850|ATX|Gold|F|140
+Seasonic FOCUS Plus Platinum 650W Platinum|S||||B074N8RG74|650|ATX|Platinum|F|140
+SeaSonic FOCUS Plus Platinum 850W Platinum|S||||B074N9FNV2|850|ATX|Platinum|F|140
+SeaSonic FOCUS PX 850W Platinum|K||||B07W4PMQDJ|850|ATX|Platinum|F|140
+SeaSonic FOCUS SGX SFX 650W Gold|K||||B07JVQQK69|650|SFX|Gold|F|125
+SeaSonic FOCUS SPX (2021) SFX 750W Platinum|K||||B09LTDRY2L|750|SFX|Platinum|F|100
+SeaSonic G12 GC Black / Blue 650W Gold|KB||||B0DYPJS8XP|650|ATX|Gold|N|140
+SeaSonic G12 GC Black / Blue 750W Gold|KB||||B0DYPJR2TN|750|ATX|Gold|N|140
+SeaSonic M12II 620W Bronze|M||||B003BIEOCI|620|ATX|Bronze|F|160
+SeaSonic Platinum 600W Bronze|SM||||B0065SHN8S|600|ATX|Bronze|N|140
+SeaSonic PRIME 1300 Gold Black 1300W Gold|K||||B0787HCJY1|1300|ATX|Gold|F|170
+SeaSonic PRIME 600 Titanium Black Fanless 600W Titanium|K||||B01N9OLE9X|600|ATX|Titanium|F|170
+SeaSonic PRIME Fanless Black 700W Titanium|K||||B087Z71TBY|700|ATX|Titanium|F|170
+SeaSonic Prime Fanless PX-500 Fanless 500W Platinum|K||||B0869RSK7X|500|ATX|Platinum|F|140
+SeaSonic PRIME PX 1600W Platinum|KG||||B09RTF7NWB|1600|ATX|Platinum|F|210
+SeaSonic PRIME PX Black / Silver 1000W Platinum|KG||||B07XG1QNSR|1000|ATX|Platinum|F|170
+SeaSonic PRIME Titanium 1000W Titanium|G||||B01N4KYU0T|1000|ATX|Titanium|F|170
+SeaSonic PRIME TX 1300 Black / Silver 1300W Titanium|KG||||B09RTGD4NZ|1300|ATX|Titanium|F|210
+Seasonic PRIME TX-1000 Black 1000W Titanium|K||||B07WDQTTWH|1000|ATX|Titanium|F|170
+SeaSonic PRIME TX-1600 Black / Silver 1600W Titanium|KG||||B0C571LRNB|1600|ATX|Titanium|F|210
+SeaSonic PRIME TX-750 750W Titanium|K||||B07WSJW646|750|ATX|Titanium|F|170
+SeaSonic PRIME TX-850 850W Titanium|K||||B07X9VYLHH|850|ATX|Titanium|F|170
+SeaSonic PRIME Ultra Platinum 1000 1000W Platinum|K||||B075M3B1R7|1000|ATX|Platinum|F|170
+SeaSonic PRIME Ultra Titanium 1000W Titanium|G||||B075M8FH4C|1000|ATX|Titanium|F|170
+SeaSonic S12III Black 500W Bronze|K||||B07MWG3911|500|ATX|Bronze|N|140
+SeaSonic S12III Black 550W Bronze|K||||B07MWGZT5N|550|ATX|Bronze|N|140
+SeaSonic S12III Black 650W Bronze|K||||B07MWHRG99|650|ATX|Bronze|N|140
+SeaSonic SS-400ET Bronze 400W Bronze|M||||B004GWZRRO|400|ATX|Bronze|N|139
+SeaSonic SS-600ES Gray 600W Bronze|G||||B0065SHMYI|600|ATX|Bronze|N|140
+SeaSonic SS-850HT Silver 850W Silver|S||||B003HE7K36|850|ATX|Silver|N|160
+SeaSonic VERTEX GX-1200 Black / Silver 1200W Gold|KG||||B0BVP4GM9S|1200|ATX|Gold|F|160
+SeaSonic VERTEX GX-750 Black / Silver 750W Gold|KG||||B0C572M2SM|750|ATX|Gold|F|160
+SeaSonic VERTEX GX-850 Black / Silver 850W Gold|KG||||B0BQRDR7QM|850|ATX|Gold|F|160
+SeaSonic VERTEX PX-1200 Black / Silver 1200W Platinum|KG||||B0C571DW23|1200|ATX|Platinum|F|160
+SeaSonic VERTEX PX-750 Black / Silver 750W Platinum|KG||||B0C572J6MZ|750|ATX|Platinum|F|160
+SeaSonic VERTEX PX-850 Black / Silver 850W Platinum|KG||||B0C57385RR|850|ATX|Platinum|F|160
+Segotep GF SFX 750W Gold|KG||||B08SLNLQ59|750|SFX|Gold|F|100
+Segotep GM Black 750W Gold|K||||B08W47MX46|750|ATX|Gold|F|140
+Segotep GM Black 850W Gold|K||||B08F1NFSG4|850|ATX|Gold|F|140
+Segotep GN Black 650W Gold|K||||B0832N5XF7|650|ATX|Gold|N|160
+SHARKOON SilentStorm Cool Zero 650W Gold|K||||B07MHXX3PX|650|ATX|Gold|F|160
+SHARKOON SilentStorm Cool Zero Black 750W Gold|K||||B07MBQMKN2|750|ATX|Gold|F|160
+SHARKOON SilentStorm Cool Zero Black 850W Gold|K||||B07MHXXGPL|850|ATX|Gold|F|160
+SHARKOON SilentStorm SFX 500W Gold|K||||B00W4IVXFW|500|SFX|Gold|F|130
+SHARKOON SilentStorm SFX Black 450W Bronze|K||||B00W4IVZQY|450|SFX|Bronze|N|100
+SHARKOON WPM Gold Zero 550W Gold|K||||B09YTZVTHW|550|ATX|Gold|S|160
+SilverStone DA1000R Black 1000W Gold|K||||B0BHMRCKHB|1000|ATX|Gold|F|150
+SilverStone DA1650 Gold Black / White 1650W Gold|KW||||B08WWXNHZQ|1650|ATX|Gold|F|180
+SilverStone DA650 Gold Black / White 650W Gold|KW||||B091R6VHQ9|650|ATX|Gold|F|140
+SilverStone DA750 Gold 750W Gold|KW||||B091SJBDYC|750|ATX|Gold|F|140
+SilverStone DA850 Black / White 850W Gold|KW||||B08SR3GHZ9|850|ATX|Gold|F|140
+SilverStone Essential Black / Blue 750W Gold|KB||||B078WC5471|750|ATX|Gold|S|160
+SilverStone Essential Black / Yellow 550W Gold|KY||||B0762R8WJ4|550|ATX|Gold|N|140
+SilverStone Essential Black / Yellow 750W Gold|KY||||B0762R8WJ9|750|ATX|Gold|N|140
+SilverStone Essential Black 550W Bronze|K||||B071HHSY2M|550|ATX|Bronze|N|140
+SilverStone Extreme 850R Black SFX 850W Platinum|K||||B0BQCV927S|850|SFX||F|100
+SilverStone HELA 1200R Black 1200W Platinum|K||||B0BKQZJ3QK|1200|ATX|Platinum|F|150
+SilverStone HELA 2050 W|W||||B09NVR44C1|2050|ATX||F|180
+SilverStone HELA 2050R 2050W Platinum|K||||B0CRGP8H2X|2050|ATX||F|180
+SilverStone HELA 850R Black / Silver 850W Platinum|KG||||B0BDCKFCW4|850|ATX|Platinum|F|150
+SilverStone SFX Black 450W Bronze|K||||B01LZFMKCI|450|SFX|Bronze|N|100
+SilverStone SFX Black 700W SFX Platinum|K||||B01G26SMTQ|700|SFX|Platinum|F|130
+SilverStone SFX SFX 500W Gold|K||||B00SD9IORQ|500|SFX|Gold|F|130
+SilverStone SFX SFX 800W Titanium|G||||B01NALZ89C|800|SFX|Titanium|F|130
+SilverStone ST75F-GS-V3 Black 750W Gold|K||||B07K61BFCH|750|ATX|Gold|F|140
+SilverStone ST85F-GS-V2 850W Gold|D||||B07K5Z3W5W|850|ATX|Gold|F|140
+SilverStone Strider 700W Bronze|M||||B00S5V5C4A|700|ATX|Bronze|F|139
+SilverStone Strider Black 1500W Silver|K||||B002BH3Z84|1500|ATX|Silver|F|219
+SilverStone Strider Platinum 650W Platinum|S||||B017WL5UFO|650|ATX|Platinum|F|140
+SilverStone Strider Platinum 750W Platinum|S||||B016XMO12G|750|ATX|Platinum|F|140
+SilverStone Strider Platinum 850W Platinum|S||||B01GPNHNAA|850|ATX|Platinum|F|140
+SilverStone Strider Platinum S 1000W Platinum|K||||B07N4RZRPY|1000|ATX|Platinum|F|140
+SilverStone Strider Platinum S 1200W Platinum|K||||B07PYJQKK1|1200|ATX|Platinum|F|140
+SilverStone Strider Titanium 700W Titanium|G||||B01CE7NUIU|700|ATX|Titanium|F|150
+SilverStone SX-G SFX 700W Gold|K||||B07M6F81J7|700|SFX|Gold|F|100
+SilverStone SX1000-LPT SFX 1000W Platinum|K||||B0919YY7Z6|1000|SFX|Platinum|F|130
+SilverStone SX1000R-PL SFX 1000W Platinum|KW||||B0C18XBQSH|1000|SFX|Platinum|F|130
+SilverStone SX500-G SFX 500W Gold|D||||B075M5FRQS|500|SFX|Gold|F|100
+SilverStone SX650-G SFX 650W Gold|K||||B075M5T9Q8|650|SFX|Gold|F|100
+SilverStone SX700-PT Black SFX 700W Platinum|K||||B07Y49P3Y4|700|SFX|Platinum|F|100
+SilverStone SX750-PT Black SFX 750W Platinum|K||||B08KTLZN4N|750|SFX|Platinum|F|100
+SilverStone Zeus 1650R 1650W Titanium|G||||B0DQYDQWG6|1650|ATX|Titanium|F|180
+Super Flower Leadex Black Titanium 850W Titanium|K||||B010IZ0YAW|850|ATX|Titanium|F|180
+Super Flower Leadex III ARGB White 650W Gold|W||||B08BJZLCP4|650|ATX|Gold|F|160
+Super Flower Leadex III Gold 850W Gold|K||||B07THY11J1|850|ATX|Gold|F|160
+Super Flower Leadex III White ARGB 750W Gold|W||||B082L24N5J|750|ATX|Gold|F|160
+Super Flower Leadex Platinum 1600W Platinum|K||||B00SKAW532|1600|ATX|Platinum|F|220
+Super Flower Leadex Platinum Black 850W Platinum|K||||B0BV39BY8H|850|ATX|Platinum|F|165
+Super Flower Leadex Platinum SE 1000W Platinum|K||||B087GYDTG4|1000|ATX|Platinum|F|180
+Super Flower Leadex Platinum SE 1200W Platinum|K||||B08LSKFM43|1200|ATX|Platinum|F|180
+Super Flower Leadex Titanium 1600W Titanium|K||||B00SKAV0UQ|1600|ATX|Titanium|F|220
+Super Flower Leadex Titanium Black 1000W Titanium|K||||B010IYY59Y|1000|ATX|Titanium|F|180
+Super Flower LEADEX VII Platinum PRO 1000W Platinum|K||||B0CYTJ7BWP|1000|ATX|Platinum|F|150
+Super Flower LEADEX VII Platinum PRO 1200W Platinum|K||||B0CYTK6LNQ|1200|ATX|Platinum|F|150
+Super Flower LEADEX VII Platinum PRO White 1200W Platinum|W||||B0DTT5RVKZ|1200|ATX|Platinum|F|150
+Super Flower LEADEX VII XG Black 1000W Gold|K||||B0CYTJ5YLS|1000|ATX|Gold|F|150
+Super Flower LEADEX VII XG Black 1300W Gold|K||||B0CYTKRPJQ|1300|ATX|Gold|F|150
+Super Flower Legion GX Pro 750W Gold|K||||B07THV8Z1F|750|ATX|Gold|S|160
+Super Flower Zillion FG Black 1050W Gold|K||||B0DX9JJT2X|1050|ATX|Gold|F|140
+Tecnoware Free Black Silent 500W|K||||B084W8Y687|500|ATX||N|140
+Thermaltake EVO_Blue 650W Gold|D||||B00BJ6UBLC|650|ATX|Gold|S|160
+Thermaltake Litepower 650W|||||B01N57NC8B|650|ATX||N|140
+Thermaltake Smart 750W Bronze|M||||B007BDJ4QU|750|ATX|Bronze|S|160
+Thermaltake Smart BM2 650W Bronze|K||||B08CBX143K|650|ATX|Bronze|S|160
+Thermaltake Smart BM2 Black 450W Bronze|K||||B08BS7KNRQ|450|ATX|Bronze|S|160
+Thermaltake Smart BM3 650W Bronze|K||||B0CFWQBDXQ|650|ATX|Bronze|S|140
+Thermaltake Smart BM3 Black 750W Bronze|K||||B0CFXGFQNZ|750|ATX|Bronze|S|140
+Thermaltake Smart BM3 Black 850W Bronze|K||||B0CFWMX4R8|850|ATX|Bronze|S|140
+Thermaltake Smart BX1 Black 550W Bronze|K||||B07NPMJ7RM|550|ATX|Bronze|N|140
+Thermaltake Smart BX1 Black 650W Bronze|K||||B07NPM8WZ7|650|ATX|Bronze|N|140
+Thermaltake Smart BX1 Black 750W Bronze|K||||B07Y43XFMD|750|ATX|Bronze|N|140
+Thermaltake Smart Pro RGB 650W Bronze|M||||B01N5LEHTS|650|ATX|Bronze|F|170
+Thermaltake Smart Pro RGB 750W Bronze|M||||B01NCRRCRR|750|ATX|Bronze|F|170
+Thermaltake Smart RGB 230V Black 500W|K||||B0744PFBFZ|500|ATX||N|140
+Thermaltake Smart RGB 230V Black 600W|K||||B0744PG921|600|ATX||N|140
+Thermaltake Smart RGB 500W|K||||B075525T6F|500|ATX||N|140
+Thermaltake Smart SE 630W|||||B00BDBZH3A|630|ATX||S|160
+Thermaltake Smart SE Black 530W|K||||B00BDB28HS|530|ATX||S|160
+Thermaltake Smart W3 Black 500W|K||||B0D4XNQQD5|500|ATX||N|140
+Thermaltake Smart W3 Black 600W|K||||B0D4Y6TLSX|600|ATX||N|140
+Thermaltake Smart W3 Black 700W|K||||B0D4Y1LJFL|700|ATX||N|140
+Thermaltake Thermaltake TP-750M 750W Gold|D||||B01N4C39AR|750|ATX|Gold|S|160
+Thermaltake Toughpower Black TF1 - TT Premium 1550W Titanium|K||||B097GCT2YK|1550|ATX|Titanium|F|180
+Thermaltake Toughpower GF A3 - TT Premium Edition 1050W Gold|K||||B0C1JHWWZL|1050|ATX|Gold|F|140
+Thermaltake Toughpower GF A3 - TT Premium Edition 850W Gold|K||||B0C1JKHPNH|850|ATX|Gold|F|140
+Thermaltake Toughpower GF A3 Black 650W Gold|K||||B0CCZW1X9Q|650|ATX|Gold|F|140
+Thermaltake Toughpower GF A3 Snow 850W Gold|W||||B0CKS5GYH2|850|ATX|Gold|F|140
+Thermaltake Toughpower GF A3 Snow White 1050W Gold|W||||B0CD2MZ677|1050|ATX|Gold|F|140
+Thermaltake Toughpower GF A3 TT Premium Edition 650W Gold|K||||B07N7V8JM5|650|ATX|Gold|F|140
+Thermaltake Toughpower GF A3 TT Premium Edition Black 1200W Gold|K||||B0C1JKK1YZ|1200|ATX|Gold|F|140
+Thermaltake Toughpower GF A3 TT Premium Edition Black 750W Gold|K||||B0C1JKB652|750|ATX|Gold|F|140
+Thermaltake Toughpower GF1 (2024) 750W Gold|K||||B0CKY716F9|750|ATX|Gold|F|140
+Thermaltake Toughpower GF1 (2024) 850W Gold|K||||B0CKY88GMT|850|ATX|Gold|F|140
+Thermaltake Toughpower GF1 - TT Premium 1000W Gold|K||||B095QXZQJD|1000|ATX|Gold|F|160
+Thermaltake Toughpower GF1 ARGB 650W Gold|D||||B07WLZG2MV|650|ATX|Gold|F|160
+Thermaltake Toughpower GF1 ARGB 750W Gold|D||||B07W9KYS6Y|750|ATX|Gold|F|160
+Thermaltake Toughpower GF1 ARGB 850W Gold|D||||B07WM1XBFW|850|ATX|Gold|F|160
+Thermaltake Toughpower GF1 PE 750W Gold|K||||B07SL9NFVS|750|ATX|Gold|F|160
+Thermaltake Toughpower GF1 PE 850W Gold|K||||B07PZR9JLT|850|ATX|Gold|F|160
+Thermaltake Toughpower GF1 Snow TT Premium 850W Gold|W||||B09SB4H3Y8|850|ATX|Gold|F|160
+Thermaltake Toughpower GF1 TT Premium 1200W Gold|K||||B097GCDT62|1200|ATX|Gold|F|160
+Thermaltake Toughpower GF2 ARGB 650W Gold|K||||B08PC8SW2M|650|ATX|Gold|F|160
+Thermaltake Toughpower GF2 ARGB 750W Gold|K||||B08PCBKGW4|750|ATX|Gold|F|160
+Thermaltake Toughpower GF3 Snow 1200W Gold|W||||B0CKS5P7KF|1200|ATX|Gold|F|160
+Thermaltake Toughpower GF3 TT Premium 1000W Gold|K||||B0BF3R83W8|1000|ATX|Gold|F|160
+Thermaltake Toughpower GF3 TT Premium 1200W Gold|K||||B0BF4YRCK8|1200|ATX|Gold|F|160
+Thermaltake Toughpower GF3 TT Premium 1350W Gold|K||||B0BF4BJBQB|1350|ATX|Gold|F|160
+Thermaltake Toughpower GF3 TT Premium Black 1650W Gold|K||||B0BF3S8WDT|1650|ATX|Gold|F|180
+Thermaltake Toughpower GF3 TT Premium Black 750W Gold|K||||B0BF4MCGBS|750|ATX|Gold|F|160
+Thermaltake Toughpower GF3 TT Premium Black 850W Gold|K||||B0BF3YF9KY|850|ATX|Gold|F|160
+Thermaltake Toughpower Grand RGB 650W Gold|D||||B01N7GD5HN|650|ATX|Gold|F|160
+Thermaltake Toughpower Grand RGB 850W Gold|D||||B01MQU6CWU|850|ATX|Gold|F|160
+Thermaltake Toughpower Grand RGB Black 1200W Platinum|K||||B077Z6DSXT|1200|ATX|Platinum|F|180
+Thermaltake Toughpower GT Beige 750W Gold|M||||B0DJ6BM9X8|750|ATX|Gold|F|140
+Thermaltake Toughpower GX1 Black 500W Gold|K||||B07NPKD38F|500|ATX|Gold|N|140
+Thermaltake Toughpower GX1 Black 600W Gold|K||||B07F9YFYLZ|600|ATX|Gold|N|140
+Thermaltake Toughpower GX2 Black 600W Gold|K||||B087CDR14Z|600|ATX|Gold|N|140
+Thermaltake Toughpower GX3 Black 850W Gold|K||||B0CBQZFPL2|850|ATX|Gold|N|140
+Thermaltake Toughpower iRGB PLUS 1000W Platinum|K||||B077Z5FZ49|1000|ATX|Platinum|F|160
+Thermaltake Toughpower iRGB PLUS 750W Gold|K||||B07NPLLLQK|750|ATX|Gold|F|160
+Thermaltake Toughpower iRGB PLUS TT Premium Edition Black 1650W Titanium|K||||B075FGJ271|1650|ATX|Titanium|F|180
+Thermaltake Toughpower PF1 - TT Premium Edition 650W Platinum|S||||B08BVD9H1F|650|ATX|Platinum|F|140
+Thermaltake Toughpower PF1 - TT Premium Edition Black 1050W Platinum|K||||B0B661WLXR|1050|ATX|Platinum|F|140
+Thermaltake TOUGHPOWER PF1 ARGB 850W Platinum|S||||B07WJLBV55|850|ATX|Platinum|F|180
+Thermaltake Toughpower PF1 TT Premium Edition Black 750W Platinum|K||||B08BQV9CMM|750|ATX|Platinum|F|140
+Thermaltake Toughpower PF3-L 1050W Platinum|K||||B0BWHFBPMM|1050|ATX|Platinum|F|140
+Thermaltake Toughpower PF3-L 1200W Platinum|K||||B0BWKT2JRV|1200|ATX|Platinum|F|140
+Thermaltake Toughpower PF3-L Black 850W Platinum|K||||B0BWGX7GHC|850|ATX|Platinum|F|140
+Thermaltake Toughpower SFX 1000W Gold|K||||B0BMWMY96B|1000|SFX|Gold|F|126
+Thermaltake Toughpower SFX 1000W Platinum|K||||B0D28HRHSG|1000|SFX|Platinum|F|104
+Thermaltake Toughpower SFX 600W Gold|K||||B01KGCXMXS|600|SFX|Gold|F|100
+Thermaltake Toughpower SFX 750W Gold|K||||B0BMWL7KN4|750|SFX|Gold|F|100
+Thermaltake Toughpower SFX 750W Platinum SFX|K||||B0D2838XV2|750|SFX|Platinum|F|104
+Thermaltake Toughpower SFX 850W Gold|K||||B0BMWKHFN8|850|SFX|Gold|F|100
+Thermaltake Toughpower SFX 850W Platinum|K||||B0D2851VQD|850|SFX|Platinum|F|104
+Thermaltake TR2 500W|||||B0058FAYQC|500|ATX||N|139
+Thermaltake TR2 600W|||||B0058FAYQ2|600|ATX||N|139
+Thermaltake TR2 Black 700W|K||||B016WFYCFU|700|ATX||N|140
+Thermaltake TR2 S Black 600W|K||||B016WFYCAK|600|ATX||N|140
+Vetroo 50315153244479 850W Gold|K||||B0DP2KLT8P|850|ATX|Gold|F|140
+Vetroo 50315153277247 White 850W Gold|W||||B0DP2LBPPY|850|ATX|Gold|F|140
+Vetroo CP-VT-850W-SFX Black SFX 850W Gold|K||||B0F43RWFL2|850|SFX|Gold|F|99
+Vetroo CP-VT-850W-SFX Pink SFX 850W Gold|P||||B0FCQMFDS8|850|SFX|Gold|F|99
+Vetroo CP-VT-850W-SFX White SFX 850W Gold|W||||B0F43P3145|850|SFX|Gold|F|99
+Vetroo GV1000 1000W Gold|W||||B0BRN2YG7F|1000|ATX|Gold|F|140
+Vetroo GV1000 1000W Gold|K||||B0BR7RXPYS|1000|ATX|Gold|F|140
+Vetroo GV1000 1000W Gold|P||||B0D97LBDR7|1000|ATX|Gold|F|140
+VisionTek 900488 550W|||||B006TTQE3S|550|ATX||F|150
+VS Series VS450 - 450 Watt White|W||||B078HNG7VD|450|ATX|White|N|125
+XFX Black 750W Silver|KS||||B0033YD9RG|750|ATX|Silver|F|150
+Xilence XP1050MR9.2 Black / Red 1050W Gold|KR||||B0CBQ26X65|1050|ATX|Gold|F|180
+Xilence XP500R6 Black / Red 500W|KR||||B00OZ08W3S|500|ATX||N|140
+Xilence XP550R9 Black / Red 550W Gold|KR||||B074ZLHN2H|550|ATX|Gold|N|150
+Xilence XP600R6 Black/Red 600W|KR||||B00OZ0G3TI|600|ATX||N|140
+Xilence XP700R6 Black / Red 700W|KR||||B01A9H7U3S|700|ATX||N|140
+Xilence XP750R12.ARGB Black 750W Gold|K||||B0BVQTDGW6|750|ATX|Gold|N|140
+Xilence XP850R12 Black 850W Gold|K||||B0BVQWBVJ9|850|ATX|Gold|N|140
+Zalman ZM-600-GT 600W Bronze|M||||B098ZF39QX|600|ATX|Bronze|S|140
+ASRock SL-1000P|KG|||||1000|ATX|Platinum|F|150
+ASRock SL-1200P|KG|||||1200|ATX|Platinum|F|150
+ASRock SL-850P|KG|||||850|ATX|Platinum|F|150
+Corsair HX1000i SHIFT CRYSTAL 1000W - Silver / Clear|GW|||||1000|ATX||F|200
+Corsair RM1200e (2026) 1200W - Black|K|||||1200|ATX||F|150
+Corsair RM1200e (2026) 1200W - White|W|||||1200|ATX||F|150
+Lian Li EDGE Platinum V2 1200W Black|K|||||1200|ATX|Platinum|F|182
+Lian Li EDGE Platinum V2 1200W White|W|||||1200|ATX|Platinum|F|182
+MSI MPG Ai1600TS PCIE5|K|||||1600|ATX|Titanium|F|150
+ASRock Pro 1000G|KG|||||1000|ATX|Gold|N|140
+ASRock Pro 650G|KG|||||650|ATX|Gold|N|140
+ASRock Pro 750G|KG|||||750|ATX|Gold|N|140
+ASRock Pro 850G|KG|||||850|ATX|Gold|N|140
+be quiet! DARK POWER 14 1000W|K|||||1000|ATX|Titanium|F|175
+be quiet! DARK POWER 14 850W|K|||||850|ATX|Titanium|F|175
+Lian Li RB 550W Black|K|||||550|ATX|Bronze|N|150
+Lian Li RB 650W Black|K|||||650|ATX|Bronze|N|150
+Lian Li RB 750W Black|K|||||750|ATX|Bronze|N|150
+Super Flower LEADEX Titanium 1700W Black|K|||||1700|ATX|Titanium|F|200
+Super Flower LEADEX Titanium 2200W Black|K|||||2200|ATX|Titanium|F|200
+Lian Li EDGE 1000W Platinum|K|||||1000|ATX|Platinum|F|182
+Phanteks AMP 1000W V2 Gold, 12VHPWR Included, Hybrid Mode, Silent fan, Revolt|D|||||1000|ATX|Gold|F|220
+Apevia-PR850W & Ready Prestige 850W Gold, Gen 5 12VHPWR Connector, Active PFC|D|||||850|ATX|Gold|F|170`;
