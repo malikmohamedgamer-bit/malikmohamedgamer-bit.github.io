@@ -10,7 +10,7 @@ export function plan(pc) {
   P.grom = dual && H - P.by > 88 ? { x: 220, y: P.by + 58 } : null; P.top = H - 10; P.rz = Math.max(W - 77, P.tray + 74); P.cx = P.bx + 131 + P.sx; P.cy = P.by - 83; P.port = (small ? P.bx + F.w : 251) + 5.4;
   P.card = { x: 4.4, y: P.by - P.sv, z: P.bz + 3 };
   const free = W - 6 - (P.bz + 43.4); P.rear = free >= 119 ? { s: 1, z: Math.min(P.tray + 118, W - 64), y: P.by - 62 } : free >= 84 ? { s: Math.min(.92, free / 122), z: W - 6 - free / 2, y: P.by - 58 } : null;
-  P.rears = P.rear ? [P.rear] : []; if (dual && +c.exhaust === 2 && P.rear?.s === 1 && H > 400) { P.rear.y = H - 74; P.rears.push({ ...P.rear, y: H - 195 }); }
+  P.rears = P.rear ? [P.rear] : []; if (dual && +c.exhaust === 2 && P.rear?.s === 1 && H > 400) { P.rear.y = H - 70; P.rears.push({ ...P.rear, y: H - 190.5 }); }
   const row = (from, to, n, step) => { const mid = (from + to) / 2; return Array.from({ length: n }, (_, i) => mid + (i - (n - 1) / 2) * step); };
   const along = Math.min(3, Math.floor((P.Lf - 24) / 120));
   P.topFans = row(9, P.Lf - 15, along, 120); P.floorFans = dual ? row(9, P.Lf - 15, along, 120) : small ? row(9, P.Lf - 15, Math.min(2, along), 120) : [];
