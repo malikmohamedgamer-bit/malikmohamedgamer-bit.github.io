@@ -3,21 +3,22 @@ export const FORM = { itx: { name: 'Mini-ITX', w: 170, h: 170, ram: 2 }, matx: {
 export const RADS = { 120: [1, 120], 240: [2, 120], 280: [2, 140], 360: [3, 120], 420: [3, 140] };
 export function plan(pc) {
   const c = pc.case, { L, H, W, kind } = c, F = FORM[pc.board.form], dual = kind === 'dual', small = kind === 'small', itx = pc.board.form === 'itx';
-  const P = { L, H, W, kind, dual, small, F, form: pc.board.form };
+  const P = { L, H, W, kind, dual, small, F, form: pc.board.form, low: dual && c.base === 'low', slant: dual && c.slant ? 10 * Math.PI / 180 : 0, sv: pc.board.form === 'atx' && +pc.board.slot === 1 ? 142.7 : 163 };   // sv: how far down the board its main slot is
   P.tray = dual ? Math.max(60, W - 191) : 22; P.by = H - (dual ? 63 : 50); P.bx = 7; P.bz = P.tray + 9.2; P.sx = itx ? -36 : 0;
   P.Lf = dual ? L : L - 22;                                               // where the frame ends and a front panel begins
   P.deck = kind === 'tower' ? 126 : 30;                                   // floor of the main chamber
   P.top = H - 10; P.rz = Math.max(W - 77, P.tray + 74); P.cx = P.bx + 131 + P.sx; P.cy = P.by - 83; P.port = (small ? P.bx + F.w : 251) + 5.4;
-  P.card = { x: 4.4, y: P.by - 163, z: P.bz + 3 };
+  P.card = { x: 4.4, y: P.by - P.sv, z: P.bz + 3 };
   const free = W - 6 - (P.bz + 43.4); P.rear = free >= 119 ? { s: 1, z: Math.min(P.tray + 118, W - 64), y: P.by - 62 } : free >= 84 ? { s: Math.min(.92, free / 122), z: W - 6 - free / 2, y: P.by - 58 } : null;
   const row = (from, to, n, step) => { const mid = (from + to) / 2; return Array.from({ length: n }, (_, i) => mid + (i - (n - 1) / 2) * step); };
   const along = Math.min(3, Math.floor((P.Lf - 24) / 120));
   P.topFans = row(9, P.Lf - 15, along, 120); P.floorFans = dual ? row(9, P.Lf - 15, along, 120) : small ? row(9, P.Lf - 15, Math.min(2, along), 120) : [];
   P.wallX = dual ? (281 + L - 10) / 2 : 0; P.sideFans = dual && L - 291 > 118 ? row(48, H - 32, Math.min(3, Math.floor((H - 74) / 120)), 120) : [];
   const fz = (P.tray + W) / 2; P.frontZ = fz; P.frontFans = dual || small ? [] : row(P.deck > 100 ? 40 : 34, H - 24, Math.min(3, Math.floor((H - 70) / 120)), Math.min(140, (H - 64) / Math.min(3, Math.floor((H - 70) / 120))));
-  P.slots = []; for (let i = 0; i < (small ? 4 : 7); i++) { const y = P.by - 169 - 20.32 * i; if (y > (kind === 'tower' ? 136 : 42)) P.slots.push(y); }
+  P.slots = []; for (let i = 0; i < (small ? 4 : c.rows || 7); i++) { const y = P.by - (c.rows ? 163 : P.sv) - 6 - 20.32 * i; if (y > (kind === 'tower' ? 136 : 42)) P.slots.push(y); }
   P.psu = dual ? { x: 6, y: 42, z: 4 } : kind === 'tower' ? { x: 6, y: 27, z: Math.min(W - 10, W / 2 + 77) } : { x: P.Lf - 6, y: Math.max(34, H - 190), z: 16 };
   P.floorRoom = P.card.y - (pc.gpu.id === 'none' ? 0 : pc.gpu.thick) + 8 > 55 || pc.gpu.mount === 'vertical';
+  P.stand = pc.gpu.mount === 'vertical' ? { y: Math.max(P.deck, 44) + (P.deck > 100 ? 4 : 32), z: W - 18 - pc.gpu.thick } : null;   // a card facing the glass
   // cooler
   const k = pc.cooler; if (k.kind === 'aio') {
     const [n, s] = RADS[k.rad] || [3, 120]; let at = k.mount || 'top'; if (at === 'side' && !dual || at === 'front' && kind !== 'tower') at = 'top';

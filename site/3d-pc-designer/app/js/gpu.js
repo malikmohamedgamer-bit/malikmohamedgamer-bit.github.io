@@ -23,6 +23,7 @@ export function buildCard(m, o) {
     k.add(turned([[48.4, -40 - s * .3], [48.4, -56.6], [49, -58.2], [50.8, -58.5], [51.7, -57.8], [51.9, -56.4]], 80), m.abs, null, C.white); k.add(turned([[52.6, -56.9], [53.6, -57.35], [54.6, -56.9]].reverse(), 80), o.rgb && o.rings ? m.lens : m.metal, null, o.rgb && o.rings ? '#9aa0b0' : '#c6ccd3', o.rings ? 1.3 : null);
     for (let i = 0; i < 3; i++) k.add(box(34, 2.4, 6, .8), m.abs, T(Math.cos(i * 2.094 + .5) * 32, -38.9, Math.sin(i * 2.094 + .5) * 32, 0, -(i * 2.094 + .5), 0), C.cool); k.add(rod(18, 3, 32), m.abs, T(0, -38.8, 0), C.cool);
   });
+  if (o.dot) for (const x of xs) k.add(rod(7 * rr, .5, 32), m.abs, T(x, -56.75 + s, fz), o.dot);
   for (let i = 0; i < n - 1; i++) { const x = (xs[i] + xs[i + 1]) / 2; for (const q of [-1, 1]) { const z1 = q * (W / 2 - 9), z0 = q * (W / 2 - 9 - 13 * rr); k.at(T(x, 0, fz), () => k.add(plate(poly([[-9, z1], [9, z1], [3, z0], [-3, z0]], .8, 2), 1.1, { b: .4 }), m.satin, inXZ(yb - 1), '#aab1b9')); } }
   for (const [x, z] of [[14, 14], [L - 13, 18], [L - 13, W - 18], [16, W - 16]]) screw(k, m, aim(x, yb, z, 0, -1, 0), { s: .72 });
   // rails that face the glass, with a notch for the power plug

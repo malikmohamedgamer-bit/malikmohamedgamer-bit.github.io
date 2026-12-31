@@ -89,7 +89,7 @@ export function startPanel(A) {
   }
 
   /* ---------- lists ---------- */
-  const money = p => p ? (p.from ? 'from ' : '') + A.cash(p.amount) : '';
+  const money = p => p ? p.amount ? (p.from ? 'from ' : '') + A.cash(p.amount) : 'Included' : '';
   const row = ({ a, b, name, sub, right, go, on, k }) => h('button', { type: 'button', class: 'row', onclick: go, 'aria-current': on ? 'true' : undefined, 'data-k': 'row' + k }, h('span', { class: 'dot', style: `--a:${a};--b:${b || a}` }), h('span', {}, h('b', { text: name }), h('small', { text: sub })), h('em', { text: right || '' }));
   const lookOf = i => { const p = i.p; return [p.color || p.top || p.body || p.parts?.find(q => q.main)?.color || p.parts?.[0]?.color || A.d.rgb.colors[0], p.keys || p.accent || p.ink || p.leg]; };
   // a heading with what that group costs
@@ -133,7 +133,7 @@ export function startPanel(A) {
     return [PCNAME[cat], r];
   }
   // what it costs, where that came from, and the way to today's prices
-  const costLine = (id, p) => h('div', { class: 'cost' }, h('p', { class: 'note src' }, p ? [`${p.from ? 'From ' : ''}${A.cash(p.amount)}, `, out(p.url, p.shop), p.date ? `, ${p.date}` : ''] : 'No price yet'), btn('Check prices', () => push({ v: 'offers', id }), '', { 'data-k': 'offers' }));
+  const costLine = (id, p) => h('div', { class: 'cost' }, h('p', { class: 'note src' }, p ? [p.amount ? `${p.from ? 'From ' : ''}${A.cash(p.amount)}, ` : '', out(p.url, p.shop), p.date ? `, ${p.date}` : ''] : 'No price yet'), btn('Check prices', () => push({ v: 'offers', id }), '', { 'data-k': 'offers' }));
   const sw = (on, set) => { const b = h('button', { type: 'button', class: 'sw', role: 'switch', 'aria-checked': String(on), onclick: () => { const v = b.getAttribute('aria-checked') !== 'true'; b.setAttribute('aria-checked', v); set(v); } }); return b; };
   const apart = () => { const r = h('input', { type: 'range', min: 0, max: 100, 'aria-label': 'Take the PC apart', 'data-k': 'apart', oninput: e => { const v = e.target.value / 100; if (A.apart < .02 && v >= .02) A.go('apart'); else if (A.apart >= .02 && v < .02) A.go('pc'); A.explode(v); } }); r.value = A.apart * 100; return h('div', { class: 'f' }, h('span', { text: 'Take the PC apart' }), r); };
   const specTable = s => h('table', { class: 'tbl' }, h('tbody', {}, s.map(([a, b]) => h('tr', {}, h('th', { scope: 'row', text: a }), h('td', { text: b, style: 'white-space:normal' })))));
@@ -322,7 +322,7 @@ export function startPanel(A) {
   // one product: what stores ask for it now, links that always work, and a box for a price you found
   function offersView(c) {
     const i = listNow().find(q => q.id === c.id); if (!i) { stack.pop(); return views(); } const p = i.price, each = p?.each || p?.amount, key = 'one' + c.id, l = c.name === i.name ? c.l : null, set = v => A.edit('', d => { const o = holder(d, c.id); if (v) o.price = v; else delete o.price; }).then(render);
-    const r = [h('p', { class: 'big', text: i.name }), p ? h('p', { class: 'src' }, h('b', { text: `${p.from ? 'From ' : ''}${A.cash(each)}${i.many > 1 ? ' a pack' : ''}` }), ' ', out(p.url, p.shop), p.date ? `, ${p.date}` : '') : note('No price yet.'), p?.from && note('That’s the cheapest card with this chip. Check for this exact one below.')];
+    const r = [h('p', { class: 'big', text: i.name }), p ? h('p', { class: 'src' }, h('b', { text: p.amount ? `${p.from ? 'From ' : ''}${A.cash(each)}${i.many > 1 ? ' a pack' : ''}` : 'Included' }), ' ', out(p.url, p.shop), p.date ? `, ${p.date}` : '') : note('No price yet.'), p?.from && note('That’s the cheapest card with this chip. Check for this exact one below.')];
     if (SITE) { if (p?.url) r.push(h('a', { class: 'row link main', href: p.url, target: '_blank', rel: 'noopener', style: 'grid-template-columns:1fr auto;margin:12px 0 8px' }, h('span', { text: `Open ${p.shop.split(',')[0]}` }), icon('go'))); r.push(note(p ? 'Prices move, so check the store’s page before you buy.' : 'Look it up below, then type the price in.')); }
     else r.push(h('div', { style: 'margin:12px 0 6px' }, busy(key) || btn(l ? 'Look again' : 'Find today’s prices', () => run(key, 'Asking Australian stores', () => Live.offers(i.name, each, p?.url, i.tone), x => { c.l = x; c.name = i.name; render(); }), l ? 'wide' : 'main wide', { disabled: !!job, 'data-k': 'look' })), failed(key), !l && note(FREE));
     if (l) { const good = l.filter(o => o.fit === 2), near = l.filter(o => o.fit === 1), row = (o, n) => h('div', { class: 'offer' }, h('button', { type: 'button', class: 'row', style: 'grid-template-columns:1fr auto', 'aria-current': p && p.url === o.url && p.amount === o.price ? 'true' : undefined, 'data-k': 'o' + n, onclick: () => { set(Live.asPrice(o)); A.say(`Price set to ${A.cash(o.price)}`); } }, h('span', {}, h('b', { text: `${o.shop}${o.gone ? ', out of stock' : o.undated ? ', may be an older price' : ''}` }), h('small', { class: 'wrap', text: o.name })), h('em', { text: A.cash(o.price) })), h('a', { class: 'open', href: o.url, target: '_blank', rel: 'noopener', 'aria-label': `Open ${o.shop}` }, 'Open'));

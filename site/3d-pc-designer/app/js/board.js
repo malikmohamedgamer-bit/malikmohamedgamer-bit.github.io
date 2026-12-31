@@ -76,7 +76,7 @@ const label = (w, h, paint, px = 512) => { const [c, g] = canvas(px, Math.round(
 
 /* ---------- heatsinks: own faceted design ---------- */
 // ridge(): a run of milled grooves; facet(): slanted cover panels with fine shadow gaps
-function vrmLeft(k, m) {
+function vrmLeft(k, m, glow = true) {
   const X = 40, H = 152;
   // rear cover over the ports, sloping down to the finned block
   const prof = poly([[0, 0], [66, 0], [66, 25], [47, 27], [39, 39], [0, 39]], [0, 0, 2, 3, 3, 2], 5);
@@ -90,7 +90,7 @@ function vrmLeft(k, m) {
   panel([[2, 5], [37, 5], [37, 36], [2, 71]], m.abs, C.white); panel([[2, 74.5], [37, 39.5], [37, 60], [2, 95]], m.satin, '#aab1b9', 1);
   panel([[2, 98.5], [37, 63.5], [37, 122], [22, 137], [2, 137]], m.abs, C.white); panel([[25.5, 137], [37, 125.5], [37, 149], [2, 149], [2, 140.5], [22, 140.5]], m.satin, '#aab1b9', 1);
   for (let i = 0; i < 5; i++) k.add(box(1, 34, .7, .15), m.satin, T(12 + i * 3.4, -(102 + i * -1.2), deck + 1.5, 0, 0, -Math.PI / 4), '#c6ccd3');
-  k.add(plate([[3.5, -112], [6, -109.5], [6, -131], [3.5, -133.5]].reverse(), .5, { b: .1 }), m.lens, T(0, 0, deck + 1.35), '#9aa0b0', 1.3);               // light bar
+  k.add(plate([[3.5, -112], [6, -109.5], [6, -131], [3.5, -133.5]].reverse(), .5, { b: .1 }), glow ? m.lens : m.satin, T(0, 0, deck + 1.35), '#9aa0b0', glow ? 1.3 : null);               // light bar
   for (const v of [9, 146]) screw(k, m, T(61, -v, 25.5, Math.PI / 2, 0, 0), { s: .8 });
 }
 function vrmTop(k, m, u0 = 62, len = 100) {
@@ -141,13 +141,14 @@ export function ssd(k, m, P, size) {
 }
 export function m2Cover(k, m, P) {   // heatsink plate over the drive
   if (P.form === 'itx') { k.at(T(P.bx, P.by, P.bz + 5.6), () => { k.add(plate([[40, -139.2], [140, -139.2], [140, -157.6], [40, -157.6]].reverse(), 7, { b: .7 }), m.satin, null, '#d9dde2'); for (let i = 0; i < 14; i++) k.add(box(2, 16, 1.6, .3), m.satin, T(46 + i * 6.8, -148.4, 7.4), '#aab1b9'); }); return; }
+  const Y = v => P.sv > 150 ? v : 151 + (v - 171.5) * 66 / 43.5;   // a taller cover when the card's slot sits above it
   k.at(T(P.bx, P.by, P.bz + 5.6), () => {
-    k.add(plate([[30, -171.5], [159, -171.5], [159, -215], [30, -215]].reverse(), 6.2, { b: .7 }), m.satin, null, '#d9dde2');
-    const p = (pts, mat, col, h = 1.3) => k.add(plate(pts.map(([x, y]) => [x, -y]), h, { b: .4 }), mat, T(0, 0, 6.2), col);
+    k.add(plate([[30, -Y(171.5)], [159, -Y(171.5)], [159, -Y(215)], [30, -Y(215)]].reverse(), 6.2, { b: .7 }), m.satin, null, '#d9dde2');
+    const p = (pts, mat, col, h = 1.3) => k.add(plate(pts.map(([x, y]) => [x, -Y(y)]), h, { b: .4 }), mat, T(0, 0, 6.2), col);
     p([[32, 173.5], [84, 173.5], [45, 212.5], [32, 212.5]], m.abs, C.white); p([[87.5, 173.5], [101, 173.5], [62, 212.5], [48.5, 212.5]], m.satin, '#aab1b9', .8);
     p([[104.5, 173.5], [157, 173.5], [157, 190], [134.5, 212.5], [65.5, 212.5]], m.abs, C.white); p([[157, 193.5], [157, 212.5], [138, 212.5]], m.satin, '#aab1b9', .8);
-    for (let i = 0; i < 6; i++) k.add(box(1, 30, .6, .15), m.satin, T(108 + i * 3.6, -(194 - i * .6), 7.5, 0, 0, -Math.PI / 4), '#c6ccd3');
-    k.add(rod(3, 1.6, 20), m.metal, T(153, -177.5, 7, Math.PI / 2, 0, 0), C.silver);
+    for (let i = 0; i < 6; i++) k.add(box(1, 30, .6, .15), m.satin, T(108 + i * 3.6, -Y(194 - i * .6), 7.5, 0, 0, -Math.PI / 4), '#c6ccd3');
+    k.add(rod(3, 1.6, 20), m.metal, T(153, -Y(177.5), 7, Math.PI / 2, 0, 0), C.silver);
   });
 }
 
@@ -159,12 +160,12 @@ export function buildBoard(m, hi, P, o) {
     k.add(plate(poly([[-32, -44], [32, -44], [36, -36], [36, 36], [32, 44], [-32, 44], [-36, 36], [-36, -36]], 3, 3), 1.8, { holes: [rrect(0, 0, 26, 26, 2, 3)], b: .4 }), m.satin, at(131 + sx, 83, -3.6), '#3f444b');
     for (const [x, y] of [[-27, -38], [27, -38], [27, 38], [-27, 38]]) k.add(turned([[0, 0], [4, 0], [4, 1.4], [3.4, 2], [0, 2]], 6), m.metal, aim(131 + sx + x, -83 + y, -3.6, 0, 0, -1), C.silver);
     for (let i = 0; i < 40; i++) k.add(rod(.55, .5, 6, 0), m.metal, T(131 + sx - 11 + (i % 8) * 3.1, -83 - 6.4 + Math.floor(i / 8) * 3.1, -1.8, Math.PI / 2, 0, 0), C.silver);
-    k.at(T(0, 0, 0, 0, 0, 0, itx ? .84 : 1, 1, 1), () => vrmLeft(k, m)); itx ? vrmTop(k, m, 58, 82) : vrmTop(k, m); k.at(T(sx, 0, 0), () => socket(k, m));
+    k.at(T(0, 0, 0, 0, 0, 0, itx ? .84 : 1, 1, 1), () => vrmLeft(k, m, o.rgb !== false)); itx ? vrmTop(k, m, 58, 82) : vrmTop(k, m); k.at(T(sx, 0, 0), () => socket(k, m));
     // voltage regulators: chokes and capacitors round the socket
     if (!itx) for (let i = 0; i < 9; i++) choke(k, m, 73.5, 34 + i * 8.7); for (let i = 0; i < 7; i++) choke(k, m, 83 + i * 9.4 + sx * .6, 27.2);
-    if (!itx) for (let i = 0; i < 8; i++) capacitor(k, m, 82.6, 42 + i * 8.7, 5.4, 6.4); for (let i = 0; i < (itx ? 0 : 5); i++) capacitor(k, m, 158 + (i % 2) * 7.2, 128 + Math.floor(i / 2) * 8, 6.3, 7.6); if (!itx) for (let i = 0; i < 4; i++) capacitor(k, m, 92 + i * 8, 146, 5.4, 6.4);
+    if (!itx) for (let i = 0; i < 8; i++) capacitor(k, m, 82.6, 42 + i * 8.7, 5.4, 6.4); for (let i = 0; i < (itx ? 0 : 5); i++) capacitor(k, m, 158 + (i % 2) * 7.2, 128 + Math.floor(i / 2) * 8, 6.3, 7.6); if (!itx) if (P.sv > 150) for (let i = 0; i < 4; i++) capacitor(k, m, 92 + i * 8, 146, 5.4, 6.4);
     for (let i = 0; i < F.ram; i++) dimmSlot(k, m, (itx ? 146 : 187) + i * 9.4, 17, i % 2 ? '#d5d9de' : '#8b929a');
-    pcieSlot(k, m, 42, 163, true); if (!itx) pcieSlot(k, m, 42, 225, false); if (atx) { pcieSlot(k, m, 42, 285, false); k.add(plate([[30, -233.5], [159, -233.5], [159, -276], [30, -276]].reverse(), 11, { b: .7 }), m.satin, null, '#d9dde2'); k.add(plate([[32, -235.5], [100, -235.5], [62, -274], [32, -274]].reverse(), 1.3, { b: .4 }), m.abs, T(0, 0, 11), C.white); k.add(plate([[104, -235.5], [157, -235.5], [157, -274], [66, -274]].reverse(), .8, { b: .3 }), m.satin, T(0, 0, 11), '#aab1b9'); k.add(plate([[164, -160], [214, -160], [214, -200], [164, -200]].reverse(), 9, { b: .8 }), m.satin, null, '#d9dde2'); for (let i = 0; i < 7; i++) k.add(box(44, 1.6, 1.4, .3), m.satin, T(189, -(165 + i * 5), 9.4), '#aab1b9'); }
+    pcieSlot(k, m, 42, P.sv, true); if (!itx) pcieSlot(k, m, 42, 225, false); if (atx) { pcieSlot(k, m, 42, 285, false); k.add(plate([[30, -233.5], [159, -233.5], [159, -276], [30, -276]].reverse(), 11, { b: .7 }), m.satin, null, '#d9dde2'); k.add(plate([[32, -235.5], [100, -235.5], [62, -274], [32, -274]].reverse(), 1.3, { b: .4 }), m.abs, T(0, 0, 11), C.white); k.add(plate([[104, -235.5], [157, -235.5], [157, -274], [66, -274]].reverse(), .8, { b: .3 }), m.satin, T(0, 0, 11), '#aab1b9'); k.add(plate([[164, -160], [214, -160], [214, -200], [164, -200]].reverse(), 9, { b: .8 }), m.satin, null, '#d9dde2'); for (let i = 0; i < 7; i++) k.add(box(44, 1.6, 1.4, .3), m.satin, T(189, -(165 + i * 5), 9.4), '#aab1b9'); }
     k.at(at(W - 9.4, 87, 0), () => k.at(T(0, 0, 0, 0, 0, Math.PI / 2), () => powerSocket(k, m, 12, 2))); k.at(at(48, 7.4, 0), () => powerSocket(k, m, 4, 2));
     // chipset cover, lit along two edges
     if (!itx) k.at(T(0, -dv, 0), () => {
@@ -180,7 +181,7 @@ export function buildBoard(m, hi, P, o) {
     if (!itx) for (const [u, nx, ny, sh] of row) k.at(at(u, hdr), () => pinBlock(k, m, nx, ny, { shroud: sh ? 7.4 : 0, scol: C.white, col: C.dark, skip: ny > 1 ? (i, j) => i === nx - 1 && j === 0 : null }));
     if (!itx) k.at(at(204, hdr), () => pinBlock(k, m, 10, 2, { col: '#e9ebee' }));
     const fan = (u, v, rot = 0) => k.at(at(u, v), () => k.at(T(0, 0, 0, 0, 0, rot), () => { pinBlock(k, m, 4, 1, { col: C.white, h: 9.6, base: 3 }); k.add(box(6.4, 1.2, 9, .3), m.abs, T(-.6, 2, 4.5), C.white); }));
-    fan(itx ? 148 : 174, 9); if (!itx) { fan(188, 9); fan(152, hdr); } fan(W - 3.4, 136, Math.PI / 2); fan(W - 3.4, 44, Math.PI / 2); if (!itx) fan(75, 158);
+    fan(itx ? 148 : 174, 9); if (!itx) { fan(188, 9); fan(152, hdr); } fan(W - 3.4, 136, Math.PI / 2); fan(W - 3.4, 44, Math.PI / 2); if (!itx && P.sv > 150) fan(75, 158);
     for (const [u, v] of [[W - 3.4, 28], [W - 3.4, 14]]) k.at(at(u, v), () => k.at(T(0, 0, 0, 0, 0, Math.PI / 2), () => pinBlock(k, m, 4, 1, { col: C.dark, skip: i => i === 2 })));
     // coin cell, controllers, audio corner
     if (!itx) k.at(T(0, -dv, 0), () => { k.at(at(18, 190, 0), () => { k.add(turned([[0, 0], [12, 0], [12.4, .5], [12.4, 4], [11, 4.6], [10.6, 2], [0, 2]], 40), m.abs, T(0, 0, 0, Math.PI / 2, 0, 0), C.white); k.add(turned([[0, 2], [9.6, 2], [10, 2.5], [10, 4.8], [9.4, 5.3], [0, 5.3]], 44), m.metal, T(0, 0, 0, Math.PI / 2, 0, 0), '#d2d6db'); k.add(box(3, 8, .5, .1), m.metal, T(0, 9.4, 5.4), C.silver); });

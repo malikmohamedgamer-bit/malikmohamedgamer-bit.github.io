@@ -19,8 +19,15 @@ function fanAt(k, g, m, at, o, rotors, proto, scale = 1) { // frame into the kit
 export function buildCooler(m, P, o) {
   const k = new Kit(), g = new THREE.Group(), rotors = [], tint = k.tint = painter(m, o.color, o.accent), fanTint = painter(m, o.fan || o.color), lamps = [], proto = fanRotor(m, { ...fanLook(o), tint: fanTint });
   if (o.kind !== 'aio') return air(k, g, m, P, o, rotors, proto, fanTint, lamps);
-  const px = P.cx, py = P.cy, pz = P.bz + .8, lit = o.rgb !== false, sides = { octagon: 8, round: 48, square: 4, hexagon: 6 }[o.pump] || 8, R = sides === 4 ? 33 : 31, sh = (r, c) => sides === 4 ? rrect(0, 0, r * 2, r * 2, c + 4, 6) : sides === 48 ? circle(0, 0, r, 56) : ngon(sides, r, c);
-  k.at(T(px, py, pz), () => {
+  const px = P.cx, py = P.cy, pz = P.bz + .8, lit = o.rgb !== false, vanes = o.pump === 'vanes', sides = { octagon: 8, round: 48, square: 4, hexagon: 6 }[o.pump] || 8, R = sides === 4 ? 33 : 31, sh = (r, c) => sides === 4 ? rrect(0, 0, r * 2, r * 2, c + 4, 6) : sides === 48 ? circle(0, 0, r, 56) : ngon(sides, r, c);
+  if (vanes) {   // a tall square block whose cover hides a small fan, seen through a ring of fixed vanes
+    k.at(T(px, py, pz), () => {
+      k.add(plate(rrect(0, 0, 53, 53, 3, 3), 3, { b: .5 }), m.metal, null, C.copper); k.add(plate(rrect(0, 0, 82, 88, 8, 5), 24, { b: 1 }), m.abs, T(0, 0, 3), C.dark); k.add(plate(rrect(0, 0, 88, 98, 11, 7), 3, { b: .6 }), m.abs, T(0, 0, 27.6), C.cool);
+      k.add(plate(rrect(0, 0, 91, 104, 13, 8), 31, { holes: [circle(0, 0, 38.5, 72)], b: 1.6 }), m.abs, T(0, 0, 31.4), C.white); k.add(turned([[38.8, 26], [38.8, 30.6], [37.8, 31.2], [36.8, 30.6], [36.8, 26]].reverse(), 80), lit ? m.lens : m.satin, T(0, 0, 31.4, Math.PI / 2, 0, 0), lit ? '#8a90a0' : '#aab1b9', lit ? 2 : null);
+      k.add(plate(circle(0, 0, 41, 56), 1.6, { b: 0 }), m.matte, T(0, 0, 32), C.ink); for (const s of [-1, 1]) for (let i = 0; i < 7; i++) k.add(box(1.2, 7.4, 13, .4), m.matte, T(s * 45.3, -33 + i * 11, 43), '#4a4f56');
+    });
+    const v = fanRotor(m, { n: 17, bore: 37.8, r0: 14.6, lit: false, sweep: .7, chord: [.2, .24], rise: [12, 10], y0: 14.6, accent: '#aeb4bc', tint }); v.applyMatrix4(aim(px, py, pz + 39.6, 0, 0, 1)); g.add(v); if (lit) lamps.push([px, py, pz + 96, .16]);
+  } else k.at(T(px, py, pz), () => {
     k.add(plate(rrect(0, 0, 53, 53, 3, 3), 3, { b: .5 }), m.metal, null, C.copper); k.add(plate(sh(R - 2.5, 3), 5, { b: .6 }), m.abs, T(0, 0, 3), C.dark); k.add(plate(sh(R, 5), 30, { b: 1.2 }), m.abs, T(0, 0, 8), C.white);
     k.add(plate(sh(R - 1.4, 5), 3, { b: .2 }), lit ? m.lens : m.satin, T(0, 0, 38), '#8a90a0', lit ? 2 : null); k.add(plate(sh(R, 5), 9, { holes: [sh(R - 3.4, 4)], b: 1 }), m.abs, T(0, 0, 41), C.white);
     if (o.screen) { k.add(plate(sh(R - 3.2, 4), 6, { b: .4 }), m.chip, T(0, 0, 42), '#08090a'); for (let i = 0; i < 3; i++) k.add(plate(circle(0, 0, 21 - i * 6, 48), .5, { holes: [circle(0, 0, 18.6 - i * 6, 48)], b: .1 }), m.lens, T(0, 0, 48), '#9aa0b0', 1.5 - i * .3); }
@@ -38,9 +45,9 @@ export function buildCooler(m, P, o) {
   if (lit) { const q = V(0, -88, at === 'top' ? -20 : 0).applyMatrix4(M); lamps.push([q.x, q.y, q.z, .12 + n * .1]); }
   // two tubes, from the pump to the radiator's tank
   for (const l of [0, 1]) {
-    const dy = l ? -10.5 : 10.5, A = [px + 38, py + dy, pz + 21], zz = l ? 19 : -18, back = at === 'top' && c + half + 11 < px + 90;
-    k.at(aim(px + 30.5, py + dy, pz + 21, 1, 0, 0), () => k.add(turned([[0, 0], [8, 0], [8.4, .5], [8.4, 5], [7.6, 6], [7, 6], [7, 9], [0, 9]], 24), m.abs, null, C.white));
-    let pts; const lead = [A, [A[0] + 8, A[1], A[2] + 5], [A[0] + 28, A[1] - 1, A[2] + 26 + l * 3]], lim = P.W - 38;
+    const dy = l ? -10.5 : 10.5, A = vanes ? [px + 52, py + dy - 22, pz + 30] : [px + 38, py + dy, pz + 21], zz = l ? 19 : -18, back = at === 'top' && c + half + 11 < px + 90;
+    k.at(aim(A[0] - 7.5, A[1], A[2], 1, 0, 0), () => k.add(turned([[0, 0], [8, 0], [8.4, .5], [8.4, 5], [7.6, 6], [7, 6], [7, 9], [0, 9]], 24), m.abs, null, C.white));
+    let pts; const lead = vanes ? [A, [A[0] + 6, A[1], A[2] + 9], [A[0] + 15, A[1] - 1, A[2] + 30 + l * 3]] : [A, [A[0] + 8, A[1], A[2] + 5], [A[0] + 28, A[1] - 1, A[2] + 26 + l * 3]], lim = P.W - 38;
     if (at === 'top') { const E = [c + half + 11, P.top - 38, P.rz + zz], dx = E[0] - A[0], z1 = Math.min(A[2] + 61 + l * 12, lim - 6 + l * 8), z2 = Math.min(A[2] + 79 + l * 20, lim + l * 8);
       pts = back ? [...lead, [A[0] + 36, A[1] + 30, z1 - 10], [E[0] + 10, E[1] - 40, E[2] + 8], [E[0], E[1] - 12, E[2] + 2], E] : [...lead, [A[0] + dx * .33, A[1] - 7 - l * 4, z1], [A[0] + dx * .63, A[1] - 9 - l * 6, z2], [A[0] + dx * .87, A[1] + 16 - l * 4, z2 + 1], [E[0] - 3, E[1] - 37 - l * 4, E[2] + 10], [E[0], E[1] - 12, E[2] + 2], E]; }
     else if (at === 'side') pts = [...lead, [A[0] + 62, A[1] + 16, A[2] + 40 + l * 10], [P.port - 22, py + 44 + dy, P.bz + 46 + l * 6], [P.port + 4, py + 52 + dy, P.bz + 10], [P.port + 4, py + 53 + dy, P.tray - 12]];

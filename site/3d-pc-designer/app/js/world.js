@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { TYPES } from './things.js';
 import { PC, dispose } from './pc.js';
 import { lit, lamps, flow, rgb, palette, MAX_LAMPS } from './light.js';
-import { blend, shade } from './common.js';
+import { blend, shade, luma } from './common.js';
 
 const D = Math.PI / 180, V = new THREE.Vector3(), M = new THREE.Matrix4();
 const fade = (mat, how) => { const base = mat.onBeforeCompile; mat.transparent = true; mat.customProgramCacheKey = () => 'fade' + how; mat.onBeforeCompile = s => { base(s); s.fragmentShader = s.fragmentShader.replace('#include <alphatest_fragment>', `diffuseColor.a*=${how === 'floor' ? '1.-smoothstep(16.,44.,length(vWorld.xz))' : '(1.-smoothstep(16.,40.,abs(vWorld.x)))*(1.-smoothstep(20.,36.,vWorld.y))'};\n#include <alphatest_fragment>`); }; return mat; };
@@ -60,7 +60,9 @@ export class World {
     if (P) { const [x, y, z] = d.solo ? [0, HIGH, 0] : this.surface({ ...d.pc, type: 'pc', on: d.pc.stand || 'desk' }); this.pcBox.position.set(x / 100, y / 100, z / 100); this.pcBox.rotation.y = ((d.pc.rot || 0) - 90) * D; this.pc.root.position.set(-P.L / 200, 0, -P.W / 200); }
     const wz = -(d.desk.d / 2 + 70) / 100; this.wall.position.z = wz; this.skirt.position.z = wz + .08; this.root.updateMatrixWorld(true); this.shine(); this.S.dirty = true;
   }
-  paint() { const r = this.d.room, k = ROOMS[r.light]; this.wall.material.color.set(r.wall); this.skirt.material.color.set(blend(r.wall, '#ffffff', .5)); this.floor.material.color.set(r.floor); this.plinth.material.color.set(blend(r.wall, '#ffffff', .3)); const w = r.floorKind === 'wood'; if (!!this.floor.material.map !== w) { this.floor.material.map = w ? this.woodMap : null; this.floor.material.needsUpdate = true; } this.floor.material.roughness = r.floorKind === 'carpet' ? 1 : w ? .5 : .7; const a = shade(blend(r.wall, '#8d8784', .25), k.bg); this.S.light({ room: [a, shade(blend(r.floor, r.wall, .4), k.bg * .92), a], dome: k.dome, env: k.env, key: k.key, exposure: k.exposure }); this.m.glass.userData.streak.value = k.streak; }
+  // a black PC on its own gets more light, so its parts can be made out; the room is painted darker to match
+  get lift() { const p = this.d.pc; return this.d.solo && p.on !== false && luma(p.case.color) < .3 ? 1 : 0; }
+  paint() { const r = this.d.room, k = ROOMS[r.light], up = this.lifted = this.lift, tone = c => up ? shade(c, .52) : c; this.wall.material.color.set(tone(r.wall)); this.skirt.material.color.set(tone(blend(r.wall, '#ffffff', .5))); this.floor.material.color.set(tone(r.floor)); this.plinth.material.color.set(tone(blend(r.wall, '#ffffff', .3))); const w = r.floorKind === 'wood'; if (!!this.floor.material.map !== w) { this.floor.material.map = w ? this.woodMap : null; this.floor.material.needsUpdate = true; } this.floor.material.roughness = r.floorKind === 'carpet' ? 1 : w ? .5 : .7; const a = shade(blend(r.wall, '#8d8784', .25), k.bg); this.S.light({ room: [a, shade(blend(r.floor, r.wall, .4), k.bg * .92), a], dome: k.dome, env: k.env * (1 + 1.5 * up), key: k.key * (1 + .5 * up), exposure: k.exposure }); this.m.glass.userData.streak.value = k.streak * (up ? .5 : 1); this.m.glass.specularIntensity = up ? .3 : 1; }
   // choose the strongest lamps
   shine() {
     const all = [], P = this.pc.P, d = this.d; if (d.pc.on !== false && P) { M.copy(this.pc.root.matrixWorld); for (const l of this.pc.lamps) all.push({ p: new THREE.Vector3(l[0], l[1], l[2]).applyMatrix4(M), w: l[3] * (this.study ? .32 : 1), leak: d.pc.case.side === 'glass' ? .3 : .05, c: null, e: [0, 0], pal: this.zone(l.zone || 'pc:fans').pal.value }); }

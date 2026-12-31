@@ -34,7 +34,7 @@ A.mode = async solo => { if (!!A.d.solo === solo) return; A.sel = null; await A.
 let busy = null, again = false;
 A.refresh = () => { if (busy) { again = true; return busy; } return busy = (async () => { await new Promise(r => setTimeout(r)); do { again = false; await world.sync(A.d); } while (again); busy = null; A.after(); })(); };
 A.after = () => {
-  const d = A.d; world.shine(); hide(); need = 6; $('#name').textContent = d.name; const T = A.totals(), t = $('#total'), say = (label, s) => { const e = document.createElement('span'), b = document.createElement('b'); b.textContent = A.cash(s.sum); e.append(label + ' ', b); return e; }, none = d.solo ? T.pc.none : T.all.none, left = document.createElement('span'); left.textContent = `${none} without a price`;
+  const d = A.d; if (world.lift !== world.lifted) { world.paint(); need = 90; } world.shine(); hide(); need = Math.max(need, 6); $('#name').textContent = d.name; const T = A.totals(), t = $('#total'), say = (label, s) => { const e = document.createElement('span'), b = document.createElement('b'); b.textContent = A.cash(s.sum); e.append(label + ' ', b); return e; }, none = d.solo ? T.pc.none : T.all.none, left = document.createElement('span'); left.textContent = `${none} without a price`;
   t.replaceChildren(...(d.solo ? [say('PC total', T.pc)] : d.pc.on ? [say('PC', T.pc), say('Full setup', T.all)] : [say('Full setup', T.all)]), ...(none ? [left] : []));
   clearTimeout(keepSoon); keepSoon = setTimeout(async () => { store.set('now', A.d); if (SITE) { const s = JSON.stringify(A.d); A.code = [s, await pack(A.d)]; } }, 400); A.panel?.changed();
 };
@@ -93,7 +93,7 @@ A.hide = hide;
 controls.addEventListener('start', () => { fly = null; idle = posed = false; A.panel?.views(null); });
 
 /* ---------- tap to choose, drag to move ---------- */
-const PARTOF = { case: 'case', roof: 'case', sidePanel: 'case', front: 'case', board: 'board', cpu: 'cpu', memory: 'ram', ssd: 'ssd', ssdCover: 'board', card: 'gpu', cooler: 'cooler', fansRear: 'fans', fansSide: 'fans', fansFloor: 'fans', fansFront: 'fans', fansTop: 'fans', psu: 'psu', boardCables: 'cables', cardCables: 'cables', rearCables: 'cables' }, q2 = new THREE.Vector2(), plane = new THREE.Plane(), spot = new V3();
+const PARTOF = { case: 'case', roof: 'case', sidePanel: 'case', front: 'case', board: 'board', cpu: 'cpu', memory: 'ram', ssd: 'ssd', ssdCover: 'board', card: 'gpu', stand: 'gpu', cooler: 'cooler', fansRear: 'fans', fansSide: 'fans', fansFloor: 'fans', fansFront: 'fans', fansTop: 'fans', psu: 'psu', boardCables: 'cables', cardCables: 'cables', rearCables: 'cables' }, q2 = new THREE.Vector2(), plane = new THREE.Plane(), spot = new V3();
 const aim = e => { const r = view.getBoundingClientRect(); q2.set((e.clientX - r.left) / W * 2 - 1, 1 - (e.clientY - r.top) / H * 2); ray.setFromCamera(q2, camera); };
 function under(e, skipGlass = true) { aim(e); const hits = ray.intersectObjects([world.pcBox, ...[...world.things.values()].map(t => t.group)].filter(o => o.visible), true); for (const h of hits) { let o = h.object, part = null; if (skipGlass && (o.material === world.m.glass || o.material === world.m.glassEdge)) continue; let seen = true; for (let q = o; q; q = q.parent) if (!q.visible) seen = false; if (!seen) continue; while (o && !o.userData.id) { if (PARTOF[o.name]) part = PARTOF[o.name]; o = o.parent; } if (o) return { id: o.userData.id, part, point: h.point }; } return null; }
 let grab = null, down = null;
