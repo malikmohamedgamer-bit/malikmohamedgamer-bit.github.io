@@ -68,7 +68,10 @@ export function plate(outline, depth, { holes = [], b = .5, crease = .7, back = 
     return e;
   });
   const flat = inset.flat();
-  const tris = THREE.ShapeUtils.triangulateShape(inset[0].map(q => new THREE.Vector2(q[0], q[1])), inset.slice(1).map(h => h.map(q => new THREE.Vector2(q[0], q[1]))));
+  // fill the face; now and then the filler loses its way between many holes, so check the area and try again from another angle
+  const turn = r => { const x = Math.cos(r), y = Math.sin(r), f = h => h.map(q => new THREE.Vector2(q[0] * x - q[1] * y, q[0] * y + q[1] * x)); return THREE.ShapeUtils.triangulateShape(f(inset[0]), inset.slice(1).map(f)); };
+  const want = inset.reduce((t, r) => t + area(r), 0), miss = l => { let t = 0; for (const [i, j, k] of l) t += Math.abs((flat[j][0] - flat[i][0]) * (flat[k][1] - flat[i][1]) - (flat[k][0] - flat[i][0]) * (flat[j][1] - flat[i][1])) / 2; return Math.abs(t - Math.abs(want)) / Math.abs(want); };
+  let tris = turn(0), off = miss(tris); if (off > .002) { globalThis.__plates?.push(off); for (const r of [.37, 1.13, 2.03, -.61, 2.9, .05]) { const t = turn(r), o = miss(t); if (o < off) { tris = t; off = o; } if (off < .002) break; } globalThis.__left?.push(off); }
   for (const q of flat) { p.push(q[0], q[1], depth); n.push(0, 0, 1); u.push(q[0], q[1]); }
   for (const t of tris) ix.push(t[0], t[1], t[2]);
   const B = flat.length;

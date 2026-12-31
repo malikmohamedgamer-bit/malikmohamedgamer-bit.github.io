@@ -69,7 +69,7 @@ export class World {
     if (!d.solo) for (const t of this.things.values()) for (const l of t.lamps) all.push({ p: new THREE.Vector3(l[0], l[1], l[2]).multiplyScalar(.01).applyMatrix4(t.group.matrixWorld), w: l[3], leak: 1, c: l[4] || null, e: l[5] || [0, 0], pal: this.zone(t.it.id).pal.value });
     if (this.study) all.push({ p: this.study, w: 3.4, leak: 1, c: new THREE.Color(.5, .49, .475), e: [0, 0] });   // a plain work light while looking closely at a part
     all.sort((a, b) => b.w - a.w); this.lampList = all.slice(0, this.max); lamps.uLampN.value = this.lampList.length; this.lampList.forEach((l, i) => { lamps.uLampAt.value[i].set(l.p.x, l.p.y, l.p.z, l.w); lamps.uLampExt.value[i].set(l.e[0] / 100, l.e[1] / 100); });
-    if (P) { lamps.uPcInv.value.copy(this.pc.root.matrixWorld).multiply(M.makeScale(100, 100, 100)).invert(); lamps.uPcBox.value.set(P.L / 100, P.H / 100, P.W / 100, d.pc.on !== false && this.pc.apart < .02 ? 1 : 0); lamps.uPcOpen.value.set(d.pc.case.side === 'glass' ? 1 : 0, P.dual ? 1 : .3, P.tray / 100, this.rear ? 1 : 0); }
+    if (P) { lamps.uPcInv.value.copy(this.pc.root.matrixWorld).multiply(M.makeScale(100, 100, 100)).invert(); lamps.uPcBox.value.set(P.L / 100, P.H / 100, P.W / 100, d.pc.on !== false && this.pc.apart < .02 ? 1 : 0); lamps.uPcOpen.value.set(d.pc.case.side === 'glass' ? 1 : 0, P.dual ? 1 : .3, (P.tray - (P.dual ? 27 : 0)) / 100, this.rear ? 1 : 0); }
     this.tint();
   }
   tint() { const g = rgb.uGain.value; this.lampList.forEach((l, i) => { const u = lamps.uLampCol.value[i]; if (l.c) u.set(l.c.r * 1.25, l.c.g * 1.25, l.c.b * 1.25, l.leak); else { const c = flow(l.p, undefined, l.pal); u.set(c.r * g, c.g * g, c.b * g, l.leak); } }); }

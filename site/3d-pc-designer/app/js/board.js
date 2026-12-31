@@ -219,6 +219,7 @@ export function buildBoard(m, hi, P, o) {
 /* ---------- memory ---------- */
 export function buildMemory(m, P, o) {
   const k = new Kit(), itx = P.form === 'itx', n = Math.min(P.F.ram, o.sticks), use = P.F.ram === 2 ? (n > 1 ? [0, 1] : [1]) : n >= 4 ? [0, 1, 2, 3] : n >= 2 ? [1, 3] : [1]; k.tint = painter(m, o.color, o.accent);
+  if (o.fill && P.F.ram === 4) for (let i = 0; i < 4; i++) if (!use.includes(i)) use.push(i);   // lights-only sticks beside the real ones
   for (const i of use) k.at(T(P.bx + (itx ? 146 : 187) + i * 9.4, P.by - 88, P.bz + 3.4), () => k.at(new THREE.Matrix4().makeBasis(new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, 0, 1), new THREE.Vector3(1, 0, 0)), () => {
     const L = 133.35, H = Math.max(30, o.tall), top = o.rgb ? H - 9 : H;   // x along the module, y off the board, z thickness
     k.add(plate(poly([[-L / 2, 0], [-4.8, 0], [-4.8, 3.4], [-3, 3.4], [-3, 0], [L / 2, 0], [L / 2, 30], [-L / 2, 30]], [.3, .3, .8, .8, .3, .3, .6, .6], 2), 1.2, { b: .1 }), m.chip, T(0, 0, -.6), '#17191c');
@@ -228,7 +229,7 @@ export function buildMemory(m, P, o) {
       k.add(plate(poly([[-L / 2 + 8, 11.5], [L / 2 - 26, 11.5], [L / 2 - 38, 23], [-L / 2 + 8, 23]], 1, 3), .7, { b: .3 }), m.coatIn, T(0, 0, 2.95), C.shell);
       for (let j = 0; j < 3; j++) k.add(plate(slot(L / 2 - 20 + j * 5.2, 12.4, L / 2 - 31.1 + j * 5.2, 23, 1.1, 3), .5, { b: .15 }), m.satin, T(0, 0, 2.95), '#8b929a');
     });
-    if (o.rgb) k.add(plate(poly([[-L / 2 + .4, top - 4], [L / 2 - .4, top - 4], [L / 2 - .4, H - 1], [L / 2 - 3, H], [-L / 2 + 3, H], [-L / 2 + .4, H - 1]], 1, 2), 4.4, { b: .9 }), m.lens, T(0, 0, -2.2), '#a4aaba', 1.5); else k.add(box(L * .42, 1.2, 1.7, .3), m.coatIn, T(0, H - 2.9, 0), C.white);
+    if (o.rgb) k.add(plate(poly([[-L / 2 + .4, top - 4], [L / 2 - .4, top - 4], [L / 2 - .4, H - 1], [L / 2 - 3, H], [-L / 2 + 3, H], [-L / 2 + .4, H - 1]], 1, 2), 4.4, { b: .9 }), m.lens, T(0, 0, -2.2), '#a4aaba', use.length > 2 ? 1.05 : 1.5); else k.add(box(L * .42, 1.2, 1.7, .3), m.coatIn, T(0, H - 2.9, 0), C.white);
   }));
   return k.build();
 }

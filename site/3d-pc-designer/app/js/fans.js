@@ -28,13 +28,14 @@ export function fanFrame(k, m, { col = C.white, pad = C.silver, bore = 57.4, scr
 }
 
 // kind: {n blades, hub colour, bore, lit}
-export function fanRotor(m, { n = 9, hub = C.white, bore = 57.4, r0 = 19.4, lit = true, col = null, sweep = .5, y0 = 11.4, chord = [.62, .84], rise = [12.6, 11], dir = 1, accent = C.silver, tint = null } = {}) {
+export function fanRotor(m, { n = 9, hub = C.white, bore = 57.4, r0 = 19.4, lit = true, col = null, sweep = .5, y0 = 11.4, chord = [.62, .84], rise = [12.6, 11], dir = 1, accent = C.silver, tint = null, ring = false } = {}) {
   const k = new Kit(); k.tint = tint; const R = bore - 1.1;
   const blade = sheet((s, t) => {
     const r = r0 - .6 + s * (R - r0 + .6), w = chord[0] + (chord[1] - chord[0]) * s, a = dir * (sweep * Math.pow(s, 1.35) + (t - .5) * w);
     return [Math.cos(a) * r, y0 + (t - .5) * (rise[0] + (rise[1] - rise[0]) * s) + Math.sin(Math.PI * t) * 1.5, Math.sin(a) * r];
   }, 14, 9, 1.7, (s, t) => 1.5 * Math.exp(-s * 2.5) + .24 + .12 * t * (1 - s));
   for (let i = 0; i < n; i++) k.add(blade, lit ? m.blade : m.abs, T(0, 0, 0, 0, i / n * Math.PI * 2, 0), col || (lit ? '#b4bac6' : C.white), lit ? 1 : null);
+  if (ring) k.add(turned([[R - 1.3, y0 - 5.2], [R - .9, y0 - 5.8], [R + .3, y0 - 5.8], [R + .6, y0 - 5.2], [R + .6, y0 + 5.6], [R + .3, y0 + 6.2], [R - .9, y0 + 6.2], [R - 1.3, y0 + 5.6], [R - 1.3, y0 - 5.2]], 72), m.abs, null, col || C.white);   // a band that joins the blade tips
   k.add(turned([[r0 - .8, 3.8], [r0, 4.6], [r0, 19.4], [r0 - .6, 20.9], [r0 - 2, 21.7], [r0 - 3.2, 21.9], [r0 - 3.6, 21.3], [0, 21.3]], 48), m.abs, null, hub);
   k.add(turned([[r0 - 3.7, 21.3], [r0 - 4, 21.75], [r0 - 5, 21.75], [r0 - 5.3, 21.3]], 48), m.metal, null, accent);
   k.add(turned([[7, 21.3], [6.4, 21.7], [0, 21.7]], 32), m.abs, null, hub);
